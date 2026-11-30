@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:b226abc4e48d8b452031cc1dcee808b236d96ffe@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Baby Story Time
+DTSTART:20261203T183000Z
+DTEND:20261203T190000Z
+LOCATION:Kirkland Library\, 308 Kirkland Avenue\, Kirkland\, WA 98033
+URL:https://kcls.bibliocommons.com/events/6acd1dc3fee2d21deb22c853
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6acd1dc3fee2d21deb22c853
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2955ed9f1ccc48b847a0a870cc4c82f0cd4cfe21@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Community Tree Lighting
+DTSTART:20261205T020000Z
+DTEND:20261205T040000Z
+LOCATION:Covington
+URL:https://www.covingtonwa.gov/calendar.php
+DESCRIPTION:Details: https://www.covingtonwa.gov/calendar.php
+END:VEVENT
+END:VCALENDAR

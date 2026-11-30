@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:f6bf1a80da76c6fb9d651478d588a00142f0ea29@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:DIY Seasonal Cards
+DTSTART:20261206T230000Z
+DTEND:20261207T010000Z
+LOCATION:Issaquah Library\, 10 W Sunset Way\, Issaquah\, WA 98027
+URL:https://kcls.bibliocommons.com/events/6adadae9901b02002cc48d49
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6adadae9901b02002cc48d49
+END:VEVENT
+END:VCALENDAR

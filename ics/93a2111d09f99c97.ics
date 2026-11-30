@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:3d2591dc27643dcf9b8052e8cf1f013a7b86afdd@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Holidays on the Hill
+DTSTART:20261205T160000Z
+DTEND:20261205T193000Z
+LOCATION:South Bellevue Community Center\, South Bellevue Community Center\,\n14509 SE Newport Way\, Bellevue\, WA 98006
+URL:https://bellevuewa.gov/events/holidays-hill-0
+DESCRIPTION:Details: https://bellevuewa.gov/events/holidays-hill-0
+END:VEVENT
+END:VCALENDAR

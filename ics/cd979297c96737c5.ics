@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:32a75c9ffa78063753e6574e943b46cca11cd375@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Intro to Autodesk Fusion
+DTSTART:20261206T213000Z
+DTEND:20261206T223000Z
+LOCATION:Bellevue Library\, 1111 110th Avenue NE\, Bellevue\, WA 98004
+URL:https://kcls.bibliocommons.com/events/6ac582f529c3d600332e2b2e
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ac582f529c3d600332e2b2e
+END:VEVENT
+END:VCALENDAR

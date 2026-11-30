@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:f0305d84bc1a221e9d4fe22cb37cf6e26b016dd7@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Create Your Own Beaded Snowflake
+DTSTART:20261205T210000Z
+DTEND:20261205T223000Z
+LOCATION:Black Diamond Library\, 24707 Roberts Drive\, Black Diamond\, WA 98010
+URL:https://kcls.bibliocommons.com/events/6a72207688e9bf2800356eed
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a72207688e9bf2800356eed
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:98dd284507e9f5e5842d3109d79efbafa47ba79a@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Sip &amp\; Shop
+DTSTART:20261205T000000Z
+DTEND:20261205T040000Z
+LOCATION:Sky River Mead\, 19151 144th Ave NE  Ste. G\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/sip-shop-the-junction/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/sip-shop-the-junction/
+END:VEVENT
+END:VCALENDAR

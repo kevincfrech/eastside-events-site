@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:9b7e6bb3bb66693cf937fddb4d863a60a6f5fd03@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Stealth Robotics STEM Night
+DTSTART:20261202T000000Z
+DTEND:20261202T023000Z
+LOCATION:Carnation Library\, 4804 Tolt Avenue\, Carnation\, WA 98014
+URL:https://kcls.bibliocommons.com/events/6aeac138ebad2200454a32b1
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aeac138ebad2200454a32b1
+END:VEVENT
+END:VCALENDAR

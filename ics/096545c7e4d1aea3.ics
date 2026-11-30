@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:848337a929f1f31ee84740271f5b1e23055f6193@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Holiday Barn Lighting
+DTSTART:20261206T010000Z
+DTEND:20261206T023000Z
+LOCATION:Kelsey Creek Farm\, Kelsey Creek Farm\,\n410 130th Pl. SE\, Bellevue\, WA 98005
+URL:https://bellevuewa.gov/events/holiday-barn-lighting-0
+DESCRIPTION:Details: https://bellevuewa.gov/events/holiday-barn-lighting-0
+END:VEVENT
+END:VCALENDAR

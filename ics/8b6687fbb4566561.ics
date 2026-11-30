@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:1298864c2295b43fa17944c1317ae9b4fc553da5@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Holiday Lights and Snow: Mini Golf Experience
+DTSTART:20261206T220000Z
+DTEND:20261207T000000Z
+LOCATION:Crossroads Park\,\n999 164th Ave NE
+URL:https://bellevuewa.gov/events/holiday-lights-snow-mini-golf-experience
+DESCRIPTION:Details: https://bellevuewa.gov/events/holiday-lights-snow-mini-golf-experience
+END:VEVENT
+END:VCALENDAR

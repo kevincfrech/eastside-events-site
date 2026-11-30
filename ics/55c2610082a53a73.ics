@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:fc8c3d2240ba2d2c72b75776cf5a2863fafdcbd7@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Highland's Holiday Dinner & Dance
+DTSTART:20261205T020000Z
+DTEND:20261205T043000Z
+LOCATION:North Bellevue Community Center\, North Bellevue Community Center\,\n4063 148th Ave NE\, Bellevue\, WA 98007
+URL:https://bellevuewa.gov/events/highlands-holiday-dinner-dance
+DESCRIPTION:Details: https://bellevuewa.gov/events/highlands-holiday-dinner-dance
+END:VEVENT
+END:VCALENDAR

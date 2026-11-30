@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:22c85c0dd31c865fbc00f6f619edce84bd8dea4a@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Drawing Festive Trees and Presents
+DTSTART:20261206T210000Z
+DTEND:20261206T220000Z
+LOCATION:Fairwood Library\, 17009 140th Avenue SE\, Renton\, WA 98058
+URL:https://kcls.bibliocommons.com/events/6ac58241de300e004518ba78
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ac58241de300e004518ba78
+END:VEVENT
+END:VCALENDAR

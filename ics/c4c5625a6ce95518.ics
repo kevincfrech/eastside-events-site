@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:3798b6c138633281f952678ee0a1956cf1de8420@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Lake Sammamish Holiday Market
+DTSTART:20261205T180000Z
+DTEND:20261205T220000Z
+LOCATION:2010 NW Sammamish Rd\, Issaquah\, WA 98027
+URL:https://www.issaquahwa.gov/m/calendar/event/detail/14829
+DESCRIPTION:Details: https://www.issaquahwa.gov/m/calendar/event/detail/14829
+END:VEVENT
+END:VCALENDAR

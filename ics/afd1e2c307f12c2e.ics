@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:aff8cab00fcbeda25b45810cd22fb31900fbdfcc@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Maple Valley Library Guild Book Sale
+DTSTART:20261205T190000Z
+DTEND:20261206T010000Z
+LOCATION:Maple Valley Library\, 21844 SE 248th Street\, Maple Valley\, WA 98038
+URL:https://kcls.bibliocommons.com/events/6aced939a85a2c00337f5977
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aced939a85a2c00337f5977
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:11d4fc895af6c0f6cdb9e0dd3a759dee4184bf79@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Family Story Time
+DTSTART:20261204T181500Z
+DTEND:20261204T190000Z
+LOCATION:Carnation Library\, 4804 Tolt Avenue\, Carnation\, WA 98014
+URL:https://kcls.bibliocommons.com/events/6ac581a629c3d600332e2ae9
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ac581a629c3d600332e2ae9
+END:VEVENT
+BEGIN:VEVENT
+UID:a919957afca77f6b340d77bffe5f3bb1fe7bab8f@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Family Story Time
+DTSTART:20261204T184500Z
+DTEND:20261204T194500Z
+LOCATION:Carnation Library\, 4804 Tolt Avenue\, Carnation\, WA 98014
+URL:https://kcls.bibliocommons.com/events/6ac581a629c3d600332e2ae9
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ac581a629c3d600332e2ae9
+END:VEVENT
+END:VCALENDAR

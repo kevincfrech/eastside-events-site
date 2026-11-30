@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:634843c9bba2a847534b3fc7cb39939250144070@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Redmond Library Book Group
+DTSTART:20261203T220000Z
+DTEND:20261203T233000Z
+LOCATION:Redmond Library\, 15990 NE 85th Street\, Redmond\, WA 98052
+URL:https://kcls.bibliocommons.com/events/691ce47edff9d93e00d0b161
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/691ce47edff9d93e00d0b161
+END:VEVENT
+END:VCALENDAR

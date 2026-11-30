@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:e2c1a63e7b3704efe4311f3cd5ca1694ff28a68b@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Community Chanukah Menorah Lighting
+DTSTART:20261206T023000Z
+DTEND:20261206T075900Z
+LOCATION:Issaquah\, WA 98027
+URL:https://www.issaquahwa.gov/m/calendar/event/detail/14833
+DESCRIPTION:Details: https://www.issaquahwa.gov/m/calendar/event/detail/14833
+END:VEVENT
+END:VCALENDAR

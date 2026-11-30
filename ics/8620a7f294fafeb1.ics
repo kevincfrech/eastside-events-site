@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:5beef7dade2b0f7546f573d0deae787cda10152a@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:High-Density Residential and Planned Unit Development LUCA Information Session
+DTSTART:20261202T200000Z
+DTEND:20261202T211500Z
+LOCATION:Virtual via Microsoft Teams
+URL:https://bellevuewa.gov/events/high-density-residential-planned-unit-development-luca-information-session
+DESCRIPTION:Details: https://bellevuewa.gov/events/high-density-residential-planned-unit-development-luca-information-session
+END:VEVENT
+END:VCALENDAR

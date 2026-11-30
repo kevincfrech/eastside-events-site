@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:56ce698b9f3e657fd23c1ea9706f34d9e97b4f59@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Kingsgate Park Forest Stewardship Event
+DTSTART:20261206T210000Z
+LOCATION:Kingsgate Park\, 11532 NE 140th St\, Kirkland\, 98034
+URL:https://www.kirklandwa.gov/Eventbrite/Kingsgate-Park-Forest-Stewardship-Event-1998505549898
+DESCRIPTION:Details: https://www.kirklandwa.gov/Eventbrite/Kingsgate-Park-Forest-Stewardship-Event-1998505549898
+END:VEVENT
+END:VCALENDAR

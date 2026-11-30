@@ -1,0 +1,3146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>This Week on the Eastside · Nov 30 – Dec 6 · Let&#39;s Get Out</title>
+<meta name="description" content="117 things to do in Bellevue, Redmond, Kirkland, Issaquah, the Snoqualmie Valley and more, Nov 30 – Dec 6. Links, maps and calendar files for every event.">
+<meta property="og:title" content="This Week on the Eastside · Nov 30 – Dec 6">
+<meta property="og:site_name" content="Let&#39;s Get Out · Eastside">
+<meta property="og:description" content="117 things to do, with links to every event.">
+<link rel="canonical" href="https://letsgetouteastside.com/p/2026-11-30-week/">
+<meta name="theme-color" content="#0E6B47">
+<style>
+/* Mobile first: most visits come from the Instagram and TikTok in-app browsers.
+   Same visual language as the slides: guide-sign green headings, paper list. */
+@font-face { font-family: "Overpass"; src: url("../../assets/Overpass.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Atkinson"; src: url("../../assets/AtkinsonHyperlegible-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Atkinson"; src: url("../../assets/AtkinsonHyperlegible-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+
+:root {
+  --bg: #F3F4EF; --surface: #FFFFFF; --ink: #16201B; --muted: #56615A; --hair: #DCE0D8;
+  --sign: #0E6B47; --sign-ink: #FFFFFF; --link: #0B5C3D;
+  --accent: #D9474B; --accent-ink: #FFFFFF;
+  --display: "Overpass", "Arial Narrow", Arial, sans-serif;
+  --body: "Atkinson", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0F1411; --surface: #18201B; --ink: #E5EBE6; --muted: #9DAAA2; --hair: #2B352F;
+          --sign: #13744E; --link: #7FD1A8; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 12px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.5 var(--body); -webkit-font-smoothing: antialiased; }
+a { color: var(--link); }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.wrap { max-width: 720px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); }
+
+/* header sign */
+header { background: var(--sign); color: var(--sign-ink); padding-top: env(safe-area-inset-top); }
+header .wrap { padding-block: 22px 26px; }
+.signbox { border: 4px solid var(--sign-ink); border-radius: 14px; padding: 18px 20px 20px; position: relative; }
+.tab { position: absolute; top: -4px; right: 18px; transform: translateY(-100%); background: var(--accent); color: var(--accent-ink);
+  font: 800 13px/1 var(--display); letter-spacing: .08em; text-transform: uppercase; padding: 8px 10px 6px; border-radius: 8px 8px 0 0; }
+.eyebrow { font: 700 17px var(--display); opacity: .92; }
+h1 { font: 800 clamp(40px, 11vw, 64px)/1 var(--display); margin: 4px 0 6px; letter-spacing: -.01em; }
+.dates { font: 700 22px var(--display); }
+.lede { margin: 14px 0 0; font-size: 16px; opacity: .92; max-width: 60ch; }
+.switches { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 14px; }
+.switch { display: inline-block; color: var(--sign-ink); font: 700 15px var(--display); }
+.topbar { display: flex; align-items: center; margin-bottom: 4px; }
+.home { display: block; width: 52px; height: 52px; border-radius: 12px; overflow: hidden; box-shadow: 0 0 0 2px rgba(255,255,255,.25); }
+.home img { display: block; width: 100%; height: 100%; }
+.home:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+/* sticky chips */
+/* City (or day) buttons wrap onto as many rows as they need, and each row stretches to the
+   full width, so every city is visible at once with no hidden sideways scroll. */
+nav { background: var(--bg); border-bottom: 1px solid var(--hair); }
+nav .wrap { display: flex; flex-wrap: wrap; gap: 8px; padding-block: 14px; }
+nav a { flex: 1 1 auto; text-align: center; text-decoration: none; color: var(--ink); background: var(--surface);
+  border: 1px solid var(--hair); border-radius: 999px; padding: 8px 12px 6px; font: 700 15px var(--display); white-space: nowrap; }
+nav a:hover { border-color: var(--sign); }
+[hidden] { display: none !important; }
+/* city filter: tap any number of cities; none picked = everything */
+.filter { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; }
+.chip { flex: 1 1 auto; text-align: center; color: var(--ink); background: var(--surface); border: 1px solid var(--hair); border-radius: 999px;
+  padding: 8px 12px 6px; font: 700 15px var(--display); white-space: nowrap; cursor: pointer; }
+.chip:hover { border-color: var(--sign); }
+.chip:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.chip .n { font-weight: 600; opacity: .6; margin-left: 6px; font-variant-numeric: tabular-nums; }
+.chip[aria-pressed="true"] { background: var(--sign); border-color: var(--sign); color: var(--sign-ink); }
+.chip[aria-pressed="true"] .n { opacity: .85; }
+.chip[data-area][aria-pressed="true"]::before { content: "✓ "; }
+.filter-status { width: 100%; margin: 2px 0 0; font: 600 14px var(--display); color: var(--muted); }
+.filter-status button { background: none; border: 0; padding: 0; margin-left: 6px; color: var(--link); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; }
+.jump .lbl { align-self: center; font: 700 14px var(--display); color: var(--muted); margin-right: 2px; }
+nav.js .jump.cities { display: none; }
+nav .filter + .jump { margin-top: 6px; }
+nav .filter + .jump a { flex: 0 1 auto; padding: 5px 12px 3px; font-size: 14px; }
+.top { display: inline-block; margin-top: 12px; font: 700 15px var(--display); text-decoration: none; }
+
+/* sections */
+main .wrap { padding-block: 8px 40px; }
+section { margin-top: 30px; }
+.section-head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+.shield { font: 800 14px/1 var(--display); padding: 6px 8px 4px; border-radius: 6px; background: var(--sign); color: var(--sign-ink); }
+.shield.i { background: #1F4E9C; border-top: 4px solid #C8102E; border-radius: 6px 6px 12px 12px; }
+h2 { font: 800 26px/1.1 var(--display); margin: 0; }
+.section-head .sub { color: var(--muted); font: 600 15px var(--display); }
+
+.list { background: var(--surface); border: 1px solid var(--hair); border-radius: 16px; overflow: hidden; }
+.ev { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 4px 14px; padding: 16px; }
+.ev:not([hidden]) ~ .ev { border-top: 1px solid var(--hair); }   /* a rule between visible events, even when filtered */
+.when { font-family: var(--display); font-variant-numeric: tabular-nums; line-height: 1.2; padding-top: 2px; }
+.when .d { display: block; font-weight: 800; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--sign); }
+@media (prefers-color-scheme: dark) { .when .d { color: var(--link); } }
+.when .t { display: block; font-weight: 700; font-size: 15px; }
+.ev h3 { font: 700 18px/1.25 var(--body); margin: 0; overflow-wrap: anywhere; }
+.where { color: var(--muted); font-size: 15px; margin-top: 2px; overflow-wrap: anywhere; }
+.free { display: inline-block; background: var(--accent); color: var(--accent-ink); font: 800 11px/1 var(--display);
+  letter-spacing: .08em; padding: 5px 6px 3px; border-radius: 4px; margin-right: 6px; vertical-align: 2px; }
+.blurb { overflow-wrap: anywhere; margin: 6px 0 0; font-size: 15px; color: var(--ink); opacity: .86; }
+.actions { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; margin-top: 10px; font: 700 15px var(--display); }
+.actions a { text-decoration: none; padding: 4px 0; }
+.actions a:hover { text-decoration: underline; }
+/* add-to-calendar menu: a plain <details>, so it works without scripts */
+.actions { position: relative; }               /* the menu hangs off the whole row, so it never runs off a phone screen */
+.cal summary { list-style: none; cursor: pointer; color: var(--link); padding: 4px 0; font: 700 15px var(--display); }
+.actions .cal summary::before, .actions .cal[open] summary::before { content: none; }
+.cal summary::-webkit-details-marker { display: none; }
+.cal summary::after { content: " ▾"; font-size: .8em; }
+.cal[open] summary::after { content: " ▴"; }
+.cal .menu { position: absolute; z-index: 20; top: calc(100% + 4px); left: 0; width: min(300px, 100%); background: var(--surface);
+  border: 1px solid var(--hair); border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.18); padding: 6px; }
+.actions .cal .menu a { display: block; padding: 10px 12px 8px; border-radius: 8px; color: var(--ink); }
+.actions .cal .menu a:hover, .actions .cal .menu a:focus-visible { background: var(--bg); text-decoration: none; }
+.cal .menu small { display: block; font: 400 13px var(--body); color: var(--muted); margin-top: 1px; }
+.cal .menu p { margin: 4px 12px 6px; font: 400 13px/1.35 var(--body); color: var(--muted); }
+
+details { margin-top: 10px; }
+summary { cursor: pointer; font: 700 16px var(--display); color: var(--link); padding: 10px 2px; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::before { content: "+ "; }
+details[open] summary::before { content: "− "; }
+details .ev { padding: 12px 16px; }
+details .ev h3 { font-size: 16px; }
+
+.note { background: var(--surface); border: 1px solid var(--hair); border-radius: 14px; padding: 14px 16px; margin-top: 18px; font-size: 15px; }
+.cta { display: inline-block; margin-top: 10px; background: var(--sign); color: var(--sign-ink); text-decoration: none;
+  font: 800 17px var(--display); padding: 12px 16px 9px; border-radius: 10px; }
+/* map card: the big invitation to open the map */
+.mapcard { display: grid; grid-template-columns: minmax(0, 1fr); margin: 18px 0 4px; background: var(--surface); color: var(--ink);
+  border: 2px solid var(--sign); border-radius: 18px; overflow: hidden; text-decoration: none;
+  box-shadow: 0 6px 20px rgba(14, 107, 71, .18); transition: transform .15s ease, box-shadow .15s ease; }
+.mapcard:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(14, 107, 71, .26); }
+.mapcard .mm { display: block; width: 100%; height: 260px; }
+.mm-land { fill: #E6EADF; } .mm-water path { fill: #BFD9E6; }
+.mm-names text { font: 700 11px var(--display); fill: #56615A; letter-spacing: .02em; paint-order: stroke; stroke: #E6EADF; stroke-width: 3px; stroke-linejoin: round; }
+.mm-dots circle { fill: var(--accent); stroke: #16201B; stroke-width: 1.6; }
+.mm-roads path { fill: none; stroke: #FFFFFF; stroke-linecap: round; stroke-linejoin: round; }
+.mm-arterial .c { stroke: #D3D8CD; stroke-width: 2.4; } .mm-arterial path { stroke-width: 1.2; }
+.mm-highway .c { stroke: #BCC3B6; stroke-width: 3.6; } .mm-highway path { stroke-width: 2.2; }
+.mm-motorway .c { stroke: #9FA89A; stroke-width: 5; } .mm-motorway path { stroke-width: 3.2; }
+@media (prefers-color-scheme: dark) {
+  .mm-land { fill: #1E2621; } .mm-water path { fill: #213847; } .mm-names text { fill: #9DAAA2; stroke: #1E2621; }
+  .mm-roads path { stroke: #3A4640; } .mm-roads .c { stroke: #151B17; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .mm-dots circle { animation: drop .5s ease-out backwards; }
+  .mm-dots circle:nth-child(3n) { animation-delay: .1s; } .mm-dots circle:nth-child(3n+1) { animation-delay: .2s; }
+}
+@keyframes drop { from { opacity: 0; transform: translateY(-8px); } }
+.mapcard-body { padding: 16px 18px 18px; display: grid; gap: 4px; }
+.kicker { font: 800 12px var(--display); letter-spacing: .1em; text-transform: uppercase; color: var(--sign); }
+@media (prefers-color-scheme: dark) { .kicker { color: var(--link); } }
+/* newsletter sign-up, between the map card and the events */
+.signup { margin: 14px 0 4px; background: var(--surface); border: 1px solid var(--hair); border-radius: 18px; padding: 16px 18px 14px; display: grid; gap: 4px; }
+.signup > * { min-width: 0; }
+.signup-text { display: grid; gap: 4px; }
+.signup strong { font: 800 22px/1.15 var(--display); }
+.signup .sub2 { color: var(--muted); font-size: 15px; }
+.signup-form { margin-top: 8px; min-height: 52px; border-radius: 12px; overflow: hidden; }   /* round off the beehiiv form's square corners */
+.signup-form iframe { display: block; border-radius: 12px; color-scheme: light; }   /* match the form's own scheme, or dark mode paints a white backdrop behind it */
+.signup-alt { font-size: 13px; color: var(--muted); }
+.signup-alt a { color: var(--link); }
+@media (min-width: 760px) { .signup { grid-template-columns: 1fr 1.1fr; align-items: center; column-gap: 22px; }
+  .signup-form { margin-top: 0; } .signup-alt { grid-column: 2; } }
+.mapcard strong { font: 800 26px/1.1 var(--display); }
+.mapcard .sub2 { color: var(--muted); font-size: 15px; }
+.mapcard .go { justify-self: start; margin-top: 10px; background: var(--sign); color: var(--sign-ink); font: 800 17px var(--display);
+  padding: 12px 18px 9px; border-radius: 10px; }
+@media (min-width: 640px) {
+  .mapcard { grid-template-columns: 1.15fr 1fr; align-items: center; }
+  .mapcard .mm { height: 100%; min-height: 250px; }
+  .mapcard-body { padding: 22px; }
+}
+/* floating map button once the card has scrolled away */
+.fab { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: calc(18px + env(safe-area-inset-bottom)); z-index: 10;
+  display: inline-flex; align-items: center; gap: 8px; background: var(--sign); color: var(--sign-ink); text-decoration: none;
+  font: 800 16px var(--display); padding: 13px 18px 11px; border-radius: 999px; box-shadow: 0 6px 18px rgba(0,0,0,.28);
+  opacity: 0; transform: translateY(16px); pointer-events: none; transition: opacity .2s, transform .2s; }
+.fab.show { opacity: 1; transform: none; pointer-events: auto; }
+.fab svg { width: 18px; height: 18px; }
+footer { color: var(--muted); font-size: 14px; padding-bottom: calc(40px + env(safe-area-inset-bottom)); }
+footer p { margin: 8px 0; max-width: 62ch; }
+.eyebrow .dot { display: inline-block; width: .2em; height: .2em; border-radius: 50%; background: currentColor; opacity: .8; margin: 0 .45em; vertical-align: .22em; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="topbar"><a class="home" href="../../weekend/" aria-label="Let&#39;s Get Out home: this weekend's events"><img src="../../assets/logo.png" alt="" width="52" height="52"></a></div>
+    <div class="signbox" style="margin-top: 26px">
+      <span class="tab">117 things to do</span>
+      <div class="eyebrow">Let&#39;s Get Out<span class="dot" aria-hidden="true"></span>Eastside</div>
+      <h1>This Week</h1>
+      <div class="dates">Nov 30 – Dec 6</div>
+    </div>
+    <p class="lede">This is the saved list for Nov 30 – Dec 6. The picks from @letsgetouteastside, with a link, a map and a calendar file for each one. Times come from city, library and venue calendars, so check the event page before you head out.</p>
+    <div class="switches">
+      <a class="switch" href="../../weekend/">This weekend →</a>
+    </div>
+  </div>
+</header>
+
+
+<div class="wrap">
+  <a class="mapcard" id="mapcard" href="../../map/#from=2026-11-30&amp;to=2026-12-06">
+    <svg class="mm" viewBox="0 0 400 453" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Map preview: 105 events Nov 30 – Dec 6" xmlns="http://www.w3.org/2000/svg"><rect class="mm-land" width="400" height="453"/><g class="mm-water" fill-rule="evenodd"><path d="M6.8,154.5L9.1,158.2L11.1,156.6L11.2,158.4L10.3,159.0L10.0,159.5L10.1,160.1L14.2,159.6L16.1,158.9L16.4,157.4L17.5,157.3L17.7,159.0L23.3,158.8L25.2,161.8L24.0,171.8L19.9,178.7L21.9,186.2L17.3,206.5L16.5,212.6L18.1,217.1L16.4,222.9L22.0,236.4L23.9,235.5L31.2,242.1L30.3,244.2L32.9,246.1L36.6,257.2L40.6,255.0L40.4,246.0L43.3,246.0L46.3,254.9L43.9,259.3L38.3,260.5L38.4,264.0L34.9,269.5L33.4,276.3L36.4,285.7L34.2,289.5L44.1,299.0L52.2,301.2L66.1,312.2L71.2,312.1L78.6,307.5L76.7,299.1L71.6,292.4L76.7,283.1L76.3,279.2L82.6,272.3L82.1,255.6L84.7,253.8L88.0,244.8L83.7,236.1L90.3,230.4L77.6,224.6L72.0,210.8L72.1,205.3L68.5,199.1L69.1,195.5L74.8,197.9L74.1,195.2L65.2,188.3L62.4,196.3L58.0,190.0L51.6,188.9L48.6,177.3L50.6,155.5L56.8,165.1L56.9,162.0L58.2,162.5L56.4,158.5L57.8,148.8L59.4,150.6L60.7,162.9L63.5,160.3L64.6,152.6L67.6,148.1L69.9,148.1L72.1,152.8L76.7,150.8L74.2,143.8L75.7,126.0L70.2,119.8L67.3,109.9L67.6,102.9L72.4,95.2L66.1,92.4L59.2,99.9L50.4,97.5L37.7,80.9L30.9,55.4L32.5,55.2L34.3,47.8L38.3,42.6L38.0,37.0L40.4,34.7L28.9,36.1L19.5,46.7L17.3,56.8L20.9,63.4L21.2,74.5L27.9,103.4L34.2,110.3L44.6,112.5L46.5,117.7L39.0,130.6L31.1,135.5L30.1,142.3L24.5,148.3L24.5,153.0L21.2,147.4L16.4,143.6L15.7,143.6L14.0,146.7L10.0,147.0L10.3,141.5L6.8,154.5ZM42.4,225.3L40.9,212.6L44.2,213.1L46.7,209.2L52.7,213.1L59.9,210.0L62.3,214.6L62.1,219.5L78.8,229.0L73.0,244.0L72.9,270.6L61.7,286.1L52.6,280.4L48.5,275.0L48.4,270.2L52.5,266.6L54.0,258.6L57.5,252.2L57.3,245.2L55.3,238.6L42.4,225.3Z"/><path d="M144.1,199.0L146.7,206.3L144.1,226.4L145.4,231.5L156.4,236.7L163.2,237.2L170.0,252.9L177.0,250.2L178.5,246.7L177.1,245.6L184.7,245.1L184.7,240.6L177.0,238.1L169.5,226.4L164.9,223.8L161.2,214.6L166.6,205.5L166.3,202.4L175.1,191.0L175.8,186.7L173.2,179.2L173.5,169.6L164.6,159.8L165.6,159.1L157.1,144.9L146.9,148.3L151.9,160.1L161.2,168.3L161.7,177.4L159.1,182.4L147.2,192.4L144.1,199.0Z"/></g><g class="mm-roads"><g class="mm-arterial"><path class="c" d="M12,76L18,77L23,92L23,99M90,119L106,119L112,121M82,119L74,122M29,278L29,291L35,290M16,247L22,255L28,269L29,278M78,184L79,201L83,211M94,186L121,186M121,202L121,124M198,283L199,267M121,165L121,202M137,125L117,124L105,119M78,154L74,136L75,123M35,290L38,291L43,298M198,283L200,288L208,298M6,85L12,71L12,58L16,51M12,62L13,57L18,45L26,38M46,34L70,42L71,40M28,129L22,131L16,138L7,139L4,157M163,143L171,145L179,144M137,120L137,125L148,129M129,98L129,81L126,69L123,64M106,34L105,38L101,39L104,44L108,48L114,61L120,61M235,55L235,70M235,174L229,174L223,165L214,159L197,155L189,148L179,144L171,145L163,143M103,206L96,200L91,199L90,198M102,239L102,230M121,220L121,202M23,99L31,107M98,183L121,176M83,211L86,205L86,190L92,190M104,272L107,280L106,284L109,290M163,143L158,141L151,132M137,120L131,109L129,98M141,127L152,133M103,224L105,219L106,214L103,207M104,272L105,265L103,256L104,251L100,242L102,239M24,39L19,32L13,29M20,41L30,34L41,33L55,36L70,42L71,34L74,33M68,-3L66,1L65,8L69,19M69,19L74,28M74,33L79,33M84,37L92,33M7,290L13,304L10,316L19,336L16,346M63,311L67,322L67,334M15,350L9,368L10,387L9,401M35,323L39,329L47,332M89,310L92,314L98,306L102,306L106,308L111,306M67,334L69,339L66,344M67,334L59,336L55,334M81,369L82,416L78,421L78,450L79,450M82,376L82,370L78,367L74,356L74,346M71,446L74,450L79,450L87,455M45,435L44,429L44,387L47,378L46,371L48,369L46,351M209,454L210,462M207,447L202,439L192,430L193,419L197,413L197,410L183,386L173,375L171,365L166,356L161,354M167,357L164,354L134,352L111,346L94,337L90,337L82,329M35,290L38,291L45,300L51,301L63,311M59,407L44,407M29,387L20,401L21,406M235,374L233,369L229,363L216,353L204,335L209,316L208,298L201,290M63,439L71,446M35,323L23,309L23,304M245,34L235,43L234,63L236,88M307,238L306,239L299,235L289,234L281,229L275,228L268,225L259,217L253,207L253,200L256,191L254,183L240,176L230,174L227,171M307,237L306,233L288,209L288,205L291,177L286,167L286,161L292,132L292,120L267,107L252,106L245,103L237,91L236,85M307,238L317,240L323,245L334,249L340,254L345,254L341,257L345,263L344,266L346,268M347,269L357,291L364,298M244,1L257,21L254,27L236,42M373,324L382,315L356,290M240,379L234,373L233,369L227,362M245,384L240,379"/><path d="M12,76L18,77L23,92L23,99M90,119L106,119L112,121M82,119L74,122M29,278L29,291L35,290M16,247L22,255L28,269L29,278M78,184L79,201L83,211M94,186L121,186M121,202L121,124M198,283L199,267M121,165L121,202M137,125L117,124L105,119M78,154L74,136L75,123M35,290L38,291L43,298M198,283L200,288L208,298M6,85L12,71L12,58L16,51M12,62L13,57L18,45L26,38M46,34L70,42L71,40M28,129L22,131L16,138L7,139L4,157M163,143L171,145L179,144M137,120L137,125L148,129M129,98L129,81L126,69L123,64M106,34L105,38L101,39L104,44L108,48L114,61L120,61M235,55L235,70M235,174L229,174L223,165L214,159L197,155L189,148L179,144L171,145L163,143M103,206L96,200L91,199L90,198M102,239L102,230M121,220L121,202M23,99L31,107M98,183L121,176M83,211L86,205L86,190L92,190M104,272L107,280L106,284L109,290M163,143L158,141L151,132M137,120L131,109L129,98M141,127L152,133M103,224L105,219L106,214L103,207M104,272L105,265L103,256L104,251L100,242L102,239M24,39L19,32L13,29M20,41L30,34L41,33L55,36L70,42L71,34L74,33M68,-3L66,1L65,8L69,19M69,19L74,28M74,33L79,33M84,37L92,33M7,290L13,304L10,316L19,336L16,346M63,311L67,322L67,334M15,350L9,368L10,387L9,401M35,323L39,329L47,332M89,310L92,314L98,306L102,306L106,308L111,306M67,334L69,339L66,344M67,334L59,336L55,334M81,369L82,416L78,421L78,450L79,450M82,376L82,370L78,367L74,356L74,346M71,446L74,450L79,450L87,455M45,435L44,429L44,387L47,378L46,371L48,369L46,351M209,454L210,462M207,447L202,439L192,430L193,419L197,413L197,410L183,386L173,375L171,365L166,356L161,354M167,357L164,354L134,352L111,346L94,337L90,337L82,329M35,290L38,291L45,300L51,301L63,311M59,407L44,407M29,387L20,401L21,406M235,374L233,369L229,363L216,353L204,335L209,316L208,298L201,290M63,439L71,446M35,323L23,309L23,304M245,34L235,43L234,63L236,88M307,238L306,239L299,235L289,234L281,229L275,228L268,225L259,217L253,207L253,200L256,191L254,183L240,176L230,174L227,171M307,237L306,233L288,209L288,205L291,177L286,167L286,161L292,132L292,120L267,107L252,106L245,103L237,91L236,85M307,238L317,240L323,245L334,249L340,254L345,254L341,257L345,263L344,266L346,268M347,269L357,291L364,298M244,1L257,21L254,27L236,42M373,324L382,315L356,290M240,379L234,373L233,369L227,362M245,384L240,379"/></g><g class="mm-highway"><path class="c" d="M309,307L305,332L302,338L299,340L290,342L282,349L271,350L264,355L260,362L254,369L251,379M141,462L182,435L191,425L195,413L226,396L237,386L251,379M66,344L68,366L64,392L65,413L63,418L50,431L47,437M12,429L22,431L24,440L30,446L45,444"/><path d="M309,307L305,332L302,338L299,340L290,342L282,349L271,350L264,355L260,362L254,369L251,379M141,462L182,435L191,425L195,413L226,396L237,386L251,379M66,344L68,366L64,392L65,413L63,418L50,431L47,437M12,429L22,431L24,440L30,446L45,444"/></g><g class="mm-motorway"><path class="c" d="M82,226L128,228L148,238L161,249L184,262L195,266L206,278L217,273L235,279L240,279L247,274L264,278L267,280L272,288L296,306L343,297L346,299L360,317M50,164L60,166L74,158L80,160L88,170L101,172L113,173L126,163L127,158L125,144L129,135L132,132L145,132L148,125M63,-10L82,5L91,31L87,71L94,93L89,129L88,192L93,204L93,214L98,227L95,237M90,242L83,258L83,272L81,278L81,305L84,316M35,353L43,353L55,348L70,347L76,343L77,337L85,322L81,304L81,282L84,272M255,277L266,279L272,288L296,306L343,297L346,299L360,317L373,325L383,340L414,342M95,237L90,242"/><path d="M82,226L128,228L148,238L161,249L184,262L195,266L206,278L217,273L235,279L240,279L247,274L264,278L267,280L272,288L296,306L343,297L346,299L360,317M50,164L60,166L74,158L80,160L88,170L101,172L113,173L126,163L127,158L125,144L129,135L132,132L145,132L148,125M63,-10L82,5L91,31L87,71L94,93L89,129L88,192L93,204L93,214L98,227L95,237M90,242L83,258L83,272L81,278L81,305L84,316M35,353L43,353L55,348L70,347L76,343L77,337L85,322L81,304L81,282L84,272M255,277L266,279L272,288L296,306L343,297L346,299L360,317L373,325L383,340L414,342M95,237L90,242"/></g></g><g class="mm-dots"><circle cx="165.8" cy="41.0" r="5"/><circle cx="109.8" cy="41.0" r="5"/><circle cx="122.9" cy="62.6" r="5"/><circle cx="122.2" cy="61.5" r="5"/><circle cx="132.4" cy="118.6" r="5"/><circle cx="121.5" cy="153.2" r="5"/><circle cx="107.6" cy="38.8" r="5"/><circle cx="111.3" cy="236.2" r="5"/><circle cx="84.4" cy="127.3" r="5"/><circle cx="178.2" cy="256.7" r="5"/><circle cx="79.3" cy="102.5" r="5"/><circle cx="199.3" cy="278.3" r="5"/><circle cx="129.5" cy="200.6" r="5"/><circle cx="352.0" cy="281.5" r="5"/><circle cx="134.5" cy="124.0" r="5"/><circle cx="104.0" cy="198.5" r="5"/><circle cx="195.6" cy="268.6" r="5"/><circle cx="132.4" cy="184.4" r="5"/><circle cx="83.6" cy="331.1" r="5"/><circle cx="85.8" cy="79.8" r="5"/><circle cx="116.4" cy="61.5" r="5"/><circle cx="89.5" cy="69.0" r="5"/><circle cx="198.5" cy="280.4" r="6.5"/><circle cx="93.8" cy="312.8" r="6.5"/><circle cx="200.0" cy="279.3" r="6.5"/><circle cx="117.8" cy="24.8" r="6.5"/><circle cx="72.7" cy="32.4" r="6.5"/><circle cx="302.5" cy="238.4" r="6.5"/><circle cx="198.5" cy="204.9" r="6.5"/><circle cx="64.7" cy="240.5" r="6.5"/><circle cx="235.6" cy="53.9" r="6.5"/><circle cx="97.5" cy="64.7" r="6.5"/><circle cx="104.0" cy="271.8" r="6.5"/><circle cx="82.9" cy="128.3" r="6.5"/><circle cx="79.3" cy="306.3" r="6.5"/><circle cx="78.5" cy="332.2" r="8"/><circle cx="117.1" cy="237.3" r="8"/><circle cx="132.4" cy="119.7" r="8"/><circle cx="117.8" cy="22.7" r="8"/><circle cx="190.5" cy="442.2" r="8"/><circle cx="77.8" cy="123.0" r="8"/><circle cx="289.5" cy="151.0" r="8"/><circle cx="113.5" cy="365.6" r="8"/><circle cx="84.4" cy="183.4" r="8"/></g><g class="mm-names"><text x="72.1" y="21.9" text-anchor="end">Bothell</text><text x="67.7" y="117.0" text-anchor="end">Kirkland</text><text x="153.1" y="131.1" text-anchor="start">Redmond</text><text x="70.9" y="196.0" text-anchor="end">Bellevue</text><text x="205.6" y="191.3" text-anchor="start">Sammamish</text><text x="209.7" y="284.3" text-anchor="start">Issaquah</text><text x="61.599999999999994" y="335.2" text-anchor="end">Renton</text><text x="342.4" y="269.8" text-anchor="end">Snoqualmie</text><text x="372.5" y="331.4" text-anchor="end">North Bend</text><text x="199.6" y="432.6" text-anchor="start">Maple Valley</text><text x="63.9" y="262.5" text-anchor="middle">Mercer Island</text><text x="112.5" y="34.5" text-anchor="start">Woodinville</text><text x="135.3" y="475.7" text-anchor="end">Covington</text></g></svg>
+    <div class="mapcard-body">
+      <span class="kicker">Live map</span>
+      <strong>What's near you?</strong>
+      <span class="sub2">All 120 events this week on one map. Find the closest, filter to free or kid-friendly, and get directions.</span>
+      <span class="go">Open the map →</span>
+    </div>
+  </a>
+</div>
+
+
+
+<div class="wrap">
+  <section class="signup" aria-labelledby="signup-h">
+    <div class="signup-text">
+      <span class="kicker">Free newsletter</span>
+      <strong id="signup-h">Get the list every Thursday</strong>
+      <span class="sub2">The best events for the week ahead, a spot worth the drive, and an idea for a cozy night in.</span>
+    </div>
+    <div class="signup-form"><script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="09827881-11f3-4d05-8675-afe01d44c90b"></script></div>
+    <span class="signup-alt">Box not showing? <a href="https://lets-get-outs-newsletter.beehiiv.com/" rel="noopener" target="_blank">Sign up here</a></span>
+  </section>
+</div>
+
+
+<nav id="cities" aria-label="Filter by city">
+  <div class="wrap">
+    
+    <div class="filter" role="group" aria-label="Show events in" hidden>
+      <button type="button" class="chip all" aria-pressed="true">All cities</button>
+      <button type="button" class="chip" data-area="bellevue" aria-pressed="false">Bellevue<span class="n">22</span></button><button type="button" class="chip" data-area="redmond" aria-pressed="false">Redmond<span class="n">6</span></button><button type="button" class="chip" data-area="kirkland" aria-pressed="false">Kirkland<span class="n">16</span></button><button type="button" class="chip" data-area="woodinville" aria-pressed="false">Woodinville, Bothell &amp; Kenmore<span class="n">18</span></button><button type="button" class="chip" data-area="issaquah" aria-pressed="false">Issaquah &amp; Sammamish<span class="n">11</span></button><button type="button" class="chip" data-area="snoqualmie" aria-pressed="false">Snoqualmie Valley<span class="n">13</span></button><button type="button" class="chip" data-area="renton" aria-pressed="false">Renton &amp; Newcastle<span class="n">19</span></button><button type="button" class="chip" data-area="mercer-island" aria-pressed="false">Mercer Island<span class="n">3</span></button><button type="button" class="chip" data-area="maple-valley" aria-pressed="false">Maple Valley &amp; Covington<span class="n">9</span></button>
+      <p class="filter-status" id="filter-status" aria-live="polite"></p>
+    </div>
+    
+    <div class="jump days">
+      <span class="lbl">Jump to</span>
+      <a href="#monday">Mon</a><a href="#tuesday">Tue</a><a href="#wednesday">Wed</a><a href="#thursday">Thu</a><a href="#friday">Fri</a><a href="#saturday">Sat</a><a href="#sunday">Sun</a>
+    </div>
+  </div>
+</nav>
+
+
+
+<main>
+  <div class="wrap">
+    
+    <section id="monday" aria-labelledby="h-monday">
+      <div class="section-head">
+        <span class="shield">MON</span>
+        <h2 id="h-monday">Monday</h2>
+        <span class="sub">Nov 30</span>
+      </div>
+      <div class="list"><article class="ev" data-area="maple-valley">
+  <div class="when"><span class="t">10:30 AM</span></div>
+  <div>
+    <h3>Crafts for 3s, 4s and 5s</h3>
+    <div class="where"><span class="free">FREE</span>Maple Valley Library</div>
+    <p class="blurb">Enjoy a story and get creative with crafts designed for busy little hands. Sponsored by the Maple Valley Library Guild. Ages 3 to 5 with…</p>
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6a820a122dac6e00371f777a" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=e8c094e8-a30f-498a-a837-ddd6efc3ef2b%3A202611301030">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Maple+Valley+Library%2C+21844+SE+248th+Street%2C+Maple+Valley%2C+WA+98038" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/358621a74d9074c2.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/358621a74d9074c2.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="kirkland">
+  <div class="when"><span class="t">4:30 PM</span></div>
+  <div>
+    <h3>STEAM Family Story Time</h3>
+    <div class="where"><span class="free">FREE</span>Kirkland Library</div>
+    <p class="blurb">Join Librarian Amy for stories, music, movement and rhymes followed by a related STEAM (Science, Technology, Engineering, Art, or Music)…</p>
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ab6edb060748300382995b9" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=6b1c461e-7afd-4a8f-8d26-b9e6c46bbe66%3A202611301630">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Kirkland+Library%2C+308+Kirkland+Avenue%2C+Kirkland%2C+WA+98033" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/b155846ce10e7462.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/b155846ce10e7462.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article></div>
+      
+      <a class="top" href="#cities">↑ Cities and days</a>
+    </section>
+    
+    <section id="tuesday" aria-labelledby="h-tuesday">
+      <div class="section-head">
+        <span class="shield">TUE</span>
+        <h2 id="h-tuesday">Tuesday</h2>
+        <span class="sub">Dec 1</span>
+      </div>
+      <div class="list"><article class="ev" data-area="renton">
+  <div class="when"><span class="t">10:30 AM</span></div>
+  <div>
+    <h3>Baby Story Time</h3>
+    <div class="where"><span class="free">FREE</span>Fairwood Library, Renton</div>
+    <p class="blurb">Enjoy bouncy rhymes, songs, and stories with your baby. Connect and have fun with other families. A short play time follows. Ages newborn…</p>
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6aa09cec4cb69d003e26b42a" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=ec93eeb4-7467-46b2-870c-680857f10a4a%3A202612011030">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Fairwood+Library%2C+17009+140th+Avenue+SE%2C+Renton%2C+WA+98058" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/3689d7d913b76238.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/3689d7d913b76238.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">1 PM</span></div>
+  <div>
+    <h3>2024 Construction and Fire Code Community Information &amp; Engagement Session</h3>
+    <div class="where"><span class="free">FREE</span>Bellevue</div>
+    
+    <div class="actions">
+      <a href="https://bellevuewa.gov/events/2024-construction-fire-code-community-information-engagement-session-0" rel="noopener" target="_blank">Event page ↗</a>
+      
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Virtual+via+Microsoft+Teams%2C+Bellevue%2C+WA" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/d407b4ceeb8b0dff.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/d407b4ceeb8b0dff.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="snoqualmie">
+  <div class="when"><span class="t">2 PM</span></div>
+  <div>
+    <h3>Aging Well: Planning Ahead for the Care You Want</h3>
+    <div class="where"><span class="free">FREE</span>Fall City Library</div>
+    <p class="blurb">Join Abby Durr, a senior living advisor and owner of Silver Age Care Advisors, and Kandy Samy, owner of Veritas In Home Care, a culturally…</p>
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ab2cf3eca248a0029179f78" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=7131326e-ba6e-4ca1-abce-16cc573f549b%3A202612011400">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Fall+City+Library%2C+33415+SE+42nd+Place%2C+Fall+City%2C+WA+98024" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/285eb2d40f43bb0a.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/285eb2d40f43bb0a.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="renton">
+  <div class="when"><span class="t">4 PM</span></div>
+  <div>
+    <h3>English Language Learners (ELL) Classes</h3>
+    <div class="where"><span class="free">FREE</span>Renton Library</div>
+    <p class="blurb">Learn English reading, writing, grammar and conversation skills with an experienced teacher. Taught by Bashir Amani Registration not…</p>
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6afb77c4f018c30033443f57" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=1933460c-b563-4593-bf28-9d282113878e%3A202612011600">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Renton+Library%2C+100+Mill+Avenue+S%2C+Renton%2C+WA+98057" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/f9e73b24b2621b4d.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/f9e73b24b2621b4d.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="issaquah">
+  <div class="when"><span class="t">4 PM</span></div>
+  <div>
+    <h3>Sammamish LGBTQ+ Youth Group</h3>
+    <div class="where"><span class="free">FREE</span>Sammamish Library</div>
+    <p class="blurb">Join a fun social group with Lambert House volunteers and peers ages 11 to 22! We offer new activities every month. This group is open to…</p>
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/69b0a317b48451fc3c080871" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=60744d04-3c4d-4f40-b099-7a2d0e08f3d3%3A202612011600">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Sammamish+Library%2C+825+228th+Avenue+SE%2C+Sammamish%2C+WA+98075" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/960c405581342dff.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/960c405581342dff.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article></div>
+      
+      <details class="more">
+        <summary><span class="mc">10</span> more on Tuesday</summary>
+        <div class="list"><article class="ev" data-area="issaquah">
+  <div class="when"><span class="t">3:30 PM</span></div>
+  <div>
+    <h3>Chess Club</h3>
+    <div class="where"><span class="free">FREE</span>Issaquah Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ad2a13496ec3a003adb1c46" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=08db6fe8-f3f2-46fc-8da5-bc150587b916%3A202612011530">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Issaquah+Library%2C+10+W+Sunset+Way%2C+Issaquah%2C+WA+98027" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/4d33781a6c2c1c2c.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/4d33781a6c2c1c2c.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="snoqualmie">
+  <div class="when"><span class="t">4 PM</span></div>
+  <div>
+    <h3>Stealth Robotics STEM Night</h3>
+    <div class="where"><span class="free">FREE</span>Carnation Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6aeac138ebad2200454a32b1" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=0a0de71d-7aba-454b-a7b2-1a2a5018bd66%3A202612011600">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Carnation+Library%2C+4804+Tolt+Avenue%2C+Carnation%2C+WA+98014" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/3aecfdea9e49f714.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/3aecfdea9e49f714.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="mercer-island">
+  <div class="when"><span class="t">4:15 PM</span></div>
+  <div>
+    <h3>Building Club</h3>
+    <div class="where"><span class="free">FREE</span>Mercer Island Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ac55ed9de300e004518ae83" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=2ae78346-251e-4a5f-be34-9d242a006042%3A202612011615">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Mercer+Island+Library%2C+4400++88th+Ave+SE%2C+Mercer+Island%2C+WA+98040" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/6693da86565210ae.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/6693da86565210ae.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="snoqualmie">
+  <div class="when"><span class="t">5 PM</span></div>
+  <div>
+    <h3>Card Making Workshop</h3>
+    <div class="where"><span class="free">FREE</span>Duvall Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6af8e564899b61003313b348" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=63189202-a6cb-45f5-86f3-9d230c50685f%3A202612011700">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Duvall+Library%2C+15508+Main+Street+NE%2C+Duvall%2C+WA+98019" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/cc780ec23fb4b171.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/cc780ec23fb4b171.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="snoqualmie">
+  <div class="when"><span class="t">5:30 PM</span></div>
+  <div>
+    <h3>Fall City Strums</h3>
+    <div class="where"><span class="free">FREE</span>Fall City Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6a90c89869166f088b956ef5" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=05348883-620b-4152-b96e-9bc5d09c1ddb%3A202612011730">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Fall+City+Library%2C+33415+SE+42nd+Place%2C+Fall+City%2C+WA+98024" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/4afc7cd441493efa.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/4afc7cd441493efa.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">5:30 PM</span></div>
+  <div>
+    <h3>Winter Botanical Embroidery Basics</h3>
+    <div class="where"><span class="free">FREE</span>Newport Way Library, Bellevue</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ac5717e29c3d600332e230b" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=9d01f570-674f-4527-b06b-e1f9f442eb48%3A202612011730">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Newport+Way+Library%2C+14250+SE+Newport+Way%2C+Bellevue%2C+WA+98006-1507" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/c8504ebc643b7154.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/c8504ebc643b7154.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="redmond">
+  <div class="when"><span class="t">6 PM</span></div>
+  <div>
+    <h3>Community Writing Group</h3>
+    <div class="where"><span class="free">FREE</span>Redmond Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/690cd27206078d3600768934" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=cd81f089-5beb-4c40-954e-4b07249bc544%3A202612011800">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Redmond+Library%2C+15990+NE+85th+Street%2C+Redmond%2C+WA+98052" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/94d3fe1e99f22412.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/94d3fe1e99f22412.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="kirkland">
+  <div class="when"><span class="t">6:30 PM</span></div>
+  <div>
+    <h3>Family Story Time</h3>
+    <div class="where"><span class="free">FREE</span>Kingsgate Library, Kirkland</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6af243a906573768935e0bf4" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=1ec32b45-032b-4e12-bf0a-aa8d454fb101%3A202612011830">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Kingsgate+Library%2C+12315+NE+143rd+Street%2C+Kirkland%2C+WA+98034" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/41bc7f8a8870f645.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/41bc7f8a8870f645.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="maple-valley">
+  <div class="when"><span class="t">7 PM</span></div>
+  <div>
+    <h3>Pajama Story Time</h3>
+    <div class="where"><span class="free">FREE</span>Maple Valley Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ac29639295b3b0033ca89bd" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=596fad39-a8d3-4f3a-8817-bdb164daca3d%3A202612011900">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Maple+Valley+Library%2C+21844+SE+248th+Street%2C+Maple+Valley%2C+WA+98038" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/2a1b7e554f36df89.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/2a1b7e554f36df89.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">7 PM</span></div>
+  <div>
+    <h3>Intro to the Bellevue Makerspace</h3>
+    <div class="where"><span class="free">FREE</span>Bellevue Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6af243b696ec3a003ae078fd" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=920cc85f-ef58-493a-aa47-fa2e98e9e955%3A202612011900">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Bellevue+Library%2C+1111+110th+Avenue+NE%2C+Bellevue%2C+WA+98004" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/125d8b0347427ec2.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/125d8b0347427ec2.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article></div>
+      </details>
+      
+      <a class="top" href="#cities">↑ Cities and days</a>
+    </section>
+    
+    <section id="wednesday" aria-labelledby="h-wednesday">
+      <div class="section-head">
+        <span class="shield">WED</span>
+        <h2 id="h-wednesday">Wednesday</h2>
+        <span class="sub">Dec 2</span>
+      </div>
+      <div class="list"><article class="ev" data-area="renton">
+  <div class="when"><span class="t">All day</span></div>
+  <div>
+    <h3>Emergency Preparedness: Be Ready When It Matters Most</h3>
+    <div class="where"><span class="free">FREE</span>Fairwood Library, Renton</div>
+    <p class="blurb">Learn how you can stay informed and be prepared for floods, winter weather and unexpected emergencies. Snacks, refreshments and giveaways…</p>
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6afe43a169e1ca185848e827" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=ae0de8fa-ac54-40a5-ace6-90f260794230%3A202612020000">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Fairwood+Library%2C+17009+140th+Avenue+SE%2C+Renton%2C+WA+98058" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/f298beb203d2ef63.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/f298beb203d2ef63.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="snoqualmie">
+  <div class="when"><span class="t">10 AM</span></div>
+  <div>
+    <h3>Toddler and Preschool Yoga</h3>
+    <div class="where"><span class="free">FREE</span>Carnation Library</div>
+    <p class="blurb">Presented by Lena Rosin Yoga with Smile LLC. Little ones and their grown-ups are invited to explore yoga through movement songs, simple…</p>
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ac943a9035faf0033db8539" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=20718848-596f-4980-a684-798e4a417687%3A202612021000">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Carnation+Library%2C+4804+Tolt+Avenue%2C+Carnation%2C+WA+98014" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/4fc9651ba5c6ca05.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/4fc9651ba5c6ca05.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="kirkland">
+  <div class="when"><span class="t">10:30 AM &amp; 6 PM</span></div>
+  <div>
+    <h3>Family Story Time</h3>
+    <div class="where"><span class="free">FREE</span>Kingsgate Library, Kirkland</div>
+    <p class="blurb">Enjoy stories, music, movement and rhymes! Help develop your child&#39;s early literacy skills. Newborn to age 6 with adult. Registration not…</p>
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6af243c596ec3a003ae07906" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=6223d2d4-203f-4808-9a97-fa70f6924e80%3A202612021030">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Kingsgate+Library%2C+12315+NE+143rd+Street%2C+Kirkland%2C+WA+98034" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/6ba8f11c3f02f443.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/6ba8f11c3f02f443.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">12 PM</span></div>
+  <div>
+    <h3>High-Density Residential and Planned Unit Development LUCA Information Session</h3>
+    <div class="where"><span class="free">FREE</span>Bellevue</div>
+    
+    <div class="actions">
+      <a href="https://bellevuewa.gov/events/high-density-residential-planned-unit-development-luca-information-session" rel="noopener" target="_blank">Event page ↗</a>
+      
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Virtual+via+Microsoft+Teams%2C+Bellevue%2C+WA" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/8620a7f294fafeb1.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/8620a7f294fafeb1.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="issaquah">
+  <div class="when"><span class="t">6 PM</span></div>
+  <div>
+    <h3>Open Mic Night</h3>
+    <div class="where">Issaquah</div>
+    
+    <div class="actions">
+      <a href="https://www.issaquahwa.gov/m/calendar/event/detail/14362" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=7b0e874d-857e-4d0a-b58c-fc93239b44ed%3A202612021800">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=78+1st+Ave+NE%2C+Issaquah%2C+WA+98027" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/52abe158588e41df.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/52abe158588e41df.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article></div>
+      
+      <details class="more">
+        <summary><span class="mc">12</span> more on Wednesday</summary>
+        <div class="list"><article class="ev" data-area="renton">
+  <div class="when"><span class="t">10:30 AM</span></div>
+  <div>
+    <h3>Watercolors</h3>
+    <div class="where"><span class="free">FREE</span>Renton Highlands Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ad99bb7ebad2200454718ad" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=8ba83432-9b0d-4168-ae62-a7bcfef53f94%3A202612021030">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Renton+Highlands+Library%2C+2801+NE+10th+Street%2C+Renton%2C+WA+98056" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/a8a07edd7500dccd.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/a8a07edd7500dccd.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="issaquah">
+  <div class="when"><span class="t">11 AM</span></div>
+  <div>
+    <h3>Toddler Story Time</h3>
+    <div class="where"><span class="free">FREE</span>Sammamish Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6afcacfe4653e9002c38c4a8" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=80313149-b4de-4d68-a197-cabfe349d10b%3A202612161100">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Sammamish+Library%2C+825+228th+Avenue+SE%2C+Sammamish%2C+WA+98075" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/2fa37f43b8ab6e1d.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/2fa37f43b8ab6e1d.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">11 AM</span></div>
+  <div>
+    <h3>Intro to the Laser Cutter</h3>
+    <div class="where"><span class="free">FREE</span>Bellevue Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6abaeccae06996003a7fe5db" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=3328b880-5791-4ffc-972f-84c1380b5002%3A202612021100">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Bellevue+Library%2C+1111+110th+Avenue+NE%2C+Bellevue%2C+WA+98004" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/87667e97e6334bb3.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/87667e97e6334bb3.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="redmond">
+  <div class="when"><span class="t">12 PM</span></div>
+  <div>
+    <h3>DSHS Mobile Community Service Office</h3>
+    <div class="where"><span class="free">FREE</span>Redmond Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/68d99362291e343dacd97e44" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=6d8b4732-fa37-46a9-a838-69f059238abe%3A202612021200">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Redmond+Library%2C+15990+NE+85th+Street%2C+Redmond%2C+WA+98052" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/3f8d87086de899e1.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/3f8d87086de899e1.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="kirkland">
+  <div class="when"><span class="t">2:30 PM</span></div>
+  <div>
+    <h3>Teen Hangout</h3>
+    <div class="where"><span class="free">FREE</span>Kirkland Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6a9605e54cb69d003e24c869" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=07b5d920-88d9-423c-81ff-24683548b6c2%3A202612021430">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Kirkland+Library%2C+308+Kirkland+Avenue%2C+Kirkland%2C+WA+98033" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/ed1f65071ac9dcee.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/ed1f65071ac9dcee.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">3 PM</span></div>
+  <div>
+    <h3>Art Cart</h3>
+    <div class="where"><span class="free">FREE</span>Newport Way Library, Bellevue</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6a921fd3aafa6100295ff1de" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=709e5346-6455-49b5-b0ce-66baae272b3f%3A202612021500">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Newport+Way+Library%2C+14250+SE+Newport+Way%2C+Bellevue%2C+WA+98006-1507" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/efed901656424122.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/efed901656424122.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">3:30 PM</span></div>
+  <div>
+    <h3>Teen Art Circle</h3>
+    <div class="where"><span class="free">FREE</span>Bellevue Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6a9269ba1c197d11325ba26b" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=d7b8cab9-741f-4752-857d-c73a12624f7c%3A202612021530">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Bellevue+Library%2C+1111+110th+Avenue+NE%2C+Bellevue%2C+WA+98004" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/f7abdf3101894fe9.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/f7abdf3101894fe9.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="renton">
+  <div class="when"><span class="t">3:30 PM</span></div>
+  <div>
+    <h3>Chess Drop-In</h3>
+    <div class="where"><span class="free">FREE</span>Fairwood Library, Renton</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6a4bfba4449946010198cac9" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=06d5c94c-2807-449c-b548-ccdef45d2d7a%3A202612021530">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Fairwood+Library%2C+17009+140th+Avenue+SE%2C+Renton%2C+WA+98058" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/540fca630b2cb478.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/540fca630b2cb478.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">4 PM</span></div>
+  <div>
+    <h3>Rainbow Youth Group</h3>
+    <div class="where"><span class="free">FREE</span>Woodinville Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/69585df86724c63d00e9ec52" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=fb0d3405-a62d-4944-9b68-6bc9fe4ab2f9%3A202612021600">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Woodinville+Library%2C+17105+Avondale+Road+NE%2C+Woodinville%2C+WA+98072" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/e39dfe82efb113be.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/e39dfe82efb113be.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="mercer-island">
+  <div class="when"><span class="t">5:45 PM</span></div>
+  <div>
+    <h3>Intermediate Chess</h3>
+    <div class="where"><span class="free">FREE</span>Mercer Island Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6aa2f59f8cf597003f92e3fd" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=5d678daf-d7ef-4f66-b73f-a6e00105ef33%3A202612021745">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Mercer+Island+Library%2C+4400++88th+Ave+SE%2C+Mercer+Island%2C+WA+98040" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/7143d5d22247347e.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/7143d5d22247347e.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="maple-valley">
+  <div class="when"><span class="t">6 PM</span></div>
+  <div>
+    <h3>SilverKite Community Arts: Festive Felt Botanicals</h3>
+    <div class="where"><span class="free">FREE</span>Covington Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6aa1f6e365abe8002a77fb99" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=450d1618-a0fe-475f-9d4a-f1352dddd385%3A202612021800">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Covington+Library%2C+27100+164th+Avenue+SE%2C+Covington%2C+WA+98042" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/1ad0ff01e92fd0ec.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/1ad0ff01e92fd0ec.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="kirkland">
+  <div class="when"><span class="t">7 PM</span></div>
+  <div>
+    <h3>Pajama Story Time</h3>
+    <div class="where"><span class="free">FREE</span>Kirkland Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6acd1daa29c3d600332f6a18" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=41d12f48-30d6-4a8c-aa9c-8ac1e17b2791%3A202612021900">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Kirkland+Library%2C+308+Kirkland+Avenue%2C+Kirkland%2C+WA+98033" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/ba4d4a858885f677.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/ba4d4a858885f677.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article></div>
+      </details>
+      
+      <a class="top" href="#cities">↑ Cities and days</a>
+    </section>
+    
+    <section id="thursday" aria-labelledby="h-thursday">
+      <div class="section-head">
+        <span class="shield">THU</span>
+        <h2 id="h-thursday">Thursday</h2>
+        <span class="sub">Dec 3</span>
+      </div>
+      <div class="list"><article class="ev" data-area="kirkland">
+  <div class="when"><span class="t">10:30 AM</span></div>
+  <div>
+    <h3>Baby Story Time</h3>
+    <div class="where"><span class="free">FREE</span>Kirkland Library</div>
+    <p class="blurb">Enjoy stories, music, movement and rhymes! Help develop your baby’s early literacy skills. A short play time follows. Newborn to 12 months…</p>
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6acd1dc3fee2d21deb22c853" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=075d0176-7054-4bca-99cb-4a11203fa5d1%3A202612031030">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Kirkland+Library%2C+308+Kirkland+Avenue%2C+Kirkland%2C+WA+98033" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/41453db1580e233c.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/41453db1580e233c.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="renton">
+  <div class="when"><span class="t">10:30 AM</span></div>
+  <div>
+    <h3>Toddler Story Time</h3>
+    <div class="where"><span class="free">FREE</span>Newcastle Library</div>
+    <p class="blurb">Join Ms. Dil in the large meeting room for books, songs and bubbles in this 30-minute early literacy program. Up to 30-minutes of play…</p>
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6a80dc98aafa6100295ce326" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=7db7d673-404f-454a-a514-21a8e92418de%3A202612031030">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Newcastle+Library%2C+12901+Newcastle+Way%2C+Newcastle%2C+WA+98056" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/8d520f1bac7dd7ac.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/8d520f1bac7dd7ac.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="kirkland">
+  <div class="when"><span class="t">2 PM</span></div>
+  <div>
+    <h3>Highlands Open Space #1 Park Stewardship Day</h3>
+    <div class="where">Kirkland</div>
+    <p class="blurb">Join Green Kirkland for a fun day of forest stewardship at Highlands Open Space #1!</p>
+    <div class="actions">
+      <a href="https://www.kirklandwa.gov/Eventbrite/Highlands-Open-Space-1-Park-Stewardship-Day-2004492440850" rel="noopener" target="_blank">City calendar ↗</a>
+      
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Highlands+Open+Space+%231%2C+Northeast+107th+Place+%26+116th+Avenue+Northeast%2C+Kirkland%2C+98033%2C+WA" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/e7b201a8a78c75fa.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/e7b201a8a78c75fa.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">6 PM</span></div>
+  <div>
+    <h3>Winter Time Cookie Decorating Class</h3>
+    <div class="where">Freebush Cellars, Woodinville</div>
+    <p class="blurb">Warm up a chilly December evening with cookies, creativity, and a glass of wine! Join us at Freebush Cellars for a hands-on cookie…</p>
+    <div class="actions">
+      <a href="https://woodinvillewinecountry.com/event/winter-time-cookie-decorating-class-freebush-cellars/" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=3dafdec6-4f92-4a78-ba0a-1bceeb835244%3A202612031800">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Freebush+Cellars%2C+19495+144th+Ave+NE+Ste+B235%2C+Woodinville%2C+WA%2C+98072" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/087791becdc0f07b.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/087791becdc0f07b.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="issaquah">
+  <div class="when"><span class="t">6 PM</span></div>
+  <div>
+    <h3>Caroling at the Depot</h3>
+    <div class="where">Issaquah</div>
+    
+    <div class="actions">
+      <a href="https://www.issaquahwa.gov/m/calendar/event/detail/14835" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=ac05ce56-2010-4c8b-bd33-d9573b137b5f%3A202612031800">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=78+1st+Ave+NE%2C+Issaquah%2C+WA+98027" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/b480d54c5b5a1962.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/b480d54c5b5a1962.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article></div>
+      
+      <details class="more">
+        <summary><span class="mc">9</span> more on Thursday</summary>
+        <div class="list"><article class="ev" data-area="issaquah">
+  <div class="when"><span class="t">1 PM</span></div>
+  <div>
+    <h3>中文读书会 Chinese Book Group</h3>
+    <div class="where"><span class="free">FREE</span>Sammamish Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6a2738f1414ef43d009628c5" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=99b17655-763c-4a9a-ab89-7b65bc440e6a%3A202612031300">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Sammamish+Library%2C+825+228th+Avenue+SE%2C+Sammamish%2C+WA+98075" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/2e17f7dc9e72b2e0.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/2e17f7dc9e72b2e0.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="renton">
+  <div class="when"><span class="t">1 PM</span></div>
+  <div>
+    <h3>Sewing &amp; Crafts</h3>
+    <div class="where"><span class="free">FREE</span>Renton Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ab1b4f3001a4a0e055b0d5c" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=817f0150-2f7e-495e-8a2d-675138623843%3A202612031300">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Renton+Library%2C+100+Mill+Avenue+S%2C+Renton%2C+WA+98057" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/e161907e378d17e7.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/e161907e378d17e7.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="redmond">
+  <div class="when"><span class="t">2 PM</span></div>
+  <div>
+    <h3>Redmond Library Book Group</h3>
+    <div class="where"><span class="free">FREE</span>Redmond</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/691ce47edff9d93e00d0b161" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=8e04a3cc-54d4-404d-b979-ecc94245dfd7%3A202612031400">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Redmond+Library%2C+15990+NE+85th+Street%2C+Redmond%2C+WA+98052" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/8e9685d3e662b434.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/8e9685d3e662b434.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="kirkland">
+  <div class="when"><span class="t">4 PM</span></div>
+  <div>
+    <h3>Hanukkah Stories with Rabbi Yo</h3>
+    <div class="where"><span class="free">FREE</span>Kingsgate Library, Kirkland</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6b072ba2df15b4003a443639" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=7843212d-7052-4b17-8d3c-261694bf301f%3A202612031600">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Kingsgate+Library%2C+12315+NE+143rd+Street%2C+Kirkland%2C+WA+98034" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/9fd54b80603f9bef.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/9fd54b80603f9bef.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="renton">
+  <div class="when"><span class="t">4:30 PM</span></div>
+  <div>
+    <h3>Renton LGBTQ+ Youth Group</h3>
+    <div class="where"><span class="free">FREE</span>Renton Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6958395e491b809c6f108b2e" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=9690904c-828a-4a3d-9e73-3812b15882c1%3A202612031630">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Renton+Library%2C+100+Mill+Avenue+S%2C+Renton%2C+WA+98057" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/afc247fc3cf05fe8.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/afc247fc3cf05fe8.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="renton">
+  <div class="when"><span class="t">4:30 PM</span></div>
+  <div>
+    <h3>Winter Watercolor</h3>
+    <div class="where"><span class="free">FREE</span>Fairwood Library, Renton</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6afcad4e32ce6d08d54b72f8" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=66ebaf66-3b6a-4d7e-afa3-a89ca4930e33%3A202612031630">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Fairwood+Library%2C+17009+140th+Avenue+SE%2C+Renton%2C+WA+98058" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/3209a7bb41507ea3.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/3209a7bb41507ea3.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="renton">
+  <div class="when"><span class="t">4:30 PM</span></div>
+  <div>
+    <h3>Theater Games</h3>
+    <div class="where"><span class="free">FREE</span>Renton Highlands Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ae5089ade685359098cb80c" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=089258e2-63d7-4594-8806-ef44b1ad5059%3A202612031630">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Renton+Highlands+Library%2C+2801+NE+10th+Street%2C+Renton%2C+WA+98056" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/479ae03861530e72.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/479ae03861530e72.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">4:30 PM</span></div>
+  <div>
+    <h3>Electronics Mending Circle</h3>
+    <div class="where"><span class="free">FREE</span>Bellevue Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ac3de14a85a2c00337d5961" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=112b3137-df59-4cc0-b538-c496f8eb72b6%3A202612031630">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Bellevue+Library%2C+1111+110th+Avenue+NE%2C+Bellevue%2C+WA+98004" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/abbf6f98c7133eed.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/abbf6f98c7133eed.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="snoqualmie">
+  <div class="when"><span class="t">4:30 PM</span></div>
+  <div>
+    <h3>Teen Writer&#39;s Workshop</h3>
+    <div class="where"><span class="free">FREE</span>Duvall Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6acd1c0d29c3d600332f69f8" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=3bda1edf-6bc8-4151-bebb-3bc863da4020%3A202612031630">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Duvall+Library%2C+15508+Main+Street+NE%2C+Duvall%2C+WA+98019" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/66083321ede211f8.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/66083321ede211f8.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article></div>
+      </details>
+      
+      <a class="top" href="#cities">↑ Cities and days</a>
+    </section>
+    
+    <section id="friday" aria-labelledby="h-friday">
+      <div class="section-head">
+        <span class="shield">FRI</span>
+        <h2 id="h-friday">Friday</h2>
+        <span class="sub">Dec 4</span>
+      </div>
+      <div class="list"><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">4 PM</span></div>
+  <div>
+    <h3>Grand Connection Winter Market</h3>
+    <div class="where"><span class="free">FREE</span>Bellevue</div>
+    
+    <div class="actions">
+      <a href="https://bellevuewa.gov/events/grand-connection-winter-market" rel="noopener" target="_blank">Event page ↗</a>
+      
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=NE+6th+St+%26+106th+Ave+NE%2C+Bellevue%2C+WA+98004" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/1aaa29687eec2dac.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/1aaa29687eec2dac.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">4 PM</span></div>
+  <div>
+    <h3>Live Music</h3>
+    <div class="where">Bayernmoor Cellars, Woodinville</div>
+    <p class="blurb">Always a hit, Sarah joins us again to kick off the month of December with her Americana folk/rock rhythmic guitar. 🎸 Our tasting room has…</p>
+    <div class="actions">
+      <a href="https://woodinvillewinecountry.com/event/live-music-bayernmoor/" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=d547525d-b248-4236-823e-53f5c7acd3f5%3A202612041600">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Bayernmoor+Cellars%2C+17140+135th+Ave+NE+Ste+1040%2C+Woodinville%2C+WA%2C+98292" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/c873db7a0fd061fb.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/c873db7a0fd061fb.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="kirkland">
+  <div class="when"><span class="t">5 PM</span></div>
+  <div>
+    <h3>Google Holiday Lights</h3>
+    <div class="where">Feriton Spur Park, Kirkland</div>
+    <p class="blurb">Be a part of the epic annual tradition of Google Holiday Lights!</p>
+    <div class="actions">
+      <a href="https://www.kirklandwa.gov/Whats-Happening/Community-Events/Parks-and-Community-Services/Special-Events-Division/Google-Holiday-Lights" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=56a7825a-3936-4577-bfc1-29d0e0b26129%3A202612061600">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Feriton+Spur+Park%2C+509+6th+Street+South%2C+Kirkland%2C+98033%2C+WA" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/e85b6f290a026f5a.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/e85b6f290a026f5a.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">6 PM</span></div>
+  <div>
+    <h3>Highland&#39;s Holiday Dinner &amp; Dance</h3>
+    <div class="where"><span class="free">FREE</span>North Bellevue Community Center</div>
+    
+    <div class="actions">
+      <a href="https://bellevuewa.gov/events/highlands-holiday-dinner-dance" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=a3c973fb-f664-43df-a063-2e8624da1c1e%3A202612041800">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=North+Bellevue+Community+Center%2C+North+Bellevue+Community+Center%2C%0A4063+148th+Ave+NE%2C+Bellevue%2C+WA+98007" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/55c2610082a53a73.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/55c2610082a53a73.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="maple-valley">
+  <div class="when"><span class="t">6 PM</span></div>
+  <div>
+    <h3>Community Tree Lighting</h3>
+    <div class="where"><span class="free">FREE</span>Covington</div>
+    <p class="blurb">Community Tree Lighting - Friday, Dec. 4 - NEW DATE &amp; TIME 6-8 p.m. - Don Henning Roundabout/Fred Meyer Parking Lot Don&#39;t miss the annual…</p>
+    <div class="actions">
+      <a href="https://www.covingtonwa.gov/calendar.php" rel="noopener" target="_blank">City calendar ↗</a>
+      
+      
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/53c66ad595c1da67.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/53c66ad595c1da67.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article></div>
+      
+      <details class="more">
+        <summary><span class="mc">13</span> more on Friday</summary>
+        <div class="list"><article class="ev" data-area="snoqualmie">
+  <div class="when"><span class="t">10:15 &amp; 10:45 AM</span></div>
+  <div>
+    <h3>Family Story Time</h3>
+    <div class="where"><span class="free">FREE</span>Carnation Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ac581a629c3d600332e2ae9" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=a8160a8f-d703-4f5b-9be5-f7bbafcfa44f%3A202612041015">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Carnation+Library%2C+4804+Tolt+Avenue%2C+Carnation%2C+WA+98014" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/0f1475f902bb2b79.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/0f1475f902bb2b79.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="renton">
+  <div class="when"><span class="t">10:30 AM</span></div>
+  <div>
+    <h3>English Language Learners (ELL) Classes</h3>
+    <div class="where"><span class="free">FREE</span>Renton Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6afb78e0be8bbf00683bb23d" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=4fe8938a-02e2-4736-a211-94c4ceb59ff4%3A202612041030">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Renton+Library%2C+100+Mill+Avenue+S%2C+Renton%2C+WA+98057" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/59362a1a878a635c.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/59362a1a878a635c.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="kirkland">
+  <div class="when"><span class="t">10:30 AM</span></div>
+  <div>
+    <h3>Українська година казок- Ukrainian Story Time</h3>
+    <div class="where"><span class="free">FREE</span>Kirkland Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6a67974c88e9bf280033a2a3" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=3c1e4af9-f488-400c-a003-4829be18b243%3A202612041030">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Kirkland+Library%2C+308+Kirkland+Avenue%2C+Kirkland%2C+WA+98033" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/dcae9df3d3a3e976.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/dcae9df3d3a3e976.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="snoqualmie">
+  <div class="when"><span class="t">2:30 PM</span></div>
+  <div>
+    <h3>Felt Cookie Decorating</h3>
+    <div class="where"><span class="free">FREE</span>Carnation Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ac94388035faf0033db8532" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=be285344-bc89-4c55-b1ff-0d8fb1568cdc%3A202612041430">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Carnation+Library%2C+4804+Tolt+Avenue%2C+Carnation%2C+WA+98014" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/248b01d5e7bd012d.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/248b01d5e7bd012d.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">4 PM</span></div>
+  <div>
+    <h3>Sip &amp;amp; Shop</h3>
+    <div class="where"><span class="free">FREE</span>Sky River Mead, Woodinville</div>
+    
+    <div class="actions">
+      <a href="https://woodinvillewinecountry.com/event/sip-shop-the-junction/" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=0cc60263-e5ff-4268-ba54-f4362017e712%3A202612041600">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Sky+River+Mead%2C+19151+144th+Ave+NE++Ste.+G%2C+Woodinville%2C+WA%2C+98072" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/fc44f60cc8bcfd8d.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/fc44f60cc8bcfd8d.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">5 PM</span></div>
+  <div>
+    <h3>Library Wine Friday</h3>
+    <div class="where">Darby Winery Woodinville</div>
+    
+    <div class="actions">
+      <a href="https://woodinvillewinecountry.com/event/library-wine-friday-darby-winery-woodinville/" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=6a28e527-cd46-4d5e-93a8-1f8947698104%3A202612041700">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Darby+Winery+Woodinville%2C+14450+Redmond+-+Woodinville+Rd+NE%2C+Woodinville%2C+WA%2C+98072" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/de8d13e2efde07e5.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/de8d13e2efde07e5.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="redmond">
+  <div class="when"><span class="t">5:30 PM</span></div>
+  <div>
+    <h3>The 2nd Annual Snowflake Ball</h3>
+    <div class="where">Redmond</div>
+    
+    <div class="actions">
+      <a href="https://www.redmond.gov/Calendar.aspx?EID=3545" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=4860fa77-ae6f-4ef9-a8ee-b166334cd097%3A202612041730">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=8703+160th+Ave+NE%2C+Redmond%2C+WA+98052" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/01401eef185106a9.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/01401eef185106a9.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="renton">
+  <div class="when"><span class="t">5:30 PM</span></div>
+  <div>
+    <h3>2026 Clam Lights Opening Night - Sponsored by Ivar&#39;s</h3>
+    <div class="where">Gene Coulon Memorial Beach Park, Renton</div>
+    
+    <div class="actions">
+      <a href="https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Events-calendar/Events-Calendar/Clam-Lights-Opening-Night" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=fda4a969-5692-4915-84f1-6e7ebd652f2b%3A202612041730">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Gene+Coulon+Memorial+Beach+Park%2C+1201+Lake+Washington+Blvd+N.%2C+Renton%2C+WA%2C+98056" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/67857314a2c41a07.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/67857314a2c41a07.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">5:30 PM</span></div>
+  <div>
+    <h3>Sip, Slow Down &amp;amp; Stay Awhile | Live Acoustic Music with Robbie Egelstad</h3>
+    <div class="where">Hollywood Schoolhouse - Synne Cellars, Woodinville</div>
+    
+    <div class="actions">
+      <a href="https://woodinvillewinecountry.com/event/sip-slow-down-stay-awhile-live-acoustic-music-with-robbie-egelstad-synne-cellars/" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=dde9b836-8be7-4cd5-a67f-217d0cf6d2f8%3A202612041730">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Hollywood+Schoolhouse+-+Synne+Cellars%2C+14810+NE+145th+Street%2C+Suite+B-downstairs%2C+Woodinville%2C+WA%2C+98072" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/21517a1e11241677.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/21517a1e11241677.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">6 PM</span></div>
+  <div>
+    <h3>Tyler McGinnis Performing</h3>
+    <div class="where">Freebush Cellars, Woodinville</div>
+    
+    <div class="actions">
+      <a href="https://woodinvillewinecountry.com/event/tyler-mcginnis-performing-freebush-cellars-3/" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=84a04fad-2828-49c0-8b3c-246b63af9a72%3A202612041800">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Freebush+Cellars%2C+19495+144th+Ave+NE+Ste+B235%2C+Woodinville%2C+WA%2C+98072" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/36e36c7363123235.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/36e36c7363123235.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">6 PM</span></div>
+  <div>
+    <h3>Latin Dance Social</h3>
+    <div class="where"><span class="free">FREE</span>Bellevue</div>
+    
+    <div class="actions">
+      <a href="https://bellevuewa.gov/events/latin-dance-social-0" rel="noopener" target="_blank">Event page ↗</a>
+      
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=City+Hall%2C%0A450+110th+Ave+NE%2C+Bellevue%2C+WA" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/9c2d3d9d98b4380c.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/9c2d3d9d98b4380c.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">6:30 PM</span></div>
+  <div>
+    <h3>Friday Fromage</h3>
+    <div class="where">L’Ecole Nº 41 Woodinville</div>
+    
+    <div class="actions">
+      <a href="https://woodinvillewinecountry.com/event/friday-fromage-lecole-%e2%84%96-41-woodinville-2/" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=e10ee029-7257-40e1-9ff1-207e3eca2880%3A202612041830">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=L%E2%80%99Ecole+N%C2%BA+41+Woodinville%2C+17401+133rd+Ave+NE%2C+Suite+1010%2C+Woodinville%2C+WA%2C+98072" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/344c00e1864aa4e0.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/344c00e1864aa4e0.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="maple-valley">
+  <div class="when"><span class="t">8 PM</span></div>
+  <div>
+    <h3>First Friday Pool Party for Teens</h3>
+    <div class="where">Covington</div>
+    
+    <div class="actions">
+      <a href="https://www.covingtonwa.gov/calendar.php" rel="noopener" target="_blank">City calendar ↗</a>
+      
+      
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/f58ad3bbee4d27b2.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/f58ad3bbee4d27b2.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article></div>
+      </details>
+      
+      <a class="top" href="#cities">↑ Cities and days</a>
+    </section>
+    
+    <section id="saturday" aria-labelledby="h-saturday">
+      <div class="section-head">
+        <span class="shield">SAT</span>
+        <h2 id="h-saturday">Saturday</h2>
+        <span class="sub">Dec 5</span>
+      </div>
+      <div class="list"><article class="ev" data-area="snoqualmie">
+  <div class="when"><span class="t">12 PM</span></div>
+  <div>
+    <h3>Snoqualmie Winter Market</h3>
+    <div class="where">HIstoric Downtown Snoqualmie</div>
+    
+    <div class="actions">
+      <a href="https://www.snoqualmiewa.gov/Calendar.aspx?EID=3427" rel="noopener" target="_blank">Event page ↗</a>
+      
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=HIstoric+Downtown+Snoqualmie%2C+Snoqualmie%2C+WA+98065" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/bb79c16ab262ee40.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/bb79c16ab262ee40.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">2 PM</span></div>
+  <div>
+    <h3>Holiday Ornament-Making Workshop</h3>
+    <div class="where">Love that Red, Woodinville</div>
+    <p class="blurb">Holiday Ornament-Making Workshop 🎄🍷 Saturday, December 5 | 2:00 PM Love That Red – Warehouse District Come spend a festive afternoon making…</p>
+    <div class="actions">
+      <a href="https://woodinvillewinecountry.com/event/holiday-ornament-making-workshop-love-that-red/" rel="noopener" target="_blank">Event page ↗</a>
+      
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Love+that+Red%2C+9501+144th+Ave+NE%2C+Suite+E400%2C%2C+Woodinville%2C+WA%2C+98072" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/b3f99a38c5c774b8.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/b3f99a38c5c774b8.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="renton">
+  <div class="when"><span class="t">4 PM</span></div>
+  <div>
+    <h3>2026 Clam Lights - Sponsored by Ivar&#39;s</h3>
+    <div class="where">Gene Coulon Memorial Beach Park, Renton</div>
+    <p class="blurb">Celebrate the season at Clam Lights! Stroll the sparkling waterfront at Gene Coulon Memorial Beach Park, featuring dazzling light displays…</p>
+    <div class="actions">
+      <a href="https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Events-calendar/Events-Calendar/Clam-Lights" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=dd1f3ba6-60b5-4242-adbe-1657d0120099%3A202612061600">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Gene+Coulon+Memorial+Beach+Park%2C+1201+Lake+Washington+Blvd+N%2C+Renton%2C+WA%2C+98056" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/597af418e2cbc2de.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/597af418e2cbc2de.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="kirkland">
+  <div class="when"><span class="t">4 PM</span></div>
+  <div>
+    <h3>Google Holiday Lights</h3>
+    <div class="where">Feriton Spur Park, Kirkland</div>
+    <p class="blurb">Be a part of the epic annual tradition of Google Holiday Lights!</p>
+    <div class="actions">
+      <a href="https://www.kirklandwa.gov/Whats-Happening/Community-Events/Parks-and-Community-Services/Special-Events-Division/Google-Holiday-Lights" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=56a7825a-3936-4577-bfc1-29d0e0b26129%3A202612061600">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Feriton+Spur+Park%2C+509+6th+Street+South%2C+Kirkland%2C+98033%2C+WA" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/e85b6f290a026f5a.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/e85b6f290a026f5a.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">5 PM</span></div>
+  <div>
+    <h3>Holiday Barn Lighting</h3>
+    <div class="where"><span class="free">FREE</span>Kelsey Creek Farm, Bellevue</div>
+    
+    <div class="actions">
+      <a href="https://bellevuewa.gov/events/holiday-barn-lighting-0" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=2b6365ce-fe3c-4b79-991d-8879f46ca176%3A202612051700">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Kelsey+Creek+Farm%2C+Kelsey+Creek+Farm%2C%0A410+130th+Pl.+SE%2C+Bellevue%2C+WA+98005" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/096545c7e4d1aea3.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/096545c7e4d1aea3.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article></div>
+      
+      <details class="more">
+        <summary><span class="mc">29</span> more on Saturday</summary>
+        <div class="list"><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">All day</span></div>
+  <div>
+    <h3>Winterfest Market</h3>
+    <div class="where">Kenmore</div>
+    
+    <div class="actions">
+      <a href="https://www.kenmorewa.gov/Home/Components/Calendar/Event/3508/" rel="noopener" target="_blank">Event page ↗</a>
+      
+      
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/fd72dc56b6e72f9f.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/fd72dc56b6e72f9f.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">8 AM</span></div>
+  <div>
+    <h3>Holidays on the Hill</h3>
+    <div class="where">South Bellevue Community Center</div>
+    
+    <div class="actions">
+      <a href="https://bellevuewa.gov/events/holidays-hill-0" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=f91662e2-b2ca-4480-bd8e-796854e05e14%3A202612050800">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=South+Bellevue+Community+Center%2C+South+Bellevue+Community+Center%2C%0A14509+SE+Newport+Way%2C+Bellevue%2C+WA+98006" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/93a2111d09f99c97.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/93a2111d09f99c97.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="kirkland">
+  <div class="when"><span class="t">10 AM</span></div>
+  <div>
+    <h3>Juanita Bay Park (East) Habitat Stewardship Day</h3>
+    <div class="where">Juanita Bay Park East, Kirkland</div>
+    
+    <div class="actions">
+      <a href="https://www.kirklandwa.gov/Eventbrite/Juanita-Bay-Park-East-Habitat-Stewardship-Day-1999732050394" rel="noopener" target="_blank">City calendar ↗</a>
+      <a href="../../map/#event=b4e27fe7-9393-467b-8ebc-7e18a8c480a9%3A202612051000">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Juanita+Bay+Park+East%2C+10442+Forbes+Creek+Dr%2C+Kirkland%2C+98033%2C+WA" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/1d522463c592b3a7.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/1d522463c592b3a7.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="kirkland">
+  <div class="when"><span class="t">10 AM</span></div>
+  <div>
+    <h3>Everest Park Forest Stewardship Event</h3>
+    <div class="where">500 8th St S, Kirkland</div>
+    
+    <div class="actions">
+      <a href="https://www.kirklandwa.gov/Eventbrite/Everest-Park-Forest-Stewardship-Event-2004908371911" rel="noopener" target="_blank">City calendar ↗</a>
+      <a href="../../map/#event=3800fc2c-46c3-427f-9738-dedfbfc13436%3A202612051000">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=500+8th+St+S%2C+500+8th+Street+South%2C+Kirkland%2C+98033%2C+WA" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/892d5e1e0f7f2d6b.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/892d5e1e0f7f2d6b.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="issaquah">
+  <div class="when"><span class="t">10 AM</span></div>
+  <div>
+    <h3>Lake Sammamish Holiday Market</h3>
+    <div class="where">Issaquah</div>
+    
+    <div class="actions">
+      <a href="https://www.issaquahwa.gov/m/calendar/event/detail/14829" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=aa395a07-f92e-4a0f-ae85-fc0aea94a0ee%3A202612051000">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=2010+NW+Sammamish+Rd%2C+Issaquah%2C+WA+98027" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/c4c5625a6ce95518.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/c4c5625a6ce95518.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">11 AM</span></div>
+  <div>
+    <h3>Wine 101: Celebrate the World of Sparkling Wine</h3>
+    <div class="where">Patterson Cellars Woodinville Warehouse District</div>
+    
+    <div class="actions">
+      <a href="https://woodinvillewinecountry.com/event/wine-101-celebrate-the-world-of-sparkling-wine-patterson-cellars-woodinville-warehouse-district/" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=fbb0ddb8-c118-4231-8d5f-7ce28ff46abd%3A202612051100">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Patterson+Cellars+Woodinville+Warehouse+District%2C+19501+144th+Ave+NE+D+600%2C+Woodinville%2C+WA%2C+98072" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/e64e061b330ec363.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/e64e061b330ec363.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">11 AM</span></div>
+  <div>
+    <h3>Adopt a Park Volunteer Work Party</h3>
+    <div class="where">Kenmore</div>
+    
+    <div class="actions">
+      <a href="https://www.kenmorewa.gov/Home/Components/Calendar/Event/3831/" rel="noopener" target="_blank">Event page ↗</a>
+      
+      
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/3845ab74577ebd08.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/3845ab74577ebd08.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="maple-valley">
+  <div class="when"><span class="t">11 AM</span></div>
+  <div>
+    <h3>Maple Valley Library Guild Book Sale</h3>
+    <div class="where"><span class="free">FREE</span>Maple Valley</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6aced939a85a2c00337f5977" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=64ac9135-423d-4ea5-ad38-1aeb2819e7e8%3A202612051100">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Maple+Valley+Library%2C+21844+SE+248th+Street%2C+Maple+Valley%2C+WA+98038" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/afd1e2c307f12c2e.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/afd1e2c307f12c2e.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="issaquah">
+  <div class="when"><span class="t">11 AM</span></div>
+  <div>
+    <h3>Downtown Issaquah Association Pop Up Market</h3>
+    <div class="where">Issaquah</div>
+    
+    <div class="actions">
+      <a href="https://www.issaquahwa.gov/m/calendar/event/detail/14837" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=b7bea00b-70e0-43b0-83c2-95f91fb00d8a%3A202612051100">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=228+Front+St+N%2C+Issaquah%2C+WA+98027" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/4934581caf0d1551.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/4934581caf0d1551.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="renton">
+  <div class="when"><span class="t">11:15 AM</span></div>
+  <div>
+    <h3>Tech Help for Seniors</h3>
+    <div class="where"><span class="free">FREE</span>Newcastle Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ad99d48377296003a4db11d" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=f84a1150-08a5-4c95-99cb-7889c6057d46%3A202612051115">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Newcastle+Library%2C+12901+Newcastle+Way%2C+Newcastle%2C+WA+98056" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/c59c11b6d50848bf.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/c59c11b6d50848bf.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">11:30 AM</span></div>
+  <div>
+    <h3>SilverKite Community Arts: Festive Felt Botanicals</h3>
+    <div class="where"><span class="free">FREE</span>Bothell Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6a9606064cb69d003e24c871" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=0f7eaa9a-c7fc-4aea-a3c1-131f84202553%3A202612051130">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Bothell+Library%2C+18215+98th+Avenue+NE%2C+Bothell%2C+WA+98011" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/1c8786bc5272e39d.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/1c8786bc5272e39d.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">12 PM</span></div>
+  <div>
+    <h3>3D-Printed Assistive Technology Tools</h3>
+    <div class="where"><span class="free">FREE</span>Bellevue Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6abaed39de300e004516cbf8" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=c1a281e1-6283-44a3-881d-761b3402b2c2%3A202612051200">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Bellevue+Library%2C+1111+110th+Avenue+NE%2C+Bellevue%2C+WA+98004" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/0f393c955a7ed2ae.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/0f393c955a7ed2ae.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">12 PM</span></div>
+  <div>
+    <h3>Tai Chi Intro Class for Teens (Bilingual English/Mandarin)</h3>
+    <div class="where"><span class="free">FREE</span>Bellevue Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6abaed19e06996003a7fe5e4" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=acdf7d0d-aebb-4075-89d1-9d172dab9067%3A202612051200">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Bellevue+Library%2C+1111+110th+Avenue+NE%2C+Bellevue%2C+WA+98004" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/4d9583aadad179f1.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/4d9583aadad179f1.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="maple-valley">
+  <div class="when"><span class="t">1 PM</span></div>
+  <div>
+    <h3>Create Your Own Beaded Snowflake</h3>
+    <div class="where"><span class="free">FREE</span>Black Diamond Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6a72207688e9bf2800356eed" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=1784631c-1f6e-4d13-b132-96dacc983c99%3A202612051300">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Black+Diamond+Library%2C+24707+Roberts+Drive%2C+Black+Diamond%2C+WA+98010" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/0d6038d98ac55adc.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/0d6038d98ac55adc.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">1 PM</span></div>
+  <div>
+    <h3>Santa Saturdays in Old Bellevue</h3>
+    <div class="where"><span class="free">FREE</span>Bellevue</div>
+    
+    <div class="actions">
+      <a href="https://bellevuewa.gov/events/santa-saturdays-old-bellevue" rel="noopener" target="_blank">Event page ↗</a>
+      
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Old+Bellevue%2C%0A10146+Main+St%2C+WA" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/80fbfaed5d00386a.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/80fbfaed5d00386a.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="snoqualmie">
+  <div class="when"><span class="t">2 PM</span></div>
+  <div>
+    <h3>Crafternoon for Adults</h3>
+    <div class="where"><span class="free">FREE</span>Carnation Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/69ebc807c1cf6f9a75878cac" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=5f541c13-0ed8-4650-b929-0f6dbc67ef2d%3A202612051400">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Carnation+Library%2C+4804+Tolt+Avenue%2C+Carnation%2C+WA+98014" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/45d608f6f11b74eb.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/45d608f6f11b74eb.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="maple-valley">
+  <div class="when"><span class="t">2 PM</span></div>
+  <div>
+    <h3>Pen 2 Paper Creative Writing Club: Holiday Edition</h3>
+    <div class="where"><span class="free">FREE</span>Maple Valley Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6adfe4d6e06996003a861d1f" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=3402ffb4-0a6d-43ed-8629-2101405fd345%3A202612051400">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Maple+Valley+Library%2C+21844+SE+248th+Street%2C+Maple+Valley%2C+WA+98038" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/286f6f7e35acdcfa.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/286f6f7e35acdcfa.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">2 PM</span></div>
+  <div>
+    <h3>Chocolate Dipping 101 for Teens</h3>
+    <div class="where"><span class="free">FREE</span>Lake Hills Library, Bellevue</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6afcad9fec8cc5003a249f16" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=fe8da74f-1d70-455b-ba99-de6ce848bd19%3A202612051400">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Lake+Hills+Library%2C+15590+Lake+Hills+Boulevard%2C+Bellevue%2C+WA+98007" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/9504eabaecfe2f95.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/9504eabaecfe2f95.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="snoqualmie">
+  <div class="when"><span class="t">2 PM</span></div>
+  <div>
+    <h3>Festival of LEGO Lights</h3>
+    <div class="where"><span class="free">FREE</span>Fall City Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ad99e49377296003a4db14c" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=003a21d9-b176-42d1-ae7b-1c3dc69cc4e9%3A202612051400">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Fall+City+Library%2C+33415+SE+42nd+Place%2C+Fall+City%2C+WA+98024" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/c8698e5fcee8bb99.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/c8698e5fcee8bb99.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="maple-valley">
+  <div class="when"><span class="t">2:30 PM</span></div>
+  <div>
+    <h3>Chess Club for All Ages</h3>
+    <div class="where"><span class="free">FREE</span>Covington Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/69e2b7b6deee9abd8ee8214d" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=47dca2ca-f27a-44b4-b5ab-389186326822%3A202612051430">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Covington+Library%2C+27100+164th+Avenue+SE%2C+Covington%2C+WA+98042" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/5cd8bdae8e54f7a0.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/5cd8bdae8e54f7a0.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">2:30 PM</span></div>
+  <div>
+    <h3>Sew a Zip-Up Pouch</h3>
+    <div class="where"><span class="free">FREE</span>Bellevue Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6b027f9e0ad4ed003a0521a4" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=2b6be06d-ed31-40da-aff8-9864ee3047a5%3A202612051430">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Bellevue+Library%2C+1111+110th+Avenue+NE%2C+Bellevue%2C+WA+98004" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/f74e317a004e1e51.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/f74e317a004e1e51.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">2:30 PM</span></div>
+  <div>
+    <h3>Nature Club for Teens: Owl Investigation</h3>
+    <div class="where"><span class="free">FREE</span>Newport Way Library, Bellevue</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6aeac1c9de685359098dd45d" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=d313786b-4f19-4b57-bc7d-b9bfde04adb9%3A202612051430">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Newport+Way+Library%2C+14250+SE+Newport+Way%2C+Bellevue%2C+WA+98006-1507" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/0bf6fcc66568541d.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/0bf6fcc66568541d.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="snoqualmie">
+  <div class="when"><span class="t">3 PM</span></div>
+  <div>
+    <h3>Snoqualmie Winter Lights</h3>
+    <div class="where">Snoqualmie</div>
+    
+    <div class="actions">
+      <a href="https://www.snoqualmiewa.gov/Calendar.aspx?EID=3285" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=7e452226-3f54-4b40-972a-d45f9bc844ba%3A202612051500">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=7971+Railroad+Ave+SE%2C+Snoqualmie%2C+WA+98065" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/8bb5d10180302859.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/8bb5d10180302859.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="redmond">
+  <div class="when"><span class="t">4 PM</span></div>
+  <div>
+    <h3>Redmond Lights Kickoff Event</h3>
+    <div class="where">Redmond</div>
+    
+    <div class="actions">
+      <a href="https://www.redmond.gov/Calendar.aspx?EID=3546" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=32924522-b1da-4d55-9490-d264900a8e53%3A202612051600">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=16101+Redmond+Way%2C+Redmond%2C+WA+98052" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/b8a6a4bb1322d0cb.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/b8a6a4bb1322d0cb.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">5 PM</span></div>
+  <div>
+    <h3>Winter wreath-making: a wreath, a sip &amp;amp; holiday magic</h3>
+    <div class="where">Sky River Mead, Woodinville</div>
+    
+    <div class="actions">
+      <a href="https://woodinvillewinecountry.com/event/winter-wreath-making-a-wreath-a-sip-holiday-magic-sky-river-mead/" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=cc66137a-e02f-4ec5-9b3a-f3acb572a480%3A202612051700">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Sky+River+Mead%2C+19151+144th+Ave+NE++Ste.+G%2C+Woodinville%2C+WA%2C+98072" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/4ef84e9b4d0531ba.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/4ef84e9b4d0531ba.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="issaquah">
+  <div class="when"><span class="t">6 PM</span></div>
+  <div>
+    <h3>Gilman Village 2026 Winter Fest</h3>
+    <div class="where">Issaquah</div>
+    
+    <div class="actions">
+      <a href="https://www.issaquahwa.gov/m/calendar/event/detail/14831" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=13ce71da-cdc7-4d2f-9c1c-b3135141b42f%3A202612051800">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=317+NW+Gilman+Blvd%2C+Issaquah%2C+WA+98027" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/269893a0c08c7192.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/269893a0c08c7192.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">6 PM</span></div>
+  <div>
+    <h3>A Study in Bubbles: A Champagne Dinner</h3>
+    <div class="where">The SOMM Hotel &amp; Spa, Woodinville</div>
+    
+    <div class="actions">
+      <a href="https://woodinvillewinecountry.com/event/a-study-in-bubbles-a-champagne-dinner-the-somm-hotel-spa/" rel="noopener" target="_blank">Event page ↗</a>
+      
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=The+SOMM+Hotel+%26+Spa%2C+14800+NE+144th+Street%2C+Woodinville%2C+WA%2C+98072" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/0861777487698548.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/0861777487698548.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">6 PM</span></div>
+  <div>
+    <h3>Flowers for Wolves Performing</h3>
+    <div class="where">Freebush Cellars, Woodinville</div>
+    
+    <div class="actions">
+      <a href="https://woodinvillewinecountry.com/event/flowers-for-wolves-performing-freebush-cellars-2/" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=48425e48-943d-43da-b1de-6f7194f7bd4a%3A202612051800">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Freebush+Cellars%2C+19495+144th+Ave+NE+Ste+B235%2C+Woodinville%2C+WA%2C+98072" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/6b0d8e327154ec77.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/6b0d8e327154ec77.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="issaquah">
+  <div class="when"><span class="t">6:30 PM</span></div>
+  <div>
+    <h3>Community Chanukah Menorah Lighting</h3>
+    <div class="where">Issaquah</div>
+    
+    <div class="actions">
+      <a href="https://www.issaquahwa.gov/m/calendar/event/detail/14833" rel="noopener" target="_blank">Event page ↗</a>
+      
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Issaquah%2C+WA+98027" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/66cbb5ae91f81df6.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/66cbb5ae91f81df6.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article></div>
+      </details>
+      
+      <a class="top" href="#cities">↑ Cities and days</a>
+    </section>
+    
+    <section id="sunday" aria-labelledby="h-sunday">
+      <div class="section-head">
+        <span class="shield">SUN</span>
+        <h2 id="h-sunday">Sunday</h2>
+        <span class="sub">Dec 6</span>
+      </div>
+      <div class="list"><article class="ev" data-area="renton">
+  <div class="when"><span class="t">9:30 AM</span></div>
+  <div>
+    <h3>K9 Candy Cane 5K Fun Run &amp; Walk</h3>
+    <div class="where">Renton Community Center</div>
+    <p class="blurb">Join this annual fun run and walk along the Cedar River Trail—with or without your furry friends! Competitive runners, fun runners…</p>
+    <div class="actions">
+      <a href="https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Events-calendar/Events-Calendar/K9-Candy-Cane-5K-Fun-Run-Walk" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=8a49dbe3-375f-456c-9553-640b3d9df029%3A202612060930">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Renton+Community+Center%2C+1715+Maple+Valley+Hwy%2C+Renton%2C+WA%2C+98057" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/6f05e27877a22ef1.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/6f05e27877a22ef1.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">12 PM</span></div>
+  <div>
+    <h3>Sparkman Cellars Winter Market</h3>
+    <div class="where"><span class="free">FREE</span>Woodinville</div>
+    <p class="blurb">Sunday, December 6th will mark our annual Winter Market! Admission is free to shop a curated group of local vendors and small businesses…</p>
+    <div class="actions">
+      <a href="https://woodinvillewinecountry.com/event/sparkman-cellars-winter-market-sparkman-cellars/" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=8e89a90a-db38-43ee-9a78-cfa4d59f8bad%3A202612061200">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Sparkman+Cellars%2C+14300+NE+145th+St%2C+%23102%2C+Woodinville%2C+WA%2C+98072" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/95481d52099020db.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/95481d52099020db.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">2 PM</span></div>
+  <div>
+    <h3>Holiday Lights and Snow: Mini Golf Experience</h3>
+    <div class="where"><span class="free">FREE</span>Bellevue</div>
+    
+    <div class="actions">
+      <a href="https://bellevuewa.gov/events/holiday-lights-snow-mini-golf-experience" rel="noopener" target="_blank">Event page ↗</a>
+      
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Crossroads+Park%2C%0A999+164th+Ave+NE%2C+Bellevue%2C+WA" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/8b6687fbb4566561.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/8b6687fbb4566561.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="kirkland">
+  <div class="when"><span class="t">4 PM</span></div>
+  <div>
+    <h3>Google Holiday Lights</h3>
+    <div class="where">Feriton Spur Park, Kirkland</div>
+    <p class="blurb">Be a part of the epic annual tradition of Google Holiday Lights!</p>
+    <div class="actions">
+      <a href="https://www.kirklandwa.gov/Whats-Happening/Community-Events/Parks-and-Community-Services/Special-Events-Division/Google-Holiday-Lights" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=56a7825a-3936-4577-bfc1-29d0e0b26129%3A202612061600">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Feriton+Spur+Park%2C+509+6th+Street+South%2C+Kirkland%2C+98033%2C+WA" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/e85b6f290a026f5a.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/e85b6f290a026f5a.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="renton">
+  <div class="when"><span class="t">4 PM</span></div>
+  <div>
+    <h3>2026 Clam Lights - Sponsored by Ivar&#39;s</h3>
+    <div class="where">Gene Coulon Memorial Beach Park, Renton</div>
+    <p class="blurb">Celebrate the season at Clam Lights! Stroll the sparkling waterfront at Gene Coulon Memorial Beach Park, featuring dazzling light displays…</p>
+    <div class="actions">
+      <a href="https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Events-calendar/Events-Calendar/Clam-Lights" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=dd1f3ba6-60b5-4242-adbe-1657d0120099%3A202612061600">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Gene+Coulon+Memorial+Beach+Park%2C+1201+Lake+Washington+Blvd+N%2C+Renton%2C+WA%2C+98056" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/597af418e2cbc2de.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/597af418e2cbc2de.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article></div>
+      
+      <details class="more">
+        <summary><span class="mc">12</span> more on Sunday</summary>
+        <div class="list"><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">All day</span></div>
+  <div>
+    <h3>Crossroads Library 25th Anniversary</h3>
+    <div class="where"><span class="free">FREE</span>Bellevue</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6aff3fc98b254c003ada8163" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=51646f4c-3dd9-43cb-ae46-fd8a4f878981%3A202612060000">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Crossroads+Library%2C+15600+NE+8th+Street%2C+Suite+K-11%2C+Bellevue%2C+WA+98008" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/54b3d312b2ccc1fc.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/54b3d312b2ccc1fc.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="kirkland">
+  <div class="when"><span class="t">10 AM</span></div>
+  <div>
+    <h3>Josten Park Forest Stewardship Event</h3>
+    <div class="where">Kirkland</div>
+    
+    <div class="actions">
+      <a href="https://www.kirklandwa.gov/Eventbrite/Josten-Park-Forest-Stewardship-Event-2004796579537" rel="noopener" target="_blank">City calendar ↗</a>
+      <a href="../../map/#event=6aa20fdb-0dc3-479e-a686-7dabcc4b42b9%3A202612061000">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Josten+Park%2C+112th+Pl+NE+%26+NE+129th+St%2C+Kirkland%2C+98034%2C+WA" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/a7bc0384944cfe7f.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/a7bc0384944cfe7f.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="mercer-island">
+  <div class="when"><span class="t">11:15 AM</span></div>
+  <div>
+    <h3>Family Story Time</h3>
+    <div class="where"><span class="free">FREE</span>Mercer Island Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6afb7754e14c170074ff2eb6" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=64ddfc2d-b672-4332-ac09-4d154cee5dd6%3A202612061115">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Mercer+Island+Library%2C+4400++88th+Ave+SE%2C+Mercer+Island%2C+WA+98040" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/c2bcd86d4a1bd28a.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/c2bcd86d4a1bd28a.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="renton">
+  <div class="when"><span class="t">11:15 AM</span></div>
+  <div>
+    <h3>ASL Story Time</h3>
+    <div class="where"><span class="free">FREE</span>Fairwood Library, Renton</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6a95fee169166f088b9651cf" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=1e30c9e6-5f4f-4463-b914-464addd86104%3A202612061115">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Fairwood+Library%2C+17009+140th+Avenue+SE%2C+Renton%2C+WA+98058" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/56f8dcfbe5f1595a.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/56f8dcfbe5f1595a.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="snoqualmie">
+  <div class="when"><span class="t">12 PM</span></div>
+  <div>
+    <h3>Dungeons &amp; Dragons Club</h3>
+    <div class="where"><span class="free">FREE</span>Duvall Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6adfa908fee2d21deb25dcbc" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=5e7920a3-88f2-463b-b933-259827682cb1%3A202612061200">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Duvall+Library%2C+15508+Main+Street+NE%2C+Duvall%2C+WA+98019" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/5eb6bb0e8378157b.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/5eb6bb0e8378157b.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="redmond">
+  <div class="when"><span class="t">1 PM</span></div>
+  <div>
+    <h3>A World of Film</h3>
+    <div class="where"><span class="free">FREE</span>Redmond Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/68d9935e291e343dacd97e3f" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=9a153533-eed5-4084-953a-23295815ff01%3A202612061300">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Redmond+Library%2C+15990+NE+85th+Street%2C+Redmond%2C+WA+98052" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/eae99fb017f10423.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/eae99fb017f10423.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="kirkland">
+  <div class="when"><span class="t">1 PM</span></div>
+  <div>
+    <h3>Kingsgate Park Forest Stewardship Event</h3>
+    <div class="where">Kirkland</div>
+    
+    <div class="actions">
+      <a href="https://www.kirklandwa.gov/Eventbrite/Kingsgate-Park-Forest-Stewardship-Event-1998505549898" rel="noopener" target="_blank">City calendar ↗</a>
+      <a href="../../map/#event=257007d2-f723-46df-bed2-d1afb08d9f89%3A202612061300">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Kingsgate+Park%2C+11532+NE+140th+St%2C+Kirkland%2C+98034%2C+WA" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/d23c427956da878b.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/d23c427956da878b.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="woodinville">
+  <div class="when"><span class="t">1 PM</span></div>
+  <div>
+    <h3>Melodic Memories: 20th-Century American Classics Concert</h3>
+    <div class="where"><span class="free">FREE</span>Bothell Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6a722095cca66c2f00a81fd3" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=f65bb594-7158-4e76-b064-971010aeea7a%3A202612061300">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Bothell+Library%2C+18215+98th+Avenue+NE%2C+Bothell%2C+WA+98011" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/0afa62a4e639b8b8.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/0afa62a4e639b8b8.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="renton">
+  <div class="when"><span class="t">1 PM</span></div>
+  <div>
+    <h3>Drawing Festive Trees and Presents</h3>
+    <div class="where"><span class="free">FREE</span>Fairwood Library, Renton</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ac58241de300e004518ba78" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=5c042b45-fd32-4551-91f3-9e9817708212%3A202612061300">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Fairwood+Library%2C+17009+140th+Avenue+SE%2C+Renton%2C+WA+98058" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/f2b3d7bbf9b5647d.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/f2b3d7bbf9b5647d.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="bellevue">
+  <div class="when"><span class="t">1:30 PM</span></div>
+  <div>
+    <h3>Intro to Autodesk Fusion</h3>
+    <div class="where"><span class="free">FREE</span>Bellevue Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ac582f529c3d600332e2b2e" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=6df87bd1-a74f-47be-a18a-2045e74c7fd3%3A202612061330">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Bellevue+Library%2C+1111+110th+Avenue+NE%2C+Bellevue%2C+WA+98004" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/cd979297c96737c5.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/cd979297c96737c5.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="issaquah">
+  <div class="when"><span class="t">3 PM</span></div>
+  <div>
+    <h3>DIY Seasonal Cards</h3>
+    <div class="where"><span class="free">FREE</span>Issaquah Library</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6adadae9901b02002cc48d49" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=e9f95171-d8ff-40a0-8313-152aba7418f7%3A202612061500">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Issaquah+Library%2C+10+W+Sunset+Way%2C+Issaquah%2C+WA+98027" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/6329f43b6b79cee6.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/6329f43b6b79cee6.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article><article class="ev" data-area="renton">
+  <div class="when"><span class="t">4 PM</span></div>
+  <div>
+    <h3>The Lip Lab: DIY Apothecary</h3>
+    <div class="where"><span class="free">FREE</span>Fairwood Library, Renton</div>
+    
+    <div class="actions">
+      <a href="https://kcls.bibliocommons.com/events/6ad9a02ea85a2c0033814648" rel="noopener" target="_blank">Event page ↗</a>
+      <a href="../../map/#event=b76a5a6e-b86f-4d52-b8b1-ba783c2fcb22%3A202612061600">Map</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Fairwood+Library%2C+17009+140th+Avenue+SE%2C+Renton%2C+WA+98058" rel="noopener" target="_blank">Directions ↗</a>
+      
+      <details class="cal">
+        <summary>+ Calendar</summary>
+        <div class="menu">
+          <a href="../../ics/484abda343a0f103.ics">Apple Calendar<small>iPhone, iPad, Mac</small></a>
+          
+          <a href="../../ics/484abda343a0f103.ics" download>Download .ics file<small>Any other calendar app</small></a>
+          
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</article></div>
+      </details>
+      
+      <a class="top" href="#cities">↑ Cities and days</a>
+    </section>
+    
+
+    <div class="note">
+      
+      <strong>Get the list in your inbox.</strong> The week's best events, every Thursday.<br>
+      <a class="cta" href="https://lets-get-outs-newsletter.beehiiv.com/" rel="noopener" target="_blank">Sign up</a>
+      
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Listings are gathered from public calendars run by Eastside cities, the King County Library System, Woodinville Wine Country and others. We don't run these events; the organizer's page has the final word on times, tickets and cancellations.</p>
+    <p>Map data © <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap</a> contributors.</p>
+    <p>Updated Sun Nov 29, 9:11 PM. Hosting something? Send it to @letsgetouteastside.</p>
+  </div>
+</footer>
+<a class="fab" id="fab" href="../../map/#from=2026-11-30&amp;to=2026-12-06" aria-label="Open the map">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+  Map
+</a>
+<script>
+(() => {   // city filter: pick any number of cities; remembered on this device and kept in the link
+  const box = document.querySelector(".filter");
+  if (!box) return;
+  const nav = document.getElementById("cities"), status = document.getElementById("filter-status");
+  const chips = [...box.querySelectorAll(".chip[data-area]")], all = box.querySelector(".chip.all");
+  const known = new Set(chips.map(c => c.dataset.area)), KEY = "lgo-cities";
+  const label = a => chips.find(c => c.dataset.area === a).firstChild.textContent;
+  let pick = (location.hash.match(/^#cities=([\w,-]*)$/) || [])[1]?.split(",");
+  if (!pick) { try { pick = JSON.parse(localStorage.getItem(KEY) || "[]"); } catch (e) { pick = []; } }
+  const sel = new Set((Array.isArray(pick) ? pick : []).filter(a => known.has(a)));
+
+  function apply(save) {
+    chips.forEach(c => c.setAttribute("aria-pressed", sel.has(c.dataset.area)));
+    all.setAttribute("aria-pressed", sel.size === 0);
+    let shown = 0, total = 0;
+    document.querySelectorAll("main section").forEach(sec => {
+      let here = 0;
+      sec.querySelectorAll("article.ev").forEach(ev => {
+        const on = !sel.size || sel.has(ev.dataset.area);
+        ev.hidden = !on; total++; if (on) { here++; shown++; }
+      });
+      sec.querySelectorAll(".list").forEach(l => { l.hidden = !l.querySelector("article.ev:not([hidden])"); });
+      const more = sec.querySelector("details.more");
+      if (more) {
+        const n = more.querySelectorAll("article.ev:not([hidden])").length;
+        more.hidden = !n; more.querySelector(".mc").textContent = n;
+      }
+      sec.hidden = !here;
+    });
+    nav.querySelectorAll(".jump a").forEach(a => { a.hidden = !!document.getElementById(a.hash.slice(1))?.hidden; });
+    status.innerHTML = "";
+    if (sel.size) {
+      const names = [...sel].map(label);
+      status.textContent = `Showing ${shown} of ${total} events in ${names.length > 2 ? names.length + " cities" : names.join(" and ")}.`;
+      const b = document.createElement("button");
+      b.type = "button"; b.textContent = "Show all"; b.onclick = () => { sel.clear(); apply(true); };
+      status.append(b);
+    }
+    status.hidden = !sel.size;
+    if (save) {
+      try { localStorage.setItem(KEY, JSON.stringify([...sel])); } catch (e) {}
+      history.replaceState(null, "", sel.size ? "#cities=" + [...sel].join(",") : location.pathname + location.search);
+    }
+  }
+  chips.forEach(c => c.addEventListener("click", () => {
+    const a = c.dataset.area;
+    sel.has(a) ? sel.delete(a) : sel.add(a);
+    if (sel.size === known.size) sel.clear();          // every city picked = no filter
+    apply(true);
+  }));
+  all.addEventListener("click", () => { sel.clear(); apply(true); });
+  box.hidden = false; nav.classList.add("js");
+  apply(false);
+})();
+(() => {   // one calendar menu open at a time; close it on an outside click or Escape
+  const menus = [...document.querySelectorAll("details.cal")];
+  menus.forEach(d => d.addEventListener("toggle", () => { if (d.open) menus.forEach(o => { if (o !== d) o.open = false; }); }));
+  document.addEventListener("click", ev => menus.forEach(d => { if (d.open && !d.contains(ev.target)) d.open = false; }));
+  document.addEventListener("keydown", ev => { if (ev.key === "Escape") menus.forEach(d => { if (d.open) { d.open = false; d.querySelector("summary").focus(); } }); });
+})();
+(() => {   // show the floating map button once the big map card is off screen
+  const card = document.getElementById("mapcard"), fab = document.getElementById("fab");
+  if (!card || !("IntersectionObserver" in window)) { fab.classList.add("show"); return; }
+  new IntersectionObserver(([e]) => fab.classList.toggle("show", !e.isIntersecting)).observe(card);
+})();
+</script>
+</body>
+</html>

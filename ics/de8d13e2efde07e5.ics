@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:32a43a0b0ea0bd02b64c1543aa36a282d1f9a1f3@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Library Wine Friday
+DTSTART:20261205T010000Z
+DTEND:20261205T040000Z
+LOCATION:Darby Winery Woodinville\, 14450 Redmond - Woodinville Rd NE\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/library-wine-friday-darby-winery-woodinville/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/library-wine-friday-darby-winery-woodinville/
+END:VEVENT
+END:VCALENDAR

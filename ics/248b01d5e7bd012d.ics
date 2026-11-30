@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:4b70a4124b0e9c03a4c55dcccd8764ec724cc8ac@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Felt Cookie Decorating
+DTSTART:20261204T223000Z
+DTEND:20261205T000000Z
+LOCATION:Carnation Library\, 4804 Tolt Avenue\, Carnation\, WA 98014
+URL:https://kcls.bibliocommons.com/events/6ac94388035faf0033db8532
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ac94388035faf0033db8532
+END:VEVENT
+END:VCALENDAR

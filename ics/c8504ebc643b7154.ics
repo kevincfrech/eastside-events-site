@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:69035263886cf6404b675fcc44dc5b16b3fc45cc@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Winter Botanical Embroidery Basics
+DTSTART:20261202T013000Z
+DTEND:20261202T033000Z
+LOCATION:Newport Way Library\, 14250 SE Newport Way\, Bellevue\, WA 98006-1507
+URL:https://kcls.bibliocommons.com/events/6ac5717e29c3d600332e230b
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ac5717e29c3d600332e230b
+END:VEVENT
+END:VCALENDAR

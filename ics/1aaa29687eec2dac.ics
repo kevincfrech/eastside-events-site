@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ebcacec457d455d6eb089f9389e50269df641003@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Grand Connection Winter Market
+DTSTART:20261205T000000Z
+DTEND:20261205T050000Z
+LOCATION:NE 6th St & 106th Ave NE\, Bellevue\, WA 98004
+URL:https://bellevuewa.gov/events/grand-connection-winter-market
+DESCRIPTION:Details: https://bellevuewa.gov/events/grand-connection-winter-market
+END:VEVENT
+END:VCALENDAR

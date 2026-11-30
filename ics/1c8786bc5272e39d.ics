@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:9bfd147c4a8dd2df407fff0a5942b934ec4e5634@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:SilverKite Community Arts: Festive Felt Botanicals
+DTSTART:20261205T193000Z
+DTEND:20261205T203000Z
+LOCATION:Bothell Library\, 18215 98th Avenue NE\, Bothell\, WA 98011
+URL:https://kcls.bibliocommons.com/events/6a9606064cb69d003e24c871
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a9606064cb69d003e24c871
+END:VEVENT
+END:VCALENDAR

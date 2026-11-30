@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:aed14726eeb6370a4f674054a290730c28163a72@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Holiday Ornament-Making Workshop
+DTSTART:20261205T220000Z
+DTEND:20261205T233000Z
+LOCATION:Love that Red\, 9501 144th Ave NE\, Suite E400\,\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/holiday-ornament-making-workshop-love-that-red/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/holiday-ornament-making-workshop-love-that-red/
+END:VEVENT
+END:VCALENDAR

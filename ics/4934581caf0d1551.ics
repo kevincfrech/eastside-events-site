@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:9db9066d64d562526ab1eb62365abdd6d0770bef@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Downtown Issaquah Association Pop Up Market
+DTSTART:20261205T190000Z
+DTEND:20261206T000000Z
+LOCATION:228 Front St N\, Issaquah\, WA 98027
+URL:https://www.issaquahwa.gov/m/calendar/event/detail/14837
+DESCRIPTION:Details: https://www.issaquahwa.gov/m/calendar/event/detail/14837
+END:VEVENT
+END:VCALENDAR

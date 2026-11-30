@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20773d5d995453b70c9d37977b7f90c4b4224bf5@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Highlands Open Space #1 Park Stewardship Day
+DTSTART:20261203T220000Z
+LOCATION:Highlands Open Space #1\, Northeast 107th Place & 116th Avenue Northeast\, Kirkland\, 98033
+URL:https://www.kirklandwa.gov/Eventbrite/Highlands-Open-Space-1-Park-Stewardship-Day-2004492440850
+DESCRIPTION:Details: https://www.kirklandwa.gov/Eventbrite/Highlands-Open-Space-1-Park-Stewardship-Day-2004492440850
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:86b9c44905e952f1537714ede85996058e7f153c@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Wine 101: Celebrate the World of Sparkling Wine
+DTSTART:20261205T190000Z
+DTEND:20261205T220000Z
+LOCATION:Patterson Cellars Woodinville Warehouse District\, 19501 144th Ave NE D 600\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/wine-101-celebrate-the-world-of-sparkling-wine-patterson-cellars-woodinville-warehouse-district/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/wine-101-celebrate-the-world-of-sparkling-wine-patterson-cellars-woodinville-warehouse-district/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:706ff13a91e080aa5fbc02e9ec4442bf19736fdd@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Emergency Preparedness: Be Ready When It Matters Most
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+LOCATION:Fairwood Library\, 17009 140th Avenue SE\, Renton\, WA 98058
+URL:https://kcls.bibliocommons.com/events/6afe43a169e1ca185848e827
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6afe43a169e1ca185848e827
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:a09d770438e89aa46cb386aa30a8a545d89cedff@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:中文读书会 Chinese Book Group
+DTSTART:20261203T210000Z
+DTEND:20261203T223000Z
+LOCATION:Sammamish Library\, 825 228th Avenue SE\, Sammamish\, WA 98075
+URL:https://kcls.bibliocommons.com/events/6a2738f1414ef43d009628c5
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a2738f1414ef43d009628c5
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:880da3e4305f4d737eb8e112f3992786fd96da2c@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Sparkman Cellars Winter Market
+DTSTART:20261206T200000Z
+DTEND:20261207T010000Z
+LOCATION:Sparkman Cellars\, 14300 NE 145th St\, #102\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/sparkman-cellars-winter-market-sparkman-cellars/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/sparkman-cellars-winter-market-sparkman-cellars/
+END:VEVENT
+END:VCALENDAR

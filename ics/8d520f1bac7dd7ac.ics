@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:19ea72b9edb7c20c7b521baf6fbeaaad23c64f01@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Toddler Story Time
+DTSTART:20261203T183000Z
+DTEND:20261203T193000Z
+LOCATION:Newcastle Library\, 12901 Newcastle Way\, Newcastle\, WA 98056
+URL:https://kcls.bibliocommons.com/events/6a80dc98aafa6100295ce326
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a80dc98aafa6100295ce326
+END:VEVENT
+END:VCALENDAR

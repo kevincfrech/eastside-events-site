@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ea68da0f0f55b808e9a3f1d25c93884c9cbc2b9e@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Gilman Village 2026 Winter Fest
+DTSTART:20261206T020000Z
+DTEND:20261206T050000Z
+LOCATION:317 NW Gilman Blvd\, Issaquah\, WA 98027
+URL:https://www.issaquahwa.gov/m/calendar/event/detail/14831
+DESCRIPTION:Details: https://www.issaquahwa.gov/m/calendar/event/detail/14831
+END:VEVENT
+END:VCALENDAR

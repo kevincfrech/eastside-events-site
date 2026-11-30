@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dd410ca0732fab45bc746d9ad9ac8440bfb8d973@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Crafts for 3s\, 4s and 5s
+DTSTART:20261130T183000Z
+DTEND:20261130T191500Z
+LOCATION:Maple Valley Library\, 21844 SE 248th Street\, Maple Valley\, WA 98038
+URL:https://kcls.bibliocommons.com/events/6a820a122dac6e00371f777a
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a820a122dac6e00371f777a
+END:VEVENT
+END:VCALENDAR

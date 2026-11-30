@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:824f0322fde2af7dc847e24d138db83fa2bb9af9@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:K9 Candy Cane 5K Fun Run & Walk
+DTSTART:20261206T173000Z
+LOCATION:Renton Community Center\, 1715 Maple Valley Hwy\, Renton\, WA\, 98057
+URL:https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Events-calendar/Events-Calendar/K9-Candy-Cane-5K-Fun-Run-Walk
+DESCRIPTION:Details: https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Events-calendar/Events-Calendar/K9-Candy-Cane-5K-Fun-Run-Walk
+END:VEVENT
+END:VCALENDAR

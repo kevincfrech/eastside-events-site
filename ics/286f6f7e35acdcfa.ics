@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:1b92d5952690e9834b17d4ca32f6516bd3963842@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Pen 2 Paper Creative Writing Club: Holiday Edition
+DTSTART:20261205T220000Z
+DTEND:20261205T233000Z
+LOCATION:Maple Valley Library\, 21844 SE 248th Street\, Maple Valley\, WA 98038
+URL:https://kcls.bibliocommons.com/events/6adfe4d6e06996003a861d1f
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6adfe4d6e06996003a861d1f
+END:VEVENT
+END:VCALENDAR

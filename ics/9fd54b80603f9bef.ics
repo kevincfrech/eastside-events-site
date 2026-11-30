@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:1f26ee28fce583a0afaeb77a8a8335b1437ee575@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Hanukkah Stories with Rabbi Yo
+DTSTART:20261204T000000Z
+DTEND:20261204T003000Z
+LOCATION:Kingsgate Library\, 12315 NE 143rd Street\, Kirkland\, WA 98034
+URL:https://kcls.bibliocommons.com/events/6b072ba2df15b4003a443639
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6b072ba2df15b4003a443639
+END:VEVENT
+END:VCALENDAR

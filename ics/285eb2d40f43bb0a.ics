@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:1f735877d8a937030231bc589e6a8e406a49fbaf@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Aging Well: Planning Ahead for the Care You Want
+DTSTART:20261201T220000Z
+DTEND:20261201T230000Z
+LOCATION:Fall City Library\, 33415 SE 42nd Place\, Fall City\, WA 98024
+URL:https://kcls.bibliocommons.com/events/6ab2cf3eca248a0029179f78
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ab2cf3eca248a0029179f78
+END:VEVENT
+END:VCALENDAR

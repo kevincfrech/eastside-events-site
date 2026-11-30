@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:cb788ccc4961e9a0f50429081cda55f6e10fd748@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Snoqualmie Winter Market
+DTSTART:20261205T200000Z
+DTEND:20261206T020000Z
+LOCATION:HIstoric Downtown Snoqualmie\, Snoqualmie\, WA 98065
+URL:https://www.snoqualmiewa.gov/Calendar.aspx?EID=3427
+DESCRIPTION:Details: https://www.snoqualmiewa.gov/Calendar.aspx?EID=3427
+END:VEVENT
+END:VCALENDAR

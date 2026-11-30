@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:4210c5eb3df3c8089277807ef35084d17fef85ff@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:SilverKite Community Arts: Festive Felt Botanicals
+DTSTART:20261203T020000Z
+DTEND:20261203T030000Z
+LOCATION:Covington Library\, 27100 164th Avenue SE\, Covington\, WA 98042
+URL:https://kcls.bibliocommons.com/events/6aa1f6e365abe8002a77fb99
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aa1f6e365abe8002a77fb99
+END:VEVENT
+END:VCALENDAR

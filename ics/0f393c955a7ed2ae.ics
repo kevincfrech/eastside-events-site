@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:c22f0dab3a265d2efeefbef92d80dbb441321e04@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:3D-Printed Assistive Technology Tools
+DTSTART:20261205T200000Z
+DTEND:20261205T213000Z
+LOCATION:Bellevue Library\, 1111 110th Avenue NE\, Bellevue\, WA 98004
+URL:https://kcls.bibliocommons.com/events/6abaed39de300e004516cbf8
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6abaed39de300e004516cbf8
+END:VEVENT
+END:VCALENDAR

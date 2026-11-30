@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:228ca479fe584a04c93a46b58cda99fc1daf3bae@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Melodic Memories: 20th-Century American Classics Concert
+DTSTART:20261206T210000Z
+DTEND:20261206T220000Z
+LOCATION:Bothell Library\, 18215 98th Avenue NE\, Bothell\, WA 98011
+URL:https://kcls.bibliocommons.com/events/6a722095cca66c2f00a81fd3
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a722095cca66c2f00a81fd3
+END:VEVENT
+END:VCALENDAR

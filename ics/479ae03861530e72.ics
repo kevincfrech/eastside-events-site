@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ecd07b42c26dca72ea89b5294de1ac0f836e1ef3@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Theater Games
+DTSTART:20261204T003000Z
+DTEND:20261204T013000Z
+LOCATION:Renton Highlands Library\, 2801 NE 10th Street\, Renton\, WA 98056
+URL:https://kcls.bibliocommons.com/events/6ae5089ade685359098cb80c
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ae5089ade685359098cb80c
+END:VEVENT
+END:VCALENDAR

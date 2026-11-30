@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:09d34e0e9b23af9a3c277f4422654847e29861f8@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Winter wreath-making: a wreath\, a sip &amp\; holiday magic
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+LOCATION:Sky River Mead\, 19151 144th Ave NE  Ste. G\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/winter-wreath-making-a-wreath-a-sip-holiday-magic-sky-river-mead/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/winter-wreath-making-a-wreath-a-sip-holiday-magic-sky-river-mead/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:a6651e48e7fb85ece5b1752d9f70de7189551d6d@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Caroling at the Depot
+DTSTART:20261204T020000Z
+DTEND:20261204T033000Z
+LOCATION:78 1st Ave NE\, Issaquah\, WA 98027
+URL:https://www.issaquahwa.gov/m/calendar/event/detail/14835
+DESCRIPTION:Details: https://www.issaquahwa.gov/m/calendar/event/detail/14835
+END:VEVENT
+END:VCALENDAR

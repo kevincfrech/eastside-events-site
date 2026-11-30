@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:320ab563eebd3d4af363d029bf2e2efadc360d85@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Winter Watercolor
+DTSTART:20261204T003000Z
+DTEND:20261204T013000Z
+LOCATION:Fairwood Library\, 17009 140th Avenue SE\, Renton\, WA 98058
+URL:https://kcls.bibliocommons.com/events/6afcad4e32ce6d08d54b72f8
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6afcad4e32ce6d08d54b72f8
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:6e45eaf3eb17f81ba4e9715c589e41ee499cfaad@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Chocolate Dipping 101 for Teens
+DTSTART:20261205T220000Z
+DTEND:20261205T230000Z
+LOCATION:Lake Hills Library\, 15590 Lake Hills Boulevard\, Bellevue\, WA 98007
+URL:https://kcls.bibliocommons.com/events/6afcad9fec8cc5003a249f16
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6afcad9fec8cc5003a249f16
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:5a62d4d34d3ec9ef2739a7770d8af47d0527cc6a@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Українська година казок- Ukrainian Story Time
+DTSTART:20261204T183000Z
+DTEND:20261204T190000Z
+LOCATION:Kirkland Library\, 308 Kirkland Avenue\, Kirkland\, WA 98033
+URL:https://kcls.bibliocommons.com/events/6a67974c88e9bf280033a2a3
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a67974c88e9bf280033a2a3
+END:VEVENT
+END:VCALENDAR

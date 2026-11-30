@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:0bbc644a1ce6947722dfe27ae702cafa5a6551ed@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Baby Story Time
+DTSTART:20261201T183000Z
+DTEND:20261201T193000Z
+LOCATION:Fairwood Library\, 17009 140th Avenue SE\, Renton\, WA 98058
+URL:https://kcls.bibliocommons.com/events/6aa09cec4cb69d003e26b42a
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aa09cec4cb69d003e26b42a
+END:VEVENT
+END:VCALENDAR

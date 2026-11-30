@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dcda67db032cf0b718ff568a710c8d6c5d8dcba6@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Chess Club
+DTSTART:20261201T233000Z
+DTEND:20261202T013000Z
+LOCATION:Issaquah Library\, 10 W Sunset Way\, Issaquah\, WA 98027
+URL:https://kcls.bibliocommons.com/events/6ad2a13496ec3a003adb1c46
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ad2a13496ec3a003adb1c46
+END:VEVENT
+END:VCALENDAR

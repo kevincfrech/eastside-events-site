@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:b4a3deba343ded77acfd969be6edb641bee5b727@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Redmond Lights Kickoff Event
+DTSTART:20261206T000000Z
+DTEND:20261206T040000Z
+LOCATION:16101 Redmond Way\, Redmond\, WA 98052
+URL:https://www.redmond.gov/Calendar.aspx?EID=3546
+DESCRIPTION:Details: https://www.redmond.gov/Calendar.aspx?EID=3546
+END:VEVENT
+END:VCALENDAR

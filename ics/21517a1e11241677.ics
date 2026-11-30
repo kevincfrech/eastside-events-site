@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:30f751b7ecbbebf208478a679b6615c9da08d9ca@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Sip\, Slow Down &amp\; Stay Awhile | Live Acoustic Music with Robbie Egelstad
+DTSTART:20261205T013000Z
+DTEND:20261205T033000Z
+LOCATION:Hollywood Schoolhouse - Synne Cellars\, 14810 NE 145th Street\, Suite B-downstairs\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/sip-slow-down-stay-awhile-live-acoustic-music-with-robbie-egelstad-synne-cellars/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/sip-slow-down-stay-awhile-live-acoustic-music-with-robbie-egelstad-synne-cellars/
+END:VEVENT
+END:VCALENDAR

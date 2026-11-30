@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:f5a7a1ab459baabd12b5e65e53e55000339b7dce@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Juanita Bay Park (East) Habitat Stewardship Day
+DTSTART:20261205T180000Z
+LOCATION:Juanita Bay Park East\, 10442 Forbes Creek Dr\, Kirkland\, 98033
+URL:https://www.kirklandwa.gov/Eventbrite/Juanita-Bay-Park-East-Habitat-Stewardship-Day-1999732050394
+DESCRIPTION:Details: https://www.kirklandwa.gov/Eventbrite/Juanita-Bay-Park-East-Habitat-Stewardship-Day-1999732050394
+END:VEVENT
+END:VCALENDAR

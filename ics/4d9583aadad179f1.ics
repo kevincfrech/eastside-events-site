@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:79125c36e3624dbeb67e0f17d9f07ef7c8f9a01a@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Tai Chi Intro Class for Teens (Bilingual English/Mandarin)
+DTSTART:20261205T200000Z
+DTEND:20261205T210000Z
+LOCATION:Bellevue Library\, 1111 110th Avenue NE\, Bellevue\, WA 98004
+URL:https://kcls.bibliocommons.com/events/6abaed19e06996003a7fe5e4
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6abaed19e06996003a7fe5e4
+END:VEVENT
+END:VCALENDAR

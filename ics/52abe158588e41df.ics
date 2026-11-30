@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:76db0b2874dccefb06fc42f4aac370ee1396a165@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Open Mic Night
+DTSTART:20261203T020000Z
+DTEND:20261203T050000Z
+LOCATION:78 1st Ave NE\, Issaquah\, WA 98027
+URL:https://www.issaquahwa.gov/m/calendar/event/detail/14362
+DESCRIPTION:Details: https://www.issaquahwa.gov/m/calendar/event/detail/14362
+END:VEVENT
+END:VCALENDAR

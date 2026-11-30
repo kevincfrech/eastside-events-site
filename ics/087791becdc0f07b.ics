@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:bea7cef378b0bd74bd338a9299d39291611a10b2@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Winter Time Cookie Decorating Class
+DTSTART:20261204T020000Z
+DTEND:20261204T050000Z
+LOCATION:Freebush Cellars\, 19495 144th Ave NE Ste B235\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/winter-time-cookie-decorating-class-freebush-cellars/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/winter-time-cookie-decorating-class-freebush-cellars/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:8e194a380c8faf623db98dae1fb25a1e93d93781@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Josten Park Forest Stewardship Event
+DTSTART:20261206T180000Z
+LOCATION:Josten Park\, 112th Pl NE & NE 129th St\, Kirkland\, 98034
+URL:https://www.kirklandwa.gov/Eventbrite/Josten-Park-Forest-Stewardship-Event-2004796579537
+DESCRIPTION:Details: https://www.kirklandwa.gov/Eventbrite/Josten-Park-Forest-Stewardship-Event-2004796579537
+END:VEVENT
+END:VCALENDAR

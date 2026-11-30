@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//eastside-events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:2a42c07e750cd151e45c02c3b2897fa7fad51b63@eastside-events
-DTSTAMP:20261125T050159Z
+UID:17b0a5a9ccbcd6043c8d063e62c6b4bb7380607c@eastside-events
+DTSTAMP:20261130T051143Z
 SUMMARY:Crossroads Library 25th Anniversary
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
 LOCATION:Crossroads Library\, 15600 NE 8th Street\, Suite K-11\, Bellevue\, WA 98008
 URL:https://kcls.bibliocommons.com/events/6aff3fc98b254c003ada8163
 DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aff3fc98b254c003ada8163

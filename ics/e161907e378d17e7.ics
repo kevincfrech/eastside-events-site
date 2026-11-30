@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:27f66525bbcfe6059af2c8013ef8b57af9d86c78@eastside-events
+DTSTAMP:20261130T051143Z
+SUMMARY:Sewing & Crafts
+DTSTART:20261203T210000Z
+DTEND:20261203T230000Z
+LOCATION:Renton Library\, 100 Mill Avenue S\, Renton\, WA 98057
+URL:https://kcls.bibliocommons.com/events/6ab1b4f3001a4a0e055b0d5c
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ab1b4f3001a4a0e055b0d5c
+END:VEVENT
+END:VCALENDAR
