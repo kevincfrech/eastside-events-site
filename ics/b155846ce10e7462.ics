@@ -4,12 +4,12 @@ PRODID:-//eastside-events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:b2ff4c20a1876a62e77aaa740bcfecf431ca9650@eastside-events
-DTSTAMP:20261130T051143Z
+DTSTAMP:20261201T050202Z
 SUMMARY:STEAM Family Story Time
 DTSTART:20261201T003000Z
 DTEND:20261201T013000Z
 LOCATION:Kirkland Library\, 308 Kirkland Avenue\, Kirkland\, WA 98033
-URL:https://kcls.bibliocommons.com/events/6ab6edb060748300382995b9
-DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ab6edb060748300382995b9
+URL:https://kcls.bibliocommons.com/events/6ab6edb060748300382995ba
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ab6edb060748300382995ba
 END:VEVENT
 END:VCALENDAR

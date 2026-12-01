@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:4deeb8d80f7fef4c289a6edb19d08611d82db07d@eastside-events
+DTSTAMP:20261201T050202Z
+SUMMARY:Photos with Santa
+DTSTART:20261205T210000Z
+LOCATION:Renton Civic Theatre\, 507 S 3rd St\, Renton\, WA\, 98057
+URL:https://www.rentonwa.gov/Events-Meetings/All-City-Events-Meetings-Calendar/Photos-with-Santa
+DESCRIPTION:Details: https://www.rentonwa.gov/Events-Meetings/All-City-Events-Meetings-Calendar/Photos-with-Santa
+END:VEVENT
+END:VCALENDAR
