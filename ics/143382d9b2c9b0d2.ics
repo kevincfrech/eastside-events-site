@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:709cc9bbeaff68a1bdf3db4c9b455ef2903277f7@eastside-events
+DTSTAMP:20261202T050712Z
+SUMMARY:Diaper Drive
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+LOCATION:Kenmore
+URL:https://www.kenmorewa.gov/Home/Components/Calendar/Event/3995/
+DESCRIPTION:Details: https://www.kenmorewa.gov/Home/Components/Calendar/Event/3995/
+END:VEVENT
+END:VCALENDAR

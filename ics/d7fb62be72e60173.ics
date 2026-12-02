@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:71221780f6035dbbcb2e94ef5206f67ac9054cdf@eastside-events
+DTSTAMP:20261202T050712Z
+SUMMARY:Toy Drive for Kenmore Food Bank Cedar Park
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+LOCATION:Kenmore
+URL:https://www.kenmorewa.gov/Home/Components/Calendar/Event/3993/
+DESCRIPTION:Details: https://www.kenmorewa.gov/Home/Components/Calendar/Event/3993/
+END:VEVENT
+END:VCALENDAR

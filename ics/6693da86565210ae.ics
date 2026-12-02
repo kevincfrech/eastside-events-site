@@ -4,12 +4,12 @@ PRODID:-//eastside-events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:1f3b435fc374d1dd7889a46c0b21fe3573a20026@eastside-events
-DTSTAMP:20261201T050202Z
+DTSTAMP:20261202T050712Z
 SUMMARY:Building Club
 DTSTART:20261202T001500Z
 DTEND:20261202T011500Z
 LOCATION:Mercer Island Library\, 4400  88th Ave SE\, Mercer Island\, WA 98040
-URL:https://kcls.bibliocommons.com/events/6ac55ed9de300e004518ae83
-DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ac55ed9de300e004518ae83
+URL:https://kcls.bibliocommons.com/events/6b01f84f04009d00338a314c
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6b01f84f04009d00338a314c
 END:VEVENT
 END:VCALENDAR
