@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2723ff606e49eae70f210ab34baf30baa1c76128@eastside-events
+DTSTAMP:20261203T063238Z
+SUMMARY:Field Trials: McKenzie IPA Release
+DTSTART:20261205T010000Z
+DTEND:20261205T040000Z
+LOCATION:Watts Brewing Company\, 15510 Redmond-Woodinville Rd NE Ste E110\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/field-trials-mckenzie-ipa-release-watts-brewing-company/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/field-trials-mckenzie-ipa-release-watts-brewing-company/
+END:VEVENT
+END:VCALENDAR

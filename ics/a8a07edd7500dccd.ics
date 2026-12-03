@@ -4,12 +4,12 @@ PRODID:-//eastside-events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:c388ccb83e50194ff1c9cb8e2014f9e266bee5ba@eastside-events
-DTSTAMP:20261202T050712Z
+DTSTAMP:20261203T063238Z
 SUMMARY:Watercolors
 DTSTART:20261202T183000Z
 DTEND:20261202T193000Z
 LOCATION:Renton Highlands Library\, 2801 NE 10th Street\, Renton\, WA 98056
-URL:https://kcls.bibliocommons.com/events/6ad99bb7ebad2200454718ad
-DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ad99bb7ebad2200454718ad
+URL:https://kcls.bibliocommons.com/events/6ad99bb7ebad2200454718af
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ad99bb7ebad2200454718af
 END:VEVENT
 END:VCALENDAR
