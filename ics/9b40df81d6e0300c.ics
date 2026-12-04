@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:6c91af79e371b2f67d03b8cce76519cab15fc6e0@eastside-events
+DTSTAMP:20261204T074834Z
+SUMMARY:Keep Bellevue Beautiful - Factoria Cleanup
+DTSTART:20261205T170000Z
+DTEND:20261205T190000Z
+LOCATION:Saint Margaret's Episcopal Church\,\n4228 Factoria Blvd SE
+URL:https://bellevuewa.gov/events/keep-bellevue-beautiful-factoria-cleanup-0
+DESCRIPTION:Details: https://bellevuewa.gov/events/keep-bellevue-beautiful-factoria-cleanup-0
+END:VEVENT
+END:VCALENDAR

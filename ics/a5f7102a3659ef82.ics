@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:3395eae80ed48fdd89a779ea1fbf56cc8e2ec4ef@eastside-events
+DTSTAMP:20261204T074834Z
+SUMMARY:Live Music Saturday with Howard Mack
+DTSTART:20261205T230000Z
+DTEND:20261206T020000Z
+LOCATION:Chandler Reach Tasting Room Woodinville\, 14450 Redmond - Woodinville Rd NE #107\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/live-music-saturday-with-howard-mack-chandler-reach-woodinville/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/live-music-saturday-with-howard-mack-chandler-reach-woodinville/
+END:VEVENT
+END:VCALENDAR

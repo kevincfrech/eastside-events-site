@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:201fb96b8c87358d5217fabf2764e5e9c3dfa0b3@eastside-events
+DTSTAMP:20261204T074834Z
+SUMMARY:Experience Cab Franc!
+DTSTART:20261204T200000Z
+DTEND:20261207T020000Z
+LOCATION:Chandler Reach Woodinville\, 14450 Woodinville Redmond Rd NE #107\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/experience-cab-franc-chandler-reach-woodinville/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/experience-cab-franc-chandler-reach-woodinville/
+END:VEVENT
+END:VCALENDAR
