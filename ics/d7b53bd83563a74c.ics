@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:19b3d8edd52cff3dd9e23c7a24489cdb60162f98@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Woodinville Library Book Group
+DTSTART:20261209T023000Z
+DTEND:20261209T033000Z
+LOCATION:Woodinville Library\, 17105 Avondale Road NE\, Woodinville\, WA 98072
+URL:https://kcls.bibliocommons.com/events/6a2cb360154fb14b0021af5f
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a2cb360154fb14b0021af5f
+END:VEVENT
+END:VCALENDAR

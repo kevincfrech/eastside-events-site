@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2e7918aca6dd903961c21055b79cf58ff42401dc@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Prepare for the U.S. Citizenship Test
+DTSTART:20261207T220000Z
+DTEND:20261208T000000Z
+LOCATION:Issaquah Library\, 10 W Sunset Way\, Issaquah\, WA 98027
+URL:https://kcls.bibliocommons.com/events/6a95ffbe57c264087ad544e3
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a95ffbe57c264087ad544e3
+END:VEVENT
+END:VCALENDAR

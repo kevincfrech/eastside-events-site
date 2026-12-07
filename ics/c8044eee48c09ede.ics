@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:15e7470de376a5ffa843fccf5fc0f83830b1f47f@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:RedTAB Presents: Winter Crafternoon
+DTSTART:20261213T213000Z
+DTEND:20261213T230000Z
+LOCATION:Redmond Library\, 15990 NE 85th Street\, Redmond\, WA 98052
+URL:https://kcls.bibliocommons.com/events/6b03a8760f200f185986ce13
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6b03a8760f200f185986ce13
+END:VEVENT
+END:VCALENDAR

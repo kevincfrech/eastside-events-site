@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:c57524cd2e7aafe6a6629619f0c7edd57f51076f@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Gingerbread House Workshop
+DTSTART:20261209T230000Z
+DTEND:20261210T003000Z
+LOCATION:Covington Library\, 27100 164th Avenue SE\, Covington\, WA 98042
+URL:https://kcls.bibliocommons.com/events/6a6ce9c5e9de6536001f9653
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a6ce9c5e9de6536001f9653
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:1e793033eeb48f53882feb5ed0cd23c9c8630760@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:The Spring District Holiday Market
+DTSTART:20261209T230000Z
+DTEND:20261210T040000Z
+LOCATION:1565 121st Ave NE
+URL:https://bellevuewa.gov/events/spring-district-holiday-market
+DESCRIPTION:Details: https://bellevuewa.gov/events/spring-district-holiday-market
+END:VEVENT
+END:VCALENDAR

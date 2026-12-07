@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:6d7a60d660616f1fdeef4220c9361ca2464a9e3f@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:2026 Kid's Night Out
+DTSTART:20261212T000000Z
+LOCATION:Highlands Neighborhood Center\, 800 Edmonds Ave NE\, Renton\, WA\, 98056
+URL:https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Events-calendar/Events-Calendar/Kids-Night-Out
+DESCRIPTION:Details: https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Events-calendar/Events-Calendar/Kids-Night-Out
+END:VEVENT
+END:VCALENDAR

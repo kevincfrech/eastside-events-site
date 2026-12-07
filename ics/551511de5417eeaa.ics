@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:19a3466d0122ec828513636ed7962d3406b5fed0@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Mercer Island Library Book Group
+DTSTART:20261208T213000Z
+DTEND:20261208T230000Z
+LOCATION:Mercer Island Library\, 4400  88th Ave SE\, Mercer Island\, WA 98040
+URL:https://kcls.bibliocommons.com/events/696aebaf1e64afd01e54e078
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/696aebaf1e64afd01e54e078
+END:VEVENT
+END:VCALENDAR

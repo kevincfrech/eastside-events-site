@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:72d8c1f35ebdc1b3c1d551b5f7c2e48141c7bd1b@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Holiday Party: Savory Cookie and Wine Pairing
+DTSTART:20261213T210000Z
+DTEND:20261214T020000Z
+LOCATION:Cedergreen Cellars Tasting Studio\, 18646 142nd Ave NE\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/holiday-party-savory-cookie-and-wine-pairing-cedergreen-cellars-tasting-studio/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/holiday-party-savory-cookie-and-wine-pairing-cedergreen-cellars-tasting-studio/
+END:VEVENT
+END:VCALENDAR

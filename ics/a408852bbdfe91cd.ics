@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:028c94755d232e6982869828c465b2ab533fa229@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Visit with Santa
+DTSTART:20261213T213000Z
+DTEND:20261213T233000Z
+LOCATION:MIni Treehouse\, 8050 Railroad Ave\, Snoqualmie\, WA 98065
+URL:https://www.snoqualmiewa.gov/Calendar.aspx?EID=3418
+DESCRIPTION:Details: https://www.snoqualmiewa.gov/Calendar.aspx?EID=3418
+END:VEVENT
+END:VCALENDAR

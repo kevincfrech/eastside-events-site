@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:15cf21f521e180f0bc8ace2e5dae39d0587350af@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Reindeer and Reels
+DTSTART:20261212T013000Z
+LOCATION:202 3rd Street\, Kirkland\, 98033
+URL:https://www.kirklandwa.gov/Whats-Happening/Community-Events/Parks-and-Community-Services/Reindeer-and-Reels
+DESCRIPTION:Details: https://www.kirklandwa.gov/Whats-Happening/Community-Events/Parks-and-Community-Services/Reindeer-and-Reels
+END:VEVENT
+END:VCALENDAR

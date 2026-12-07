@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:9324f3575dedfaf4d3d5031e4f8aa5ce2f743d85@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Family Fun: Make Candy Dreidels
+DTSTART:20261212T233000Z
+DTEND:20261213T010000Z
+LOCATION:Newcastle Library\, 12901 Newcastle Way\, Newcastle\, WA 98056
+URL:https://kcls.bibliocommons.com/events/6aeac22cde685359098dd472
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aeac22cde685359098dd472
+END:VEVENT
+END:VCALENDAR

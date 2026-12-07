@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:4aec4096e8a94f9300657bfaad3e8f066c76ae8c@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Annual Scarf Making Event
+DTSTART:20261213T210000Z
+DTEND:20261213T230000Z
+LOCATION:Kenmore
+URL:https://www.kenmorewa.gov/Home/Components/Calendar/Event/3991/
+DESCRIPTION:Details: https://www.kenmorewa.gov/Home/Components/Calendar/Event/3991/
+END:VEVENT
+END:VCALENDAR

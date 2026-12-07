@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:673d6d565d844bf398d5de0a844d703819088935@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Dungeons & Dragons Game Night
+DTSTART:20261209T020000Z
+DTEND:20261209T033000Z
+LOCATION:Newcastle Library\, 12901 Newcastle Way\, Newcastle\, WA 98056
+URL:https://kcls.bibliocommons.com/events/6aa8a7acab7a8e0037c1d4da
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aa8a7acab7a8e0037c1d4da
+END:VEVENT
+END:VCALENDAR

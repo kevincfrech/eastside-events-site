@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:aafeb5048d6492d356275384a3de82cf36420e71@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Latin Dance Social
+DTSTART:20261213T020000Z
+DTEND:20261213T053000Z
+LOCATION:City Hall Plaza\,\n450 110th Ave NE
+URL:https://bellevuewa.gov/events/latin-dance-social-1
+DESCRIPTION:Details: https://bellevuewa.gov/events/latin-dance-social-1
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:108aab49aff6aa77f42b8557b0f0e10a2238d1eb@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:SOULFOOD Poetry night – an Open Mic Poetry &amp\; Spoken Word Series
+DTSTART:20261212T020000Z
+DTEND:20261212T040000Z
+LOCATION:Goose Ridge Woodinville\, 14450 Woodinville-Redmond RD STE.108\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/soulfood-poetry-night-an-open-mic-poetry-spoken-word-series-goose-ridge/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/soulfood-poetry-night-an-open-mic-poetry-spoken-word-series-goose-ridge/
+END:VEVENT
+END:VCALENDAR

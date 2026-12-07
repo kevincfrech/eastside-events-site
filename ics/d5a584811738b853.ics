@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:e6184b575ef30bacf48b250d8d3ce8cb6c04de0f@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Adopt a Park Volunteer Work Party
+DTSTART:20261212T190000Z
+DTEND:20261212T220000Z
+LOCATION:Kenmore
+URL:https://www.kenmorewa.gov/Home/Components/Calendar/Event/3833/
+DESCRIPTION:Details: https://www.kenmorewa.gov/Home/Components/Calendar/Event/3833/
+END:VEVENT
+END:VCALENDAR

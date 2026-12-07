@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:9da35a7912600d074adef2f3b15166b30f4c0148@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:A Very Merry Sherry Muchira Concert
+DTSTART:20261213T020000Z
+DTEND:20261213T040000Z
+LOCATION:Tsillan Cellars Woodinville\, 13550 NE Village Square Drive\, Unit 1070\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/a-very-merry-sherry-muchira-concert-tsillan-cellars-woodinville/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/a-very-merry-sherry-muchira-concert-tsillan-cellars-woodinville/
+END:VEVENT
+END:VCALENDAR

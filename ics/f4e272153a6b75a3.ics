@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:c67766c6921e9222e0265b374f07d8be2e313b20@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Juanita Open Space #1 Habitat Stewardship Day
+DTSTART:20261212T180000Z
+LOCATION:Juanita Open Space #1\, 103rd Ave NE & NE 123rd St\, Kirkland\, 98034
+URL:https://www.kirklandwa.gov/Eventbrite/Juanita-Open-Space-1-Habitat-Stewardship-Day-1997772107151
+DESCRIPTION:Details: https://www.kirklandwa.gov/Eventbrite/Juanita-Open-Space-1-Habitat-Stewardship-Day-1997772107151
+END:VEVENT
+END:VCALENDAR

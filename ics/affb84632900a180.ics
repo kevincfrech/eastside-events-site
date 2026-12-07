@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:76e722fcbd6815b18817449465b11d200d4485f4@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Santa Saturdays in Old Bellevue
+DTSTART:20261212T210000Z
+DTEND:20261212T230000Z
+LOCATION:Old Bellevue\,\n10146 Main St
+URL:https://bellevuewa.gov/events/santa-saturdays-old-bellevue-0
+DESCRIPTION:Details: https://bellevuewa.gov/events/santa-saturdays-old-bellevue-0
+END:VEVENT
+END:VCALENDAR

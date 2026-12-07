@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:1914f3af0b6b3e5a72027fc06dcc7e3cbd242dd1@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Modern Calligraphy and Ornament Lettering
+DTSTART:20261211T023000Z
+DTEND:20261211T043000Z
+LOCATION:Wilridge Pie Wine Bar\, 19255 Woodinville Snohomish Road\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/modern-calligraphy-and-ornament-lettering-wilridge-pie-wine-bar/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/modern-calligraphy-and-ornament-lettering-wilridge-pie-wine-bar/
+END:VEVENT
+END:VCALENDAR

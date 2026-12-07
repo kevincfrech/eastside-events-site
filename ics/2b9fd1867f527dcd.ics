@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:98b019a65ff9e3a607f739f860e0c6cf07fb99dd@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Live Music with Richard Taylor
+DTSTART:20261211T010000Z
+DTEND:20261211T040000Z
+LOCATION:Amavi Cellars & Pepper Bridge Winery\, 14810 NE 145th St\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/live-music-with-richard-taylor-amavi-cellars-pepper-bridge-winery/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/live-music-with-richard-taylor-amavi-cellars-pepper-bridge-winery/
+END:VEVENT
+END:VCALENDAR

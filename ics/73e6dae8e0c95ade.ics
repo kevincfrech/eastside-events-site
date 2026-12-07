@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:c7d8293c47e157d9fe400941a5f5323006ad9ab9@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Black Diamond Library Book Club
+DTSTART:20261209T023000Z
+DTEND:20261209T033000Z
+LOCATION:Black Diamond Library\, 24707 Roberts Drive\, Black Diamond\, WA 98010
+URL:https://kcls.bibliocommons.com/events/6a820a3e3b6c71003e5943a4
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a820a3e3b6c71003e5943a4
+END:VEVENT
+END:VCALENDAR

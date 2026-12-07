@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:c6807bf1020c299b07494431d733f4d2fc327de2@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:H.R.1 Impacts to Apple Health (Medicaid) Info Session Livestream
+DTSTART:20261209T200000Z
+DTEND:20261209T210000Z
+LOCATION:Woodinville Library\, 17105 Avondale Road NE\, Woodinville\, WA 98072
+URL:https://kcls.bibliocommons.com/events/6aff91a4c58b38184c07e6ac
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aff91a4c58b38184c07e6ac
+END:VEVENT
+BEGIN:VEVENT
+UID:76fea82eafea7c84ff40d5fa706c7b676e54a154@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:H.R.1 Impacts to Apple Health (Medicaid) Info Session Livestream
+DTSTART:20261209T200000Z
+DTEND:20261209T210000Z
+LOCATION:Woodinville Library\, 17105 Avondale Road NE\, Woodinville\, WA 98072
+URL:https://kcls.bibliocommons.com/events/6aff91a4c58b38184c07e6ac
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aff91a4c58b38184c07e6ac
+END:VEVENT
+BEGIN:VEVENT
+UID:bc30b44b4fbf5f34546e9150ff0b9433a13962c8@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:H.R.1 Impacts to Apple Health (Medicaid) Info Session Livestream
+DTSTART:20261209T200000Z
+DTEND:20261209T210000Z
+LOCATION:Woodinville Library\, 17105 Avondale Road NE\, Woodinville\, WA 98072
+URL:https://kcls.bibliocommons.com/events/6aff91a4c58b38184c07e6ac
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aff91a4c58b38184c07e6ac
+END:VEVENT
+END:VCALENDAR

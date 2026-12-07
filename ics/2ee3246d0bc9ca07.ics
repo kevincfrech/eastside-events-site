@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:28a6e8d05e18acd574f80cc178db4c73659fabd2@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Story Time Yoga With Kids
+DTSTART:20261212T220000Z
+DTEND:20261212T224500Z
+LOCATION:Newcastle Library\, 12901 Newcastle Way\, Newcastle\, WA 98056
+URL:https://kcls.bibliocommons.com/events/6aa8a7daab7a8e0037c1d4e1
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aa8a7daab7a8e0037c1d4e1
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2ac753c8cdc92460993954e71e21d4f7e1832cc5@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Goose Ridge POP-UP: Veronica's Seasonal Décor
+DTSTART:20261212T190000Z
+DTEND:20261213T000000Z
+LOCATION:Goose Ridge Woodinville\, 14450 Woodinville-Redmond RD STE.108\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/goose-ridge-pop-up-veronicas-seasonal-decor-goose-ridge/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/goose-ridge-pop-up-veronicas-seasonal-decor-goose-ridge/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:31c5d415ce7147dd0729084282c1c22385af1a1b@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Mixed-Media Collage Celebration
+DTSTART:20261213T210000Z
+DTEND:20261213T220000Z
+LOCATION:Fairwood Library\, 17009 140th Avenue SE\, Renton\, WA 98058
+URL:https://kcls.bibliocommons.com/events/6afcb521ec8cc5003a24a21b
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6afcb521ec8cc5003a24a21b
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:0cb8238c932879fd601d95345a3307e16cb1374e@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Seattle Mandolin Orchestra: Holiday Concert 2026
+DTSTART:20261212T220000Z
+DTEND:20261212T230000Z
+LOCATION:Bellevue Library\, 1111 110th Avenue NE\, Bellevue\, WA 98004
+URL:https://kcls.bibliocommons.com/events/6adecce7de685359098b9116
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6adecce7de685359098b9116
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:55ca89af0a4cf3ed4c5e66b758f430e10a9c94d7@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Holiday Market
+DTSTART:20261212T010000Z
+DTEND:20261212T040000Z
+LOCATION:J. Bookwalter Winery\, 14810 NE 145th St Bldg B\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/holiday-market-amavi-cellars-pepper-bridge-winery/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/holiday-market-amavi-cellars-pepper-bridge-winery/
+END:VEVENT
+END:VCALENDAR

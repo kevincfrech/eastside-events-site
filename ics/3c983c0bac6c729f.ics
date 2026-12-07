@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:4b8d3877ca870b76f7b2412d738c6d6f6a47da58@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Winter Wreath Making Class
+DTSTART:20261212T013000Z
+DTEND:20261212T030000Z
+LOCATION:Tinte Cellars\, Tinte Cellars\, Woodinville\, WA\, USA\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/winter-wreath-making-class-tinte-cellars/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/winter-wreath-making-class-tinte-cellars/
+END:VEVENT
+END:VCALENDAR

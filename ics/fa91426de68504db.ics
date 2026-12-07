@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:e2a23b544738779ef6bb7eb620b6dddcc8559666@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Creative Corner: Wooden Ornaments
+DTSTART:20261208T003000Z
+DTEND:20261208T013000Z
+LOCATION:Covington Library\, 27100 164th Avenue SE\, Covington\, WA 98042
+URL:https://kcls.bibliocommons.com/events/6a6ce9c84523092f0033ed5c
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a6ce9c84523092f0033ed5c
+END:VEVENT
+END:VCALENDAR

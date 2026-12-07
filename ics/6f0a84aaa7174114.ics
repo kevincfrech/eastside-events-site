@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:45287ce0b680aa9b5c1c618ae9bc67f0d02ffa3a@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:A Season for Singing with Nancy Stewart
+DTSTART:20261213T191500Z
+DTEND:20261213T201500Z
+LOCATION:Mercer Island Library\, 4400  88th Ave SE\, Mercer Island\, WA 98040
+URL:https://kcls.bibliocommons.com/events/6acd226129c3d600332f6c70
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6acd226129c3d600332f6c70
+END:VEVENT
+END:VCALENDAR

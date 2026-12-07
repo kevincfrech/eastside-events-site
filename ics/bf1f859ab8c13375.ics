@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:d77640284c4797628acdd15335f5bb368a2a6510@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Needle Felted Animals
+DTSTART:20261209T003000Z
+DTEND:20261209T020000Z
+LOCATION:Carnation Library\, 4804 Tolt Avenue\, Carnation\, WA 98014
+URL:https://kcls.bibliocommons.com/events/6ac5844f29c3d600332e2bb4
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ac5844f29c3d600332e2bb4
+END:VEVENT
+END:VCALENDAR

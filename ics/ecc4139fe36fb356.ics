@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:c5588044ce7b8c1f8807dda3c85a279203377101@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Issaquah Library Book Group
+DTSTART:20261210T023000Z
+DTEND:20261210T034500Z
+LOCATION:Issaquah Library\, 10 W Sunset Way\, Issaquah\, WA 98027
+URL:https://kcls.bibliocommons.com/events/6aa1f7ad65abe8002a77fbdd
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aa1f7ad65abe8002a77fbdd
+END:VEVENT
+END:VCALENDAR

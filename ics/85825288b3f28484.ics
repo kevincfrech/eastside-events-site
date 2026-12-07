@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:a5e64ca90dc0093ac7ec1c6fbc0f7ec0de766e42@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Carnation Library Book Group
+DTSTART:20261210T023000Z
+DTEND:20261210T040000Z
+LOCATION:Carnation Library\, 4804 Tolt Avenue\, Carnation\, WA 98014
+URL:https://kcls.bibliocommons.com/events/69bb62aa1e64afd01e633ec7
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/69bb62aa1e64afd01e633ec7
+END:VEVENT
+END:VCALENDAR

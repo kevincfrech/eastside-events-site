@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:c4fbeb57dfdb84dce39eb6cca57dcb1fcb6aee88@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Aging Well: Planning Ahead for the Care You Want
+DTSTART:20261210T220000Z
+DTEND:20261210T230000Z
+LOCATION:Redmond Library\, 15990 NE 85th Street\, Redmond\, WA 98052
+URL:https://kcls.bibliocommons.com/events/6ab1c32c3dd190003e73a20b
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ab1c32c3dd190003e73a20b
+END:VEVENT
+END:VCALENDAR

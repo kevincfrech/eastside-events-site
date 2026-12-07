@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:c2f56e69bc5250a78d58415168e2f343c5fcbd9c@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Drawing & Donuts for Tweens & Teens
+DTSTART:20261208T230000Z
+DTEND:20261209T010000Z
+LOCATION:Duvall Library\, 15508 Main Street NE\, Duvall\, WA 98019
+URL:https://kcls.bibliocommons.com/events/6affef8cd164f314d93cec43
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6affef8cd164f314d93cec43
+END:VEVENT
+END:VCALENDAR

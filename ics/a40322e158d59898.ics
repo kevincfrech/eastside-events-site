@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:699da186b6d844d79b7ce35f7724c22f7e49b45d@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Battle of the Badges - Holiday Lights
+DTSTART:20261213T013000Z
+LOCATION:Renton Technical College\, Entrance 3 (Parking Lots P 9 & 10)\, 3000 NE 4th St\, Renton\, WA
+URL:https://www.rentonwa.gov/Government/Departments-and-Offices/Police/Police-Events-News/Battle-of-the-Badges
+DESCRIPTION:Details: https://www.rentonwa.gov/Government/Departments-and-Offices/Police/Police-Events-News/Battle-of-the-Badges
+END:VEVENT
+END:VCALENDAR

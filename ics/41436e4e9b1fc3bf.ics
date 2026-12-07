@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:06bda42647860c725a03efd996b260f0c9c67707@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Fingerless Gloves Workshop
+DTSTART:20261210T020000Z
+DTEND:20261210T033000Z
+LOCATION:Covington Library\, 27100 164th Avenue SE\, Covington\, WA 98042
+URL:https://kcls.bibliocommons.com/events/6adadefeebad22004547670c
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6adadefeebad22004547670c
+END:VEVENT
+END:VCALENDAR

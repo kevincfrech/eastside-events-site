@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:68df17f3ba9eef2392da42da2bac0ef19075acf2@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Yoga & Mindfulness for Tweens
+DTSTART:20261208T003000Z
+DTEND:20261208T010000Z
+LOCATION:Carnation Library\, 4804 Tolt Avenue\, Carnation\, WA 98014
+URL:https://kcls.bibliocommons.com/events/6afe476969e1ca185848e933
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6afe476969e1ca185848e933
+END:VEVENT
+END:VCALENDAR

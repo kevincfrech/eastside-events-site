@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//eastside-events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:1ff2cc10a9f59ca7584d11dd9d25b849df0cfa31@eastside-events
-DTSTAMP:20261111T052315Z
+UID:58b650e0f1519b29979312dfeb2675a67d40132c@eastside-events
+DTSTAMP:20261207T050205Z
 SUMMARY:International Community Health Services (ICHS)
-DTSTART:20261110T230000Z
-DTEND:20261111T010000Z
+DTSTART:20261208T230000Z
+DTEND:20261209T010000Z
 LOCATION:Renton Highlands Library\, 2801 NE 10th Street\, Renton\, WA 98056
 URL:https://kcls.bibliocommons.com/events/69bb6be723b45fff20f26a04
 DESCRIPTION:Details: https://kcls.bibliocommons.com/events/69bb6be723b45fff20f26a04

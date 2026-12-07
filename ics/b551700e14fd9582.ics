@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:7c3b8014ab7f364c192273167d415aa4247a4be3@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:DJingo: Sunday Funday Vinyl DJ Bingo
+DTSTART:20261214T013000Z
+DTEND:20261214T033000Z
+LOCATION:Synne Cellars-Hollywood Schoolhouse\, 14810 NE 145th Street\, Suite B-Downstairs\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/djingo-sunday-funday-vinyl-dj-bingo-synne-cellars-2/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/djingo-sunday-funday-vinyl-dj-bingo-synne-cellars-2/
+END:VEVENT
+END:VCALENDAR

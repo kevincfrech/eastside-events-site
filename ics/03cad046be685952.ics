@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:f81c3ae81e8160000f5611e3eeee815cdbf7a7a8@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Pokemon Club
+DTSTART:20261209T010000Z
+DTEND:20261209T020000Z
+LOCATION:Covington Library\, 27100 164th Avenue SE\, Covington\, WA 98042
+URL:https://kcls.bibliocommons.com/events/6a6ce9cce9de6536001f9656
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a6ce9cce9de6536001f9656
+END:VEVENT
+END:VCALENDAR

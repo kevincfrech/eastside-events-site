@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:326416f5835b9eab2d4ff8e136f38220d2af8d12@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Christmas carols performed by Kelle Bradley
+DTSTART:20261212T020000Z
+DTEND:20261212T050000Z
+LOCATION:Freebush Cellars\, 19495 144th Ave NE Ste B235\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/christmas-carols-performed-by-kelle-bradley-freebush-cellars/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/christmas-carols-performed-by-kelle-bradley-freebush-cellars/
+END:VEVENT
+END:VCALENDAR

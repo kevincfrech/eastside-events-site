@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:4d7047d61864f3209832d0a30ada709bbda534b8@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Winter Wine-derland
+DTSTART:20261213T210000Z
+DTEND:20261214T010000Z
+LOCATION:Ambassador Wines of Washington\, 19501 144th Ave NE Suite C-400\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/winter-wine-derland-ambassador-wines-of-washington/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/winter-wine-derland-ambassador-wines-of-washington/
+END:VEVENT
+END:VCALENDAR

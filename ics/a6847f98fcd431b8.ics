@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:66c12002f2700dc217fc5f288363a614826172dd@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Intro to Sublimation Printing & Heat Presses
+DTSTART:20261209T020000Z
+DTEND:20261209T030000Z
+LOCATION:Bellevue Library\, 1111 110th Avenue NE\, Bellevue\, WA 98004
+URL:https://kcls.bibliocommons.com/events/6abaee829abb62002c6ad26b
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6abaee829abb62002c6ad26b
+END:VEVENT
+END:VCALENDAR

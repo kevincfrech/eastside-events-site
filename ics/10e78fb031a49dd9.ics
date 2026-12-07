@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ebd6106ed9d0c4d7b6afbfd5305a544e79b81186@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Murder Mystery Dinner - A Dance with Death
+DTSTART:20261213T010000Z
+DTEND:20261213T050000Z
+LOCATION:Freebush Cellars\, 19495 144th Ave NE Ste B235\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/murder-mystery-dinner-a-dance-with-death-freebush-cellars/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/murder-mystery-dinner-a-dance-with-death-freebush-cellars/
+END:VEVENT
+END:VCALENDAR

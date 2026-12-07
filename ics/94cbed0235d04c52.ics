@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:78cd595c0e0a69ac2420d37bacd53ae111219603@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:The Dickens Carolers
+DTSTART:20261212T200000Z
+DTEND:20261212T204500Z
+LOCATION:Mercer Island Library\, 4400  88th Ave SE\, Mercer Island\, WA 98040
+URL:https://kcls.bibliocommons.com/events/6ae536ad035faf0033e0467a
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ae536ad035faf0033e0467a
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:06a155bac2a7b90da2c45adfe0e7333c8c8d3e18@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:华盛顿州长期护理基金 / WA Cares Fund
+DTSTART:20261208T230000Z
+DTEND:20261209T000000Z
+LOCATION:Newport Way Library\, 14250 SE Newport Way\, Bellevue\, WA 98006-1507
+URL:https://kcls.bibliocommons.com/events/6acd1df8fee2d21deb22c860
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6acd1df8fee2d21deb22c860
+END:VEVENT
+END:VCALENDAR

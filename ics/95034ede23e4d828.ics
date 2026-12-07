@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:87b2c51012c961aa9bf5de39fe54a21ab733b29f@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:South Norway Hill Park Forest Restoration Day
+DTSTART:20261212T210000Z
+LOCATION:South Norway Hill Park\, 14701 122nd Ave NE\, Kirkland\, 98034
+URL:https://www.kirklandwa.gov/Eventbrite/South-Norway-Hill-Park-Forest-Restoration-Day-2004796423069
+DESCRIPTION:Details: https://www.kirklandwa.gov/Eventbrite/South-Norway-Hill-Park-Forest-Restoration-Day-2004796423069
+END:VEVENT
+END:VCALENDAR

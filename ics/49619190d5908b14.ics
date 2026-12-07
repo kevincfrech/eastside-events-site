@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:34458006e7e82755f2c2e857ad2d0f8eda916082@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:中文讀書會 Chinese Book Group
+DTSTART:20261212T220000Z
+DTEND:20261212T233000Z
+LOCATION:Bellevue Library\, 1111 110th Avenue NE\, Bellevue\, WA 98004
+URL:https://kcls.bibliocommons.com/events/6a1dc6448ea300e2631a2ab2
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a1dc6448ea300e2631a2ab2
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:0afd3086aa75a0409cafd7ef36a914a90759b927@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:DIY Origami Lantern String Lights
+DTSTART:20261212T220000Z
+DTEND:20261213T000000Z
+LOCATION:North Bend Library\, 115 E 4th Street\, North Bend\, WA 98045
+URL:https://kcls.bibliocommons.com/events/6ae3a15e035faf0033dffcab
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ae3a15e035faf0033dffcab
+END:VEVENT
+END:VCALENDAR

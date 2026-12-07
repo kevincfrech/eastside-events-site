@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:e41ff5eac1e58f8290d761cb32ff7edf03171832@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:Live Music Saturday with Jarrett Renshaw
+DTSTART:20261212T230000Z
+DTEND:20261213T020000Z
+LOCATION:Chandler Reach Woodinville\, 14450 Woodinville Redmond Rd NE #107\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/live-music-saturday-with-jarrett-renshaw-chandler-reach-woodinville/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/live-music-saturday-with-jarrett-renshaw-chandler-reach-woodinville/
+END:VEVENT
+END:VCALENDAR

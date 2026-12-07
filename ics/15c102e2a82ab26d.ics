@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:28ce0f20df698dc6b522bd6ed0d4ae81d99ddf43@eastside-events
+DTSTAMP:20261207T050205Z
+SUMMARY:All Ages Inclusive Board Game Afternoon
+DTSTART:20261209T233000Z
+DTEND:20261210T013000Z
+LOCATION:Newport Way Library\, 14250 SE Newport Way\, Bellevue\, WA 98006-1507
+URL:https://kcls.bibliocommons.com/events/6a7f806f3b6c71003e58e9a8
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a7f806f3b6c71003e58e9a8
+END:VEVENT
+END:VCALENDAR
