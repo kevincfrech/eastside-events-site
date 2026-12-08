@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ca08773e262c03d7e63dbed8c7c74626c50ae68e@eastside-events
+DTSTAMP:20261208T080213Z
+SUMMARY:Ribbon Cutting with the Woodinville Chamber
+DTSTART:20261211T000000Z
+DTEND:20261211T020000Z
+LOCATION:Elk Haven Winery\, 14480 147th PL NE Suite E34\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/ribbon-cutting-with-the-woodinville-chamber-elk-haven-winery/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/ribbon-cutting-with-the-woodinville-chamber-elk-haven-winery/
+END:VEVENT
+END:VCALENDAR

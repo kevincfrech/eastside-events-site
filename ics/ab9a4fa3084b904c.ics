@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:8be7475cf6ceeec67d8a60844cadef5e52b2aabf@eastside-events
+DTSTAMP:20261208T080213Z
+SUMMARY:Women Empowered Self-Defense Workshop
+DTSTART:20261210T212000Z
+DTEND:20261210T231000Z
+LOCATION:Bellevue Police Department\,\n450 110th Ave NE
+URL:https://bellevuewa.gov/events/women-empowered-self-defense-workshop-12
+DESCRIPTION:Details: https://bellevuewa.gov/events/women-empowered-self-defense-workshop-12
+END:VEVENT
+END:VCALENDAR
