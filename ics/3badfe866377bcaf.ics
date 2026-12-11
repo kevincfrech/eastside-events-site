@@ -4,12 +4,12 @@ PRODID:-//eastside-events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:b4faeee01f9dd4c724d181aea7c051050d2444bf@eastside-events
-DTSTAMP:20261210T051345Z
+DTSTAMP:20261211T050206Z
 SUMMARY:Parents Night Out
 DTSTART:20261212T020000Z
 DTEND:20261212T050000Z
 LOCATION:2550 NE Park Drive\, Issaquah\, WA 98029
-URL:https://www.issaquahwa.gov/m/calendar/event/detail/14778
-DESCRIPTION:Details: https://www.issaquahwa.gov/m/calendar/event/detail/14778
+URL:https://www.issaquahwa.gov/Calendar.aspx?EID=14778
+DESCRIPTION:Details: https://www.issaquahwa.gov/Calendar.aspx?EID=14778
 END:VEVENT
 END:VCALENDAR

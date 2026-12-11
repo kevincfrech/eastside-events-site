@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:4f9d4dc3d85c5280098b197c1457526e1b216a98@eastside-events
+DTSTAMP:20261211T050206Z
+SUMMARY:the WINERY COMEDY TOUR
+DTSTART:20261212T020000Z
+DTEND:20261212T043000Z
+LOCATION:Love That Red Winery\, 19501 144th Avenue Northeast  #STE E400 \, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/the-winery-comedy-tour-love-that-red/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/the-winery-comedy-tour-love-that-red/
+END:VEVENT
+END:VCALENDAR
