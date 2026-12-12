@@ -4,12 +4,12 @@ PRODID:-//eastside-events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:0f79702d01146d565bb805e1164471b46c025ebd@eastside-events
-DTSTAMP:20261211T050206Z
+DTSTAMP:20261212T050159Z
 SUMMARY:AlterKnits!
 DTSTART:20261211T223000Z
 DTEND:20261212T000000Z
 LOCATION:Fairwood Library\, 17009 140th Avenue SE\, Renton\, WA 98058
-URL:https://kcls.bibliocommons.com/events/6a4bfc9e24b39f59000b474b
-DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a4bfc9e24b39f59000b474b
+URL:https://kcls.bibliocommons.com/events/6a4bfc9e24b39f59000b474c
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a4bfc9e24b39f59000b474c
 END:VEVENT
 END:VCALENDAR
