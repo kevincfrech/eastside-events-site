@@ -4,12 +4,12 @@ PRODID:-//eastside-events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:69a3650efd7d8594b4b8d4b56371e24ee488d8bf@eastside-events
-DTSTAMP:20261212T050159Z
+DTSTAMP:20261213T050203Z
 SUMMARY:Intro to Dungeons & Dragons for Teens
 DTSTART:20261212T220000Z
 DTEND:20261213T000000Z
 LOCATION:Bellevue Library\, 1111 110th Avenue NE\, Bellevue\, WA 98004
-URL:https://kcls.bibliocommons.com/events/6ab2ce283dd190003e73c8e4
-DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ab2ce283dd190003e73c8e4
+URL:https://kcls.bibliocommons.com/events/6ab2ce283dd190003e73c8e5
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ab2ce283dd190003e73c8e5
 END:VEVENT
 END:VCALENDAR
