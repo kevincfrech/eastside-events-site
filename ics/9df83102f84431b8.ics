@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:12d1feb1a21539e0f8eaf3daf05548d2304c4c62@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Holiday Sing-Along
+DTSTART:20261218T010000Z
+DTEND:20261218T014500Z
+LOCATION:Kirkland Library\, 308 Kirkland Avenue\, Kirkland\, WA 98033
+URL:https://kcls.bibliocommons.com/events/6b17345ad1d542002ccc2dcd
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6b17345ad1d542002ccc2dcd
+END:VEVENT
+END:VCALENDAR

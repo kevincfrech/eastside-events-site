@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:9b6aef841d675ad16af34148fc428514a0758d91@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Worms at Work with Gardener Lisa Taylor
+DTSTART:20261217T183000Z
+DTEND:20261217T191500Z
+LOCATION:Snoqualmie Library\, 7824 Center Boulevard SE\, Snoqualmie\, WA 98065
+URL:https://kcls.bibliocommons.com/events/6af37cfabe8bbf00683b11ca
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6af37cfabe8bbf00683b11ca
+END:VEVENT
+END:VCALENDAR

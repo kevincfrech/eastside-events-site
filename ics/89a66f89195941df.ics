@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:57f863b91e90be9df3d414b756ba0c7054ca7b41@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:The Dickens Carolers
+DTSTART:20261216T023000Z
+DTEND:20261216T031500Z
+LOCATION:Newcastle Library\, 12901 Newcastle Way\, Newcastle\, WA 98056
+URL:https://kcls.bibliocommons.com/events/6afe47fd69e1ca185848e9ac
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6afe47fd69e1ca185848e9ac
+END:VEVENT
+END:VCALENDAR

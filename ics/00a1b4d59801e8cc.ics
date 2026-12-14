@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:90b1240537f37eacc3e3a71960cea32d40db94c7@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Winter Printmaking Workshop
+DTSTART:20261216T213000Z
+DTEND:20261216T233000Z
+LOCATION:Black Diamond Library\, 24707 Roberts Drive\, Black Diamond\, WA 98010
+URL:https://kcls.bibliocommons.com/events/6ae27b70fee2d21deb2683b5
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ae27b70fee2d21deb2683b5
+END:VEVENT
+BEGIN:VEVENT
+UID:149ede63e38f2b465f789ccbab7d3329b877b407@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Winter Printmaking Workshop
+DTSTART:20261217T013000Z
+DTEND:20261217T033000Z
+LOCATION:Black Diamond Library\, 24707 Roberts Drive\, Black Diamond\, WA 98010
+URL:https://kcls.bibliocommons.com/events/6ae27b70fee2d21deb2683b5
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ae27b70fee2d21deb2683b5
+END:VEVENT
+END:VCALENDAR

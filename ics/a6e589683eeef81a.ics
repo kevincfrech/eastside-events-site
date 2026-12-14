@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dad5ec509c914534f5fc1d74e09d2f4f8934c267@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Intro to Sewing Machines
+DTSTART:20261216T020000Z
+DTEND:20261216T033000Z
+LOCATION:Bellevue Library\, 1111 110th Avenue NE\, Bellevue\, WA 98004
+URL:https://kcls.bibliocommons.com/events/6afcb5554653e9002c38c87e
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6afcb5554653e9002c38c87e
+END:VEVENT
+END:VCALENDAR

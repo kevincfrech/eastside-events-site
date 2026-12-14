@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:cde06dd64b9015628369613f60f1bdc75fdb3f61@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Avalanche Awareness Class with NWAC
+DTSTART:20261217T020000Z
+DTEND:20261217T033000Z
+LOCATION:North Bend Library\, 115 E 4th Street\, North Bend\, WA 98045
+URL:https://kcls.bibliocommons.com/events/6aebffef377296003a513599
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aebffef377296003a513599
+END:VEVENT
+END:VCALENDAR

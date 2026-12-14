@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//eastside-events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:9d4656db9f550e4a8b9f41bfb373cab4c072dcd8@eastside-events
-DTSTAMP:20261213T050203Z
+UID:c3e95ec301fdcb0d7c6e11441a9b00a256d71fc1@eastside-events
+DTSTAMP:20261214T050200Z
 SUMMARY:Community Bonfires at the Park
-DTSTART:20261213T013500Z
+DTSTART:20261219T011000Z
 LOCATION:Kirkland
 URL:https://www.kirklandwa.gov/Whats-Happening/Community-Events/Parks-and-Community-Services/Community-Bonfires-at-the-Park
 DESCRIPTION:Details: https://www.kirklandwa.gov/Whats-Happening/Community-Events/Parks-and-Community-Services/Community-Bonfires-at-the-Park

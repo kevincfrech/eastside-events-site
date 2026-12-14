@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:9b51cba40a1bf348f9714033abccdb3dc659842c@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Lights of Winter: Music of Winter from Around the Globe
+DTSTART:20261218T190000Z
+DTEND:20261218T200000Z
+LOCATION:Redmond Library\, 15990 NE 85th Street\, Redmond\, WA 98052
+URL:https://kcls.bibliocommons.com/events/6ab2d1e3ca248a002917a032
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ab2d1e3ca248a002917a032
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:aa417fb741672183eba66d58eaf1a98643b8ee6d@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:A Season for Singing with Nancy Stewart
+DTSTART:20261217T020000Z
+DTEND:20261217T023000Z
+LOCATION:Newcastle Library\, 12901 Newcastle Way\, Newcastle\, WA 98056
+URL:https://kcls.bibliocommons.com/events/6ab2d158ab7a8e0037c3a1c0
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ab2d158ab7a8e0037c3a1c0
+END:VEVENT
+END:VCALENDAR

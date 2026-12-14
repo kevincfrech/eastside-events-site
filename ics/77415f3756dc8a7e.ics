@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:135fa6e8c5e299ebcb6c792a6cbf59075b23e5b8@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Live Music
+DTSTART:20261219T000000Z
+DTEND:20261219T030000Z
+LOCATION:Bayernmoor Cellars\, 17140 135th Ave NE Ste 1040\, Woodinville\, WA\, 98292
+URL:https://woodinvillewinecountry.com/event/live-music-bayernmoor-cellars/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/live-music-bayernmoor-cellars/
+END:VEVENT
+END:VCALENDAR

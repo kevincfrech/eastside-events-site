@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:98e47144e975763061cb304101e411e5da4f19af@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Kenmore Afternoon Book Group
+DTSTART:20261218T220000Z
+DTEND:20261218T233000Z
+LOCATION:Kenmore Library\, 6531 NE 181st Street\, Kenmore\, WA 98028
+URL:https://kcls.bibliocommons.com/events/69fe29c83f8e7924031ec4bf
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/69fe29c83f8e7924031ec4bf
+END:VEVENT
+END:VCALENDAR

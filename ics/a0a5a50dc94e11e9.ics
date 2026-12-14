@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:c629235442d0e7a62ad631702fe9c4f23a7ce136@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Mingo
+DTSTART:20261217T023000Z
+DTEND:20261217T040000Z
+LOCATION:L’Ecole Nº 41 Woodinville\, 17401 133rd Ave NE\, Suite 1010\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/mingo-lecole-no-41-woodinville/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/mingo-lecole-no-41-woodinville/
+END:VEVENT
+END:VCALENDAR

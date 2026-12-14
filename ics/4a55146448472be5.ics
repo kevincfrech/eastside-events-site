@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:7c5a78723b84852d56e9772e400ba02f7e224c19@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Pop-Up - Valley Sharp (Knife Sharpening)
+DTSTART:20261219T210000Z
+DTEND:20261220T010000Z
+LOCATION:Goose Ridge Woodinville\, 14450 Woodinville-Redmond RD STE.108\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/pop-up-valley-sharp-knife-sharpening-goose-ridge/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/pop-up-valley-sharp-knife-sharpening-goose-ridge/
+END:VEVENT
+END:VCALENDAR

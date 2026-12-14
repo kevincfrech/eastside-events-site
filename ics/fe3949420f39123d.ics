@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:403a8d9051fa6f36802ee91739ba80fa232a28e1@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Renton Art Lounge - DIY Collage Mixed Media Bookmarks
+DTSTART:20261217T000000Z
+LOCATION:The Rose\, 226 Main Ave S\, Renton\, WA\, 98057
+URL:https://www.rentonwa.gov/Government/Departments-and-Offices/Community-and-Economic-Development/Economic-Development/Creative-Economy/Renton-Municipal-Arts-Commission-RMAC/RMAC-Renton-Art-Lounge-December
+DESCRIPTION:Details: https://www.rentonwa.gov/Government/Departments-and-Offices/Community-and-Economic-Development/Economic-Development/Creative-Economy/Renton-Municipal-Arts-Commission-RMAC/RMAC-Renton-Art-Lounge-December
+END:VEVENT
+END:VCALENDAR

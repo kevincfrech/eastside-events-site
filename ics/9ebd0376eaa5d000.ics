@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:6b361951849b9962756ee4ec523a94f24c4d503d@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Holiday Magic &amp\; Live Music with Ian Skavdahl
+DTSTART:20261220T010000Z
+DTEND:20261220T040000Z
+LOCATION:Hollywood Schoolhouse - Synne Cellars\, 14810 145th Ave NE\, Suite B-downstairs\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/holiday-magic-live-music-with-ian-skavdahl-synne-cellars/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/holiday-magic-live-music-with-ian-skavdahl-synne-cellars/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:d932397d2d0133d13fb70c7332260e1181903258@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:DIY Holiday Card Making with Newcastle Arts Council
+DTSTART:20261216T013000Z
+DTEND:20261216T033000Z
+LOCATION:Newcastle Library\, 12901 Newcastle Way\, Newcastle\, WA 98056
+URL:https://kcls.bibliocommons.com/events/6aeac347901b02002cc75c60
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aeac347901b02002cc75c60
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:fa7baa8e3010a7498935dc46fd4184824345ef92@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Everest Park Forest Stewardship Event
+DTSTART:20261219T180000Z
+LOCATION:500 8th St S\, 500 8th Street South\, Kirkland\, 98033
+URL:https://www.kirklandwa.gov/Eventbrite/Everest-Park-Forest-Stewardship-Event-2004909184341
+DESCRIPTION:Details: https://www.kirklandwa.gov/Eventbrite/Everest-Park-Forest-Stewardship-Event-2004909184341
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:c5dac0604d693334016964030aea50f642d13fc2@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Dungeons & Dragons Character Building Workshop
+DTSTART:20261215T000000Z
+DTEND:20261215T013000Z
+LOCATION:Fall City Library\, 33415 SE 42nd Place\, Fall City\, WA 98024
+URL:https://kcls.bibliocommons.com/events/6ada8281de300e00451c320b
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ada8281de300e00451c320b
+END:VEVENT
+END:VCALENDAR

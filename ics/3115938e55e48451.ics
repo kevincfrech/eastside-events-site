@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:e29d3a226537cb452882fef09bddee29c5998156@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Snoqualmie Library Middle Grade Book Group
+DTSTART:20261215T000000Z
+DTEND:20261215T010000Z
+LOCATION:Snoqualmie Library\, 7824 Center Boulevard SE\, Snoqualmie\, WA 98065
+URL:https://kcls.bibliocommons.com/events/6930e0588b29ea2800c262ce
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6930e0588b29ea2800c262ce
+END:VEVENT
+END:VCALENDAR

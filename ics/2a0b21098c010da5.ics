@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:6389d0b025dbedf4c3f54fba3e550e312a6db376@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Cook's Book Group
+DTSTART:20261217T023000Z
+DTEND:20261217T033000Z
+LOCATION:Kenmore Library\, 6531 NE 181st Street\, Kenmore\, WA 98028
+URL:https://kcls.bibliocommons.com/events/69c174c181b67dfe32ae7022
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/69c174c181b67dfe32ae7022
+END:VEVENT
+END:VCALENDAR

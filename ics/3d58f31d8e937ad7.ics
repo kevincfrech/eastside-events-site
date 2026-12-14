@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:8e6509edcc1f81f35e2eced7bf3687dd7294d58e@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Give a Little Art
+DTSTART:20261214T230000Z
+DTEND:20261215T040000Z
+LOCATION:Kenmore
+URL:https://www.kenmorewa.gov/Home/Components/Calendar/Event/4006/
+DESCRIPTION:Details: https://www.kenmorewa.gov/Home/Components/Calendar/Event/4006/
+END:VEVENT
+END:VCALENDAR

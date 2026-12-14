@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:99bf9801db1e31ef28715eee65ba070101169935@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Crafting Winter Cheer: DIY Ornaments
+DTSTART:20261218T000000Z
+DTEND:20261218T010000Z
+LOCATION:Fairwood Library\, 17009 140th Avenue SE\, Renton\, WA 98058
+URL:https://kcls.bibliocommons.com/events/6ab2d199ab7a8e0037c3a222
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ab2d199ab7a8e0037c3a222
+END:VEVENT
+END:VCALENDAR

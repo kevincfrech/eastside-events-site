@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:797317e543a918c14343faf9126dc1435fecbfd8@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Still Life Charcoal Drawing for Adults
+DTSTART:20261219T234500Z
+DTEND:20261220T014500Z
+LOCATION:Carnation Library\, 4804 Tolt Avenue\, Carnation\, WA 98014
+URL:https://kcls.bibliocommons.com/events/6af8e5ab32ce6d08d54ae4a5
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6af8e5ab32ce6d08d54ae4a5
+END:VEVENT
+END:VCALENDAR

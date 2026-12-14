@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20759735db04c2943c58c822fcad75cf2485b0c3@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Drop-in: Sewing Reusable Handwarmers
+DTSTART:20261219T193000Z
+DTEND:20261219T210000Z
+LOCATION:Kirkland Library\, 308 Kirkland Avenue\, Kirkland\, WA 98033
+URL:https://kcls.bibliocommons.com/events/6acd22ffde300e004519f494
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6acd22ffde300e004519f494
+END:VEVENT
+END:VCALENDAR

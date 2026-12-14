@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:a9f1c44ae10d0b1fa2007d5d5010112ec4422b1d@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Teen Book Talk
+DTSTART:20261216T223000Z
+DTEND:20261216T233000Z
+LOCATION:Kirkland Library\, 308 Kirkland Avenue\, Kirkland\, WA 98033
+URL:https://kcls.bibliocommons.com/events/6a960cce69166f088b96560f
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a960cce69166f088b96560f
+END:VEVENT
+END:VCALENDAR

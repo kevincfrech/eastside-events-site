@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2f0f4aa0df49f294d967d0020399d87554b1a254@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Bellevue Library Book Group
+DTSTART:20261216T190000Z
+DTEND:20261216T210000Z
+LOCATION:Bellevue Library\, 1111 110th Avenue NE\, Bellevue\, WA 98004
+URL:https://kcls.bibliocommons.com/events/6a820aa62dac6e00371f7796
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a820aa62dac6e00371f7796
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2079098fa5720dc0ff0c2ebab984e7363fe07726@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Celebrate the Season with Blue Moon Jazz
+DTSTART:20261220T230000Z
+DTEND:20261221T000000Z
+LOCATION:Fairwood Library\, 17009 140th Avenue SE\, Renton\, WA 98058
+URL:https://kcls.bibliocommons.com/events/6ade7758de685359098b8427
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ade7758de685359098b8427
+END:VEVENT
+END:VCALENDAR

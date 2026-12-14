@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:91b9b6b0a7514105e4e7dddc555132ad758c2dc5@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Teen Zine Workshop
+DTSTART:20261219T220000Z
+DTEND:20261220T000000Z
+LOCATION:Woodinville Library\, 17105 Avondale Road NE\, Woodinville\, WA 98072
+URL:https://kcls.bibliocommons.com/events/6ac7e29f686221156abbac60
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ac7e29f686221156abbac60
+END:VEVENT
+END:VCALENDAR

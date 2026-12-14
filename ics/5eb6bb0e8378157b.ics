@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//eastside-events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:5d1aca02ee4a8274fdec090e9fe266e49e1be5b4@eastside-events
-DTSTAMP:20261207T050205Z
+UID:7505cf84c1f79b0c7706675ea019030206eed779@eastside-events
+DTSTAMP:20261214T050200Z
 SUMMARY:Dungeons & Dragons Club
-DTSTART:20261206T200000Z
-DTEND:20261206T230000Z
+DTSTART:20261220T200000Z
+DTEND:20261220T230000Z
 LOCATION:Duvall Library\, 15508 Main Street NE\, Duvall\, WA 98019
 URL:https://kcls.bibliocommons.com/events/6adfa908fee2d21deb25dcbd
 DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6adfa908fee2d21deb25dcbd

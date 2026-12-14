@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:28135806d2e431652fb52e479eba66d76070ad51@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Winter Solstice Crafts and Cocoa
+DTSTART:20261219T193000Z
+DTEND:20261219T203000Z
+LOCATION:Woodinville Library\, 17105 Avondale Road NE\, Woodinville\, WA 98072
+URL:https://kcls.bibliocommons.com/events/6ab2d373ab7a8e0037c3a327
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ab2d373ab7a8e0037c3a327
+END:VEVENT
+END:VCALENDAR

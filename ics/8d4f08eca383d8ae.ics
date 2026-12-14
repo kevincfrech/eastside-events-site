@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:500470685c1b10c0c7d11dcf894536855e93d999@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Keep Bellevue Beautiful - Crossroads Cleanup
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+LOCATION:Crossroads Park\,\n16130 NE 8th St
+URL:https://bellevuewa.gov/events/keep-bellevue-beautiful-crossroads-cleanup-1
+DESCRIPTION:Details: https://bellevuewa.gov/events/keep-bellevue-beautiful-crossroads-cleanup-1
+END:VEVENT
+END:VCALENDAR

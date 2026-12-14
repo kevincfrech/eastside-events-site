@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ab9b2cc83b517ae225afe7dd206db3a6a304b9cc@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Hollydaze Swim
+DTSTART:20261220T003000Z
+DTEND:20261220T013000Z
+LOCATION:Covington
+URL:https://www.covingtonwa.gov/calendar.php
+DESCRIPTION:Details: https://www.covingtonwa.gov/calendar.php
+END:VEVENT
+BEGIN:VEVENT
+UID:7686cdc9d45a58ea6272ece4c2ee42fa1b85f17e@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Hollydaze Swim
+DTSTART:20261220T023000Z
+DTEND:20261220T033000Z
+LOCATION:Covington
+URL:https://www.covingtonwa.gov/calendar.php
+DESCRIPTION:Details: https://www.covingtonwa.gov/calendar.php
+END:VEVENT
+END:VCALENDAR

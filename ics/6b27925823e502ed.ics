@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:fdccd086ac811bb7c87136bfe65131c139318e40@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Dueling Pianos
+DTSTART:20261219T020000Z
+DTEND:20261219T050000Z
+LOCATION:Freebush Cellars\, 19495 144th Ave NE Ste B235\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/dueling-pianos-freebush-cellars-2/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/dueling-pianos-freebush-cellars-2/
+END:VEVENT
+END:VCALENDAR

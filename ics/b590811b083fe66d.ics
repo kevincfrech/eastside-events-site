@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:9e3b7cbaaa8716537450dd66010068514587530d@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Gingerbread House Fun
+DTSTART:20261217T013000Z
+DTEND:20261217T023000Z
+LOCATION:Mercer Island Library\, 4400  88th Ave SE\, Mercer Island\, WA 98040
+URL:https://kcls.bibliocommons.com/events/6aeac35a377296003a50eeee
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aeac35a377296003a50eeee
+END:VEVENT
+END:VCALENDAR

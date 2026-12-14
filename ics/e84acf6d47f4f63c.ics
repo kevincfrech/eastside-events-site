@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:34021608ab1b1a4b7114813447c320e71972d070@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Sip N Paint Your Pet
+DTSTART:20261219T210000Z
+DTEND:20261220T000000Z
+LOCATION:Freebush Cellars\, 19495 144th Ave NE Ste B235\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/sip-n-paint-your-pet-freebush-cellars/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/sip-n-paint-your-pet-freebush-cellars/
+END:VEVENT
+END:VCALENDAR

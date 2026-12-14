@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:7e2967d2785baed6f3e4d390fb6314dd3e40dee4@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:A Holiday Celebration with the Dickens Carolers and Fall City Strums
+DTSTART:20261219T220000Z
+DTEND:20261219T230000Z
+LOCATION:Fall City Library\, 33415 SE 42nd Place\, Fall City\, WA 98024
+URL:https://kcls.bibliocommons.com/events/6adc4233ebad220045479f41
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6adc4233ebad220045479f41
+END:VEVENT
+END:VCALENDAR

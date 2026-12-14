@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:a4416a10a81f5e96b71fde17e721335bab2c758e@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:POP-UP: Heyday Bakery
+DTSTART:20261219T210000Z
+DTEND:20261220T010000Z
+LOCATION:Goose Ridge Woodinville\, 14450 Woodinville-Redmond RD STE.108\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/pop-up-heyday-bakery-goose-ridge/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/pop-up-heyday-bakery-goose-ridge/
+END:VEVENT
+END:VCALENDAR

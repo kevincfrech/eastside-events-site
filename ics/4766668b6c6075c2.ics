@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:34d80ad84f2d480a1f32cdea4f7a5277e54f2f09@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Sammamish Teen Talks Presents: India on the Runway
+DTSTART:20261219T220000Z
+DTEND:20261220T000000Z
+LOCATION:Sammamish Library\, 825 228th Avenue SE\, Sammamish\, WA 98075
+URL:https://kcls.bibliocommons.com/events/6b11b3e1a2cc91003a520aa1
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6b11b3e1a2cc91003a520aa1
+END:VEVENT
+END:VCALENDAR

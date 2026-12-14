@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:4a323b4ab916a0c6fefff04f4a5820c922959e21@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:WA Cares Fund Information Session
+DTSTART:20261215T220000Z
+DTEND:20261215T230000Z
+LOCATION:Bellevue Library\, 1111 110th Avenue NE\, Bellevue\, WA 98004
+URL:https://kcls.bibliocommons.com/events/6acd2297de300e004519f41e
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6acd2297de300e004519f41e
+END:VEVENT
+END:VCALENDAR

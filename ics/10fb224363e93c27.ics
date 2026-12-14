@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//eastside-events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:5ebc2a46ee1ce649bd6a4afe7104a0fbe9caca6b@eastside-events
-DTSTAMP:20261121T050147Z
+UID:97096d6a5143f48d6139d7a0e73777f6b2073be9@eastside-events
+DTSTAMP:20261214T050200Z
 SUMMARY:Русскоязычный книжный клуб | Russian Language Book Group
-DTSTART:20261121T000000Z
-DTEND:20261121T013000Z
+DTSTART:20261219T000000Z
+DTEND:20261219T013000Z
 LOCATION:Bothell Library\, 18215 98th Avenue NE\, Bothell\, WA 98011
 URL:https://kcls.bibliocommons.com/events/6902816d886bb73600b8383a
 DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6902816d886bb73600b8383a

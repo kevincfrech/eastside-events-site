@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:6a9c406b49816662549d38a27c1d0b49b0fe694e@eastside-events
+DTSTAMP:20261214T050200Z
+SUMMARY:Christmas puzzle party
+DTSTART:20261217T003000Z
+DTEND:20261217T023000Z
+LOCATION:Renton Highlands Library\, 2801 NE 10th Street\, Renton\, WA 98056
+URL:https://kcls.bibliocommons.com/events/6afcb9f432ce6d08d54b787e
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6afcb9f432ce6d08d54b787e
+END:VEVENT
+END:VCALENDAR
