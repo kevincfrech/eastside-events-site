@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:01bae9b9b12f8914d3ed9a2905e7574aa687f30b@eastside-events
+DTSTAMP:20261215T074437Z
+SUMMARY:Toddler Story Time
+DTSTART:20261216T190000Z
+DTEND:20261216T193000Z
+LOCATION:Sammamish Library\, 825 228th Avenue SE\, Sammamish\, WA 98075
+URL:https://kcls.bibliocommons.com/events/6afcacfe4653e9002c38c4aa
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6afcacfe4653e9002c38c4aa
+END:VEVENT
+END:VCALENDAR

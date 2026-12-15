@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:a2952f9df50ac9839c68b809c4bbcd678daf3d3a@eastside-events
+DTSTAMP:20261215T074437Z
+SUMMARY:Library Tasting
+DTSTART:20261219T190000Z
+DTEND:20261221T020000Z
+LOCATION:Cave B Estate Winery\, 14356 Woodinville/Redmond Rd. NE\, Redmond\, WA\, 98052
+URL:https://woodinvillewinecountry.com/event/library-tasting-cave-b/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/library-tasting-cave-b/
+END:VEVENT
+END:VCALENDAR
