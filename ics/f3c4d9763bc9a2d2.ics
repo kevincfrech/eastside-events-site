@@ -4,12 +4,12 @@ PRODID:-//eastside-events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:d83e029f46ce33ecf59f011c7e17f90ef4248e8c@eastside-events
-DTSTAMP:20261215T074437Z
+DTSTAMP:20261216T054336Z
 SUMMARY:Aging Well Learning Community
 DTSTART:20261219T191500Z
 DTEND:20261219T213000Z
 LOCATION:North Bend Library\, 115 E 4th Street\, North Bend\, WA 98045
-URL:https://kcls.bibliocommons.com/events/6aa85ce7a433d308573b852a
-DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aa85ce7a433d308573b852a
+URL:https://kcls.bibliocommons.com/events/6aa85ce7a433d308573b852b
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aa85ce7a433d308573b852b
 END:VEVENT
 END:VCALENDAR

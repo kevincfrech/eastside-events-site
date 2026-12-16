@@ -4,12 +4,12 @@ PRODID:-//eastside-events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2b91d9b4c4e3eb2e4d5d6e8c29581e6cb8110ea1@eastside-events
-DTSTAMP:20261215T074437Z
+DTSTAMP:20261216T054336Z
 SUMMARY:Fairwood Lively Minds Evening Book Group
 DTSTART:20261216T020000Z
 DTEND:20261216T033000Z
 LOCATION:Fairwood Library\, 17009 140th Avenue SE\, Renton\, WA 98058
-URL:https://kcls.bibliocommons.com/events/6a925cacaafa6100295ff905
-DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a925cacaafa6100295ff905
+URL:https://kcls.bibliocommons.com/events/6a925cacaafa6100295ff906
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a925cacaafa6100295ff906
 END:VEVENT
 END:VCALENDAR
