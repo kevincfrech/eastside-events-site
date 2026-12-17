@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:87267a727d199a0c9816acb0f819b6223c47b5aa@eastside-events
+DTSTAMP:20261217T050217Z
+SUMMARY:Welcome Winter Solstice with a Sound Bath in the Sanctuary
+DTSTART:20261220T234500Z
+DTEND:20261221T004500Z
+LOCATION:745 Front St S\, Issaquah\, WA 98027
+URL:https://www.issaquahwa.gov/m/calendar/event/detail/14858
+DESCRIPTION:Details: https://www.issaquahwa.gov/m/calendar/event/detail/14858
+END:VEVENT
+END:VCALENDAR
