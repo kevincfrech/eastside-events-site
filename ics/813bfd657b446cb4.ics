@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:63cbb09fe8284f1c54184839acb0311c74d96ed2@eastside-events
+DTSTAMP:20261218T050219Z
+SUMMARY:Sprinkles &amp\; Sips: Family Cookie Decorating
+DTSTART:20261220T220000Z
+DTEND:20261221T010000Z
+LOCATION:From the Sky Down\, 16116 140th Pl NE\, woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/sprinkles-sips-family-cookie-decorating-from-the-sky-down/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/sprinkles-sips-family-cookie-decorating-from-the-sky-down/
+END:VEVENT
+END:VCALENDAR
