@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:4ca31a119431cb8a9a67f84ec30367d06bda016f@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:Christmas Eve (Christian)
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+LOCATION:Issaquah\, WA 98027
+URL:https://www.issaquahwa.gov/m/calendar/event/detail/14206
+DESCRIPTION:Details: https://www.issaquahwa.gov/m/calendar/event/detail/14206
+END:VEVENT
+END:VCALENDAR

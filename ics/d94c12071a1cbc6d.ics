@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:0a2bc62e943593fece9998f7e65d521513bc04f6@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:Crafts for Adults: Chaos Embroidery
+DTSTART:20261223T013000Z
+DTEND:20261223T033000Z
+LOCATION:Kingsgate Library\, 12315 NE 143rd Street\, Kirkland\, WA 98034
+URL:https://kcls.bibliocommons.com/events/6aeac3c3ebad2200454a32ff
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aeac3c3ebad2200454a32ff
+END:VEVENT
+END:VCALENDAR

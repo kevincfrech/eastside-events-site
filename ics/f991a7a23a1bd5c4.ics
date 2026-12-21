@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:8e6d0d8d72665ee9b177944702f795f1cecf222f@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:Trinket Trading Tuesday: Holiday Version
+DTSTART:20261222T220000Z
+DTEND:20261222T230000Z
+LOCATION:Fairwood Library\, 17009 140th Avenue SE\, Renton\, WA 98058
+URL:https://kcls.bibliocommons.com/events/6a960ffc69166f088b965673
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a960ffc69166f088b965673
+END:VEVENT
+END:VCALENDAR

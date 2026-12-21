@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:50886f614c395051d93c2770bb832515fa861ec9@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:Wine Down with your Hound
+DTSTART:20261223T200000Z
+DTEND:20261224T030000Z
+LOCATION:From the Sky Down\, 16116 140th Pl NE\, woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/wine-down-with-your-hound-from-the-sky-down/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/wine-down-with-your-hound-from-the-sky-down/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:6b98521b096d6148550acb47390619c6fe2b77b5@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:City Hall Holiday Closures for 2026-2027
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+LOCATION:Kirkland
+URL:https://www.kirklandwa.gov/Whats-Happening/Community-Events/CMO/City-Hall-Holiday-Closures-for-2026-2027
+DESCRIPTION:Details: https://www.kirklandwa.gov/Whats-Happening/Community-Events/CMO/City-Hall-Holiday-Closures-for-2026-2027
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:6e06e95e5bad0c45162dc598af19e3bf7314a85b@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:Crafternoon & Supply Swap
+DTSTART:20261222T200000Z
+DTEND:20261223T030000Z
+LOCATION:Newport Way Library\, 14250 SE Newport Way\, Bellevue\, WA 98006-1507
+URL:https://kcls.bibliocommons.com/events/6ae0ef7cde300e00451d283b
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ae0ef7cde300e00451d283b
+END:VEVENT
+END:VCALENDAR

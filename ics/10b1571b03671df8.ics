@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:b56bcc81aa8d0dcbbafbb13d17600f44695a6f4b@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:Create with 3D Pens for Tweens
+DTSTART:20261221T210000Z
+DTEND:20261221T220000Z
+LOCATION:Maple Valley Library\, 21844 SE 248th Street\, Maple Valley\, WA 98038
+URL:https://kcls.bibliocommons.com/events/6aeac3ae377296003a50eef7
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6aeac3ae377296003a50eef7
+END:VEVENT
+END:VCALENDAR

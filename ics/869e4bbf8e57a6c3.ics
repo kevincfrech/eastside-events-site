@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:30dd35f1f9e464c5fdfff7a25b465b5a5d671845@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:Beading Crafts for Kids
+DTSTART:20261223T230000Z
+DTEND:20261224T000000Z
+LOCATION:Mercer Island Library\, 4400  88th Ave SE\, Mercer Island\, WA 98040
+URL:https://kcls.bibliocommons.com/events/6afdf4308b254c003ada4358
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6afdf4308b254c003ada4358
+END:VEVENT
+END:VCALENDAR

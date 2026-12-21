@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:769087065a6eecfbf9ac76eeb007cf97f09c68d6@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:Friends of the Covington Library Winterfest Book Sale
+DTSTART:20261222T180000Z
+DTEND:20261222T233000Z
+LOCATION:Covington Library\, 27100 164th Avenue SE\, Covington\, WA 98042
+URL:https://kcls.bibliocommons.com/events/6b03576d8b254c003adb3ecf
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6b03576d8b254c003adb3ecf
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:176723f1bcb733f8578403ceeaa2136fb7c20e3c@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:Seasonal Card Making
+DTSTART:20261223T003000Z
+DTEND:20261223T013000Z
+LOCATION:Bothell Library\, 18215 98th Avenue NE\, Bothell\, WA 98011
+URL:https://kcls.bibliocommons.com/events/6b235652c3c08a00336ca0ec
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6b235652c3c08a00336ca0ec
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ed66159816c78ac84968965b7a338ca748920970@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:Zine Making Workshop
+DTSTART:20261222T220000Z
+DTEND:20261223T000000Z
+LOCATION:Bellevue Library\, 1111 110th Avenue NE\, Bellevue\, WA 98004
+URL:https://kcls.bibliocommons.com/events/6acd2364fee2d21deb22c976
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6acd2364fee2d21deb22c976
+END:VEVENT
+END:VCALENDAR

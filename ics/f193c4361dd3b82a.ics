@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:f6286335491c61d4cb0c1c2e5b7dc8c34ee0faad@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:Christmas Day (Christian)
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+LOCATION:Issaquah\, WA 98027
+URL:https://www.issaquahwa.gov/m/calendar/event/detail/14208
+DESCRIPTION:Details: https://www.issaquahwa.gov/m/calendar/event/detail/14208
+END:VEVENT
+END:VCALENDAR

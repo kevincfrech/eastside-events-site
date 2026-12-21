@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:5a3f24ec8f6f89dd19e7be3cb763d6e3bf644c5e@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:Make Music Day!
+DTSTART:20261221T230000Z
+DTEND:20261222T000000Z
+LOCATION:Issaquah Library\, 10 W Sunset Way\, Issaquah\, WA 98027
+URL:https://kcls.bibliocommons.com/events/6b01f7fae4f7a1002c09872c
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6b01f7fae4f7a1002c09872c
+END:VEVENT
+END:VCALENDAR

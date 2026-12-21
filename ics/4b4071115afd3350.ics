@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:61f78ba0736b5d21b6ff12145e9c7571eb54fb98@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:Crafternoon at the Mt. Si Senior Center - Mason Jar Luminaries
+DTSTART:20261221T211500Z
+DTEND:20261221T224500Z
+LOCATION:Snoqualmie Library\, 7824 Center Boulevard SE\, Snoqualmie\, WA 98065
+URL:https://kcls.bibliocommons.com/events/6a91f3454cb69d003e241f4d
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a91f3454cb69d003e241f4d
+END:VEVENT
+END:VCALENDAR

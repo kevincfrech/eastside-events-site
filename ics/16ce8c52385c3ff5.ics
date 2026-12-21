@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:c5c3d42f4e3501c3c50febab5fd4d846591fea0d@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:Live Music with Jarrett Renshaw
+DTSTART:20261227T230000Z
+DTEND:20261228T020000Z
+LOCATION:From the Sky Down\, 16116 140th Pl NE\, woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/live-music-with-jarrett-renshaw-from-the-sky-down/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/live-music-with-jarrett-renshaw-from-the-sky-down/
+END:VEVENT
+END:VCALENDAR

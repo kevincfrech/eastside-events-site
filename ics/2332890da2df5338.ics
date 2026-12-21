@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:4adcd0266f4f30fa19fe569e4b7c0e33f47cfed5@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:Yuletide on Front Street
+DTSTART:20261221T213000Z
+DTEND:20261222T033000Z
+LOCATION:Front Street\, Issaquah\, WA 98027
+URL:https://www.issaquahwa.gov/m/calendar/event/detail/14834
+DESCRIPTION:Details: https://www.issaquahwa.gov/m/calendar/event/detail/14834
+END:VEVENT
+END:VCALENDAR

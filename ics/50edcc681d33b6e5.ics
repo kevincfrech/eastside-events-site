@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:5ac178ae145b443198a6dbad99249ada3ad3ca63@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:Playdate at the Library
+DTSTART:20261222T180000Z
+DTEND:20261222T190000Z
+LOCATION:Mercer Island Library\, 4400  88th Ave SE\, Mercer Island\, WA 98040
+URL:https://kcls.bibliocommons.com/events/6afdf44404009d0033896ef1
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6afdf44404009d0033896ef1
+END:VEVENT
+END:VCALENDAR

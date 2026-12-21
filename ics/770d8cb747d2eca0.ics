@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:30e61cfdd4e5ed8961e87be4e8b6e001c1926c05@eastside-events
+DTSTAMP:20261221T054307Z
+SUMMARY:Christmas Eve
+DTSTART:20261224T140000Z
+DTEND:20261225T050000Z
+LOCATION:The SOMM Hotel & Spa\, 14800 NE 144th Street\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/christmas-eve-bin-47/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/christmas-eve-bin-47/
+END:VEVENT
+END:VCALENDAR
