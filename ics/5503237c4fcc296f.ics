@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:d61bf9c15a59a475182fd856101430f496c3604d@eastside-events
+DTSTAMP:20261225T080333Z
+SUMMARY:Create a Wonder Jar!
+DTSTART:20261228T000000Z
+DTEND:20261228T013000Z
+LOCATION:Duvall Library\, 15508 Main Street NE\, Duvall\, WA 98019
+URL:https://kcls.bibliocommons.com/events/6b2c1753f344b94fcbe3b08b
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6b2c1753f344b94fcbe3b08b
+END:VEVENT
+BEGIN:VEVENT
+UID:ebdf5be58f0b536dae3bc4ddc5e89cc0530dcf75@eastside-events
+DTSTAMP:20261225T080333Z
+SUMMARY:Create a Wonder Jar!
+DTSTART:20261228T000000Z
+DTEND:20261228T013000Z
+LOCATION:Duvall Library\, 15508 Main Street NE\, Duvall\, WA 98019
+URL:https://kcls.bibliocommons.com/events/6b2c1753f344b94fcbe3b08b
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6b2c1753f344b94fcbe3b08b
+END:VEVENT
+END:VCALENDAR

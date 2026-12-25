@@ -149,14 +149,11 @@ header .home img { display: block; width: 100%; height: 100%; }
     <select id="area" aria-label="Area"><option value="all">All areas</option></select>
     <button class="toggle" id="free" aria-pressed="false">Free</button>
     <button class="toggle" id="kids" aria-pressed="false">Kids &amp; family</button>
-    <button class="toggle tree" id="trees" aria-pressed="false">🎄 Christmas trees</button>
+    
   </div>
 
   <div id="map" aria-label="Map of events">
-    <div class="legend" id="legend" aria-label="Christmas tree layer">
-      <label><input type="checkbox" id="t-u" checked><i class="u"></i>U-cut tree farms</label>
-      <label><input type="checkbox" id="t-p" checked><i class="p"></i>Pre-cut tree lots</label>
-    </div>
+    
   </div>
 
   <div class="list">
@@ -180,7 +177,7 @@ header .home img { display: block; width: 100%; height: 100%; }
 (() => {
   const STYLE = "https://tiles.openfreemap.org/styles/positron";
   const DATA_URL = "../events.json";
-  const TREES_URL = "../trees.json";
+  const TREES_URL = null;
   const HOME = [-122.08, 47.58], HOME_ZOOM = 9.3;
   const state = { when: "7days", from: null, to: null, area: "all", free: false, kids: false, inview: true, focus: null,
                   trees: false, ucut: true, precut: true };
