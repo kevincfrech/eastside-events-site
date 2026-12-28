@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:510e9ff5091ef9b2596b6432e4e480fb8f8f9bc6@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:Wisdom Café and Social Hour: Seasons of Meaning and Season of Celebrations
+DTSTART:20261229T210000Z
+DTEND:20261229T223000Z
+LOCATION:Fairwood Library\, 17009 140th Avenue SE\, Renton\, WA 98058
+URL:https://kcls.bibliocommons.com/events/6b1734a8d1d542002ccc2ddc
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6b1734a8d1d542002ccc2ddc
+END:VEVENT
+END:VCALENDAR

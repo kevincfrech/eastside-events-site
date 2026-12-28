@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:c6215a7e0b51fa4391ae58b504a7ba04329d8807@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:Words and Pictures: Graphic Storytelling Workshop with Chickaloonies!
+DTSTART:20261230T200000Z
+DTEND:20261230T213000Z
+LOCATION:Bellevue Library\, 1111 110th Avenue NE\, Bellevue\, WA 98004
+URL:https://kcls.bibliocommons.com/events/6b0292b669e1ca185849c8c0
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6b0292b669e1ca185849c8c0
+END:VEVENT
+END:VCALENDAR

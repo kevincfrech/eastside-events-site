@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:412e452bbbde06bb279d4e16a67ad1757092a581@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:Olaf’s Frozen Adventure Story Time with the Snow Sisters
+DTSTART:20261230T220000Z
+DTEND:20261230T224500Z
+LOCATION:Covington Library\, 27100 164th Avenue SE\, Covington\, WA 98042
+URL:https://kcls.bibliocommons.com/events/6a6ce9c14523092f0033ed58
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6a6ce9c14523092f0033ed58
+END:VEVENT
+END:VCALENDAR

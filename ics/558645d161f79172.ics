@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:331db3defa8679e4aa026afe591886949ef16c65@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:Reading Wrap Up Book Group
+DTSTART:20261231T023000Z
+DTEND:20261231T033000Z
+LOCATION:Covington Library\, 27100 164th Avenue SE\, Covington\, WA 98042
+URL:https://kcls.bibliocommons.com/events/6b1734c0dd08a118e2fc3ad3
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6b1734c0dd08a118e2fc3ad3
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:4a50ddd829d348ac15647b7b61f1ca5d070eebd0@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:Noon Year's Eve Celebration
+DTSTART:20261231T190000Z
+DTEND:20261231T201500Z
+LOCATION:Renton Library\, 100 Mill Avenue S\, Renton\, WA 98057
+URL:https://kcls.bibliocommons.com/events/6ab2d4a9ab7a8e0037c3a355
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ab2d4a9ab7a8e0037c3a355
+END:VEVENT
+BEGIN:VEVENT
+UID:813e8435b3ee6f2f80c5c45669afdaa69b6c7d5c@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:Noon Year's Eve Celebration
+DTSTART:20261231T190000Z
+DTEND:20261231T203000Z
+LOCATION:Renton Library\, 100 Mill Avenue S\, Renton\, WA 98057
+URL:https://kcls.bibliocommons.com/events/6ab2d4a9ab7a8e0037c3a355
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ab2d4a9ab7a8e0037c3a355
+END:VEVENT
+END:VCALENDAR

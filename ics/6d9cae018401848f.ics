@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:8e19b77413af922844912616d74c29e886a8a529@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:New Year's Eve
+DTSTART:20261231T230000Z
+DTEND:20270101T081500Z
+LOCATION:Fireside Lounge at Willows Lodge\, 14580 NE 145th St\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/new-years-eve-fireside-lounge-2/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/new-years-eve-fireside-lounge-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:6127f6ba930e7a1e4c388695895987c4112050f6@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:New Year's Eve
+DTSTART:20270101T040000Z
+DTEND:20270101T081500Z
+LOCATION:Fireside Lounge at Willows Lodge\, 14580 NE 145th St\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/new-years-eve-fireside-lounge-2/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/new-years-eve-fireside-lounge-2/
+END:VEVENT
+END:VCALENDAR

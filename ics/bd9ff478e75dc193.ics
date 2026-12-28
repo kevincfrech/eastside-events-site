@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:d630bbedf10259889ac089a9c3df51a3042dded5@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:Yoga Uncorked
+DTSTART:20270102T183000Z
+DTEND:20270102T191500Z
+LOCATION:Evergreen Family Wines\, 14450 Redmond-Woodinville Rd NE Ste 101-A\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/yoga-uncorked-evergreen-family-wines-14/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/yoga-uncorked-evergreen-family-wines-14/
+END:VEVENT
+END:VCALENDAR

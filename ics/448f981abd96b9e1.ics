@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2da2075312b041270f0baa4258dde7544133cb19@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:Winter Sun - Paint &amp\; Sip
+DTSTART:20270102T220000Z
+DTEND:20270102T233000Z
+LOCATION:Love that Red Winery\, 19501 144th Avenue NE\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/winter-sun-paint-sip-love-that-red/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/winter-sun-paint-sip-love-that-red/
+END:VEVENT
+END:VCALENDAR

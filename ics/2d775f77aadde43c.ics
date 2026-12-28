@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:1ce79ce38a93f7cb43c1c01842df5ab1f60f9050@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:Building Club for Elementary Kids!
+DTSTART:20270104T000000Z
+DTEND:20270104T010000Z
+LOCATION:Sammamish Library\, 825 228th Avenue SE\, Sammamish\, WA 98075
+URL:https://kcls.bibliocommons.com/events/6b0f8ae6b01657006eaeecfb
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6b0f8ae6b01657006eaeecfb
+END:VEVENT
+END:VCALENDAR

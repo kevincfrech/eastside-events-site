@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:75f47c3e822848a8d17a054ed8651de552bd542a@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:Bellevue New Year’s Eve Night Market
+DTSTART:20261231T230000Z
+DTEND:20270101T050000Z
+LOCATION:Old Bellevue\,\n9 103rd Ave NE
+URL:https://bellevuewa.gov/events/bellevue-new-years-eve-night-market
+DESCRIPTION:Details: https://bellevuewa.gov/events/bellevue-new-years-eve-night-market
+END:VEVENT
+END:VCALENDAR

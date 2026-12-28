@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:0afbaa3fe43f1a4ac5a767b129933e48982afb1a@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:Builders & Makers
+DTSTART:20261229T193000Z
+DTEND:20261229T213000Z
+LOCATION:Bothell Library\, 18215 98th Avenue NE\, Bothell\, WA 98011
+URL:https://kcls.bibliocommons.com/events/6ade7df7de685359098b85ce
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ade7df7de685359098b85ce
+END:VEVENT
+END:VCALENDAR

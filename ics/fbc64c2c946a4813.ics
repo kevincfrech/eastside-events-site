@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:d511b2f68c5a1734a851cf0adc2a099c8424b6c7@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:Craft with Clay
+DTSTART:20261230T230000Z
+DTEND:20261231T000000Z
+LOCATION:Mercer Island Library\, 4400  88th Ave SE\, Mercer Island\, WA 98040
+URL:https://kcls.bibliocommons.com/events/6afdf42922b92c0041aaba4e
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6afdf42922b92c0041aaba4e
+END:VEVENT
+END:VCALENDAR

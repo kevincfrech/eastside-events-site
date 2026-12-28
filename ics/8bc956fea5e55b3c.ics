@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:3c52e40a4753cc5cdf8b2fdf93e766d4fd4bbe22@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:Words and Pictures: Graphic Storytelling Workshop with Chickaloonies!
+DTSTART:20261229T200000Z
+DTEND:20261229T213000Z
+LOCATION:Duvall Library\, 15508 Main Street NE\, Duvall\, WA 98019
+URL:https://kcls.bibliocommons.com/events/6b0f11ddb01657006eaed5ad
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6b0f11ddb01657006eaed5ad
+END:VEVENT
+END:VCALENDAR

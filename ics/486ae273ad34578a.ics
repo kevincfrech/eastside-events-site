@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:581b7cbf840046df42e9a93817f8b4cee13a6fa7@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:Little Builders
+DTSTART:20261229T181500Z
+DTEND:20261229T191500Z
+LOCATION:Bothell Library\, 18215 98th Avenue NE\, Bothell\, WA 98011
+URL:https://kcls.bibliocommons.com/events/6ade7dd2de685359098b85b9
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ade7dd2de685359098b85b9
+END:VEVENT
+END:VCALENDAR

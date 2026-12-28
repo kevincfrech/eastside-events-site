@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:6fb64c75890e7dc8133505a1d58bedb48995e4fb@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:Polar Plunge 2027
+DTSTART:20270101T180000Z
+DTEND:20270102T075900Z
+LOCATION:2010 Northwest Sammamish Road\, Issaquah\, WA 98027
+URL:https://www.issaquahwa.gov/m/calendar/event/detail/14850
+DESCRIPTION:Details: https://www.issaquahwa.gov/m/calendar/event/detail/14850
+END:VEVENT
+END:VCALENDAR

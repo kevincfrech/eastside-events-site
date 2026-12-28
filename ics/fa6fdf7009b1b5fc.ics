@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:9b9805bfcb3cb472e82241b10c9c89a1bbc0b4e0@eastside-events
+DTSTAMP:20261228T050211Z
+SUMMARY:Dungeons & Dragons Winter Break Campaign
+DTSTART:20261228T210000Z
+DTEND:20261230T223000Z
+LOCATION:Fall City Library\, 33415 SE 42nd Place\, Fall City\, WA 98024
+URL:https://kcls.bibliocommons.com/events/6ada8280e06996003a8556be
+DESCRIPTION:Details: https://kcls.bibliocommons.com/events/6ada8280e06996003a8556be
+END:VEVENT
+END:VCALENDAR
