@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ad31663457f9c4f49d1bb18bd478c9245e7b250f@eastside-events
+DTSTAMP:20261229T050202Z
+SUMMARY:Issaquah Litter Clean Up Event
+DTSTART:20270102T170000Z
+DTEND:20270103T075900Z
+LOCATION:Issaquah\, WA 98027
+URL:https://www.issaquahwa.gov/m/calendar/event/detail/15117
+DESCRIPTION:Details: https://www.issaquahwa.gov/m/calendar/event/detail/15117
+END:VEVENT
+END:VCALENDAR
