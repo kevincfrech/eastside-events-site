@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//eastside-events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:e9c03854593ab899983911cfc88022bcfcb91d70@eastside-events
+DTSTAMP:20261231T083642Z
+SUMMARY:New Year's Eve Jazz Party
+DTSTART:20261231T230000Z
+DTEND:20270101T020000Z
+LOCATION:Darby Winery\, 14450 Redmond - Woodinville Road Northeast #105\, Woodinville\, WA\, 98072
+URL:https://woodinvillewinecountry.com/event/new-years-eve-jazz-party-darby-winery/
+DESCRIPTION:Details: https://woodinvillewinecountry.com/event/new-years-eve-jazz-party-darby-winery/
+END:VEVENT
+END:VCALENDAR
